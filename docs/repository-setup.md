@@ -1,64 +1,45 @@
-# Repository Setup Guide
+# 三仓关联与维护 · Repository guide
 
-Suggested repository name:
+[研究入口 / Start here](../README.md) · [来源映射 / Source map](../machine-readable/models.json) · [版本记录 / History](../CHANGELOG.md)
 
-```text
-Information-Existence-Hypothesis-Formalization
-```
+## 三仓职责 · Sources of record
 
-Suggested GitHub description:
+| Repository | 维护边界 | Responsibility |
+|---|---|---|
+| Information-Existence-Hypothesis | 立论、推论、Glossary、证据矩阵及 Q09 | Definitions, theory and evidence ratings |
+| Information-Existence-Hypothesis-Formalization | IEH-F01 的假设、证明、算例和检验设计 | Conditional results, models and tests |
+| IEH-predictions | PA-01 的原始判据、验证窗口、历史和独立猜测 | Prediction record, history and conjectures |
 
-```text
-AI-assisted mathematical and theoretical modeling notes for the Information Existence Hypothesis (IEH). Author is not a professional mathematician or theoretical physicist.
-```
+Follow the language-specific links in the source map. C08-IR informs §§5–6. C09-SC.a concerns individual differentiation in §§2–5. C09-SC.b concerns the population-level test in §§8–9. PA-01 Conjectures 2 and 5 motivate §§7 and 8.4. Equations are not evidence upgrades.
 
-Suggested topics:
+推论八对应个体延续与恢复条件。推论九的两项评级分别对应个体分化与群体层面的硅基寒武纪。PA-01 猜测二、五分别对应交流和聚合。数学算例不计入经验支持。机器索引中的证据状态是本版引用时的快照，判定以来源仓为准。
 
-```text
-information-theory
-thermodynamics
-complex-systems
-artificial-intelligence
-evolutionary-dynamics
-free-energy-principle
-lotka-volterra
-control-theory
-information-existence-hypothesis
-```
+## 待单独授权的反向链接 · Proposed backlinks
 
-## Create the repository locally
+Only after the public files resolve at the intended revision and each repository change is approved, check both languages and add contextual links. Keep old v0.3 links available for historical citations.
 
-```bash
-mkdir Information-Existence-Hypothesis-Formalization
-cd Information-Existence-Hypothesis-Formalization
+1. 主仓 README.md、README_EN.md 的现有 v0.3 入口补充 v0.4。RESEARCH_OVERVIEW_ZH.md、RESEARCH_OVERVIEW_EN.md 的 Q09 可链接 §8 与附录 A5。机器关系表按原有结构登记 IEH-F01 为形式化研究，保留 C09-SC.a/b 原判定。
+2. 预测仓 Prediction Archive Index.md 的 PA-01 项可增加 §7、§9 研究链接。只增相关研究导航，保留预测正文、原判据、Glossary、评级及历史。
+3. 反查公开链接、语言、版本与片段。若目标尚未公开，暂缓反向引用。正式引用采用经核验的提交快照或已发布 DOI。
 
-mkdir formalization docs
-touch README.md
-touch formalization/01-silicon-cambrian-formalization.md
-touch docs/repository-setup.md
+Target pattern for both repositories, with LANG replaced by ZH or EN and the matching section appended in lowercase, e.g. #s07, #s08, #s09 or #a5.
 
-git init
-git add .
-git commit -m "Initial commit: IEH formalization notes"
-```
+    https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-LANG.md
 
-## Connect to GitHub
+## 维护检查 · Maintenance
 
-After creating an empty GitHub repository, run:
+Keep the filename stem, explicit anchors, citation title and claims aligned. Run both scripts listed in the README. Verify CITATION.cff against the [CFF 1.2.0 schema](https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema.json). Check cross-repository targets separately against the intended revisions. Preserve the distinction between a manuscript version and a public release.
 
-```bash
-git branch -M main
-git remote add origin https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization.git
-git push -u origin main
-```
+## GitHub About 草案 · Suggested metadata only
 
-If the repository name or GitHub account differs, replace the URL accordingly.
+**Description**
 
+Mathematical models for the Information Existence Hypothesis (IEH). Explore information continuity, allopatric speciation of silicon-based life and the Silicon Cambrian. AI-assisted, not peer reviewed.
 
-## Recommended Pinned Disclaimer
+**Topics**
 
-Place the following sentence near the top of the GitHub repository description, README, and each formalization note:
+information-existence-hypothesis, silicon-based-life, silicon-cambrian, allopatric-speciation, information-theory, mathematical-modeling, distributed-systems, evolutionary-dynamics
 
-```text
-This is an AI-assisted, author-directed exploratory modeling project. The author is not a professional mathematician, theoretical physicist, or academic theorist, and these documents are not presented as final mathematical proofs or peer-reviewed scientific papers.
-```
+**置顶说明 / Pinned notice**
+
+Link to the [methodological notice](../README.md#methodological-disclaimer). 保留作者资质、AI 辅助、未经同行评议及条件证明的适用边界。

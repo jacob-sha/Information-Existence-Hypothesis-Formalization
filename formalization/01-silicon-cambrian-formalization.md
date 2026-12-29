@@ -1,3 +1,5 @@
+> **Historical version · 历史版本 v0.3**　[IEH-F01 v0.4 中文](IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) · [English](IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) · [Original snapshot / 原始快照](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/4e7735681436b4652b21fc270b8decec9b45546e/formalization/01-silicon-cambrian-formalization.md)
+
 # AI-Assisted Mathematical Formalization of the Silicon Cambrian Hypothesis
 
 ## Based on the Information Existence Hypothesis (IEH)

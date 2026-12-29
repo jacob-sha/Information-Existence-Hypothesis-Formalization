@@ -1,0 +1,284 @@
+{
+  "id": "IEH-F01",
+  "version": "v0.4",
+  "title": {
+    "ZH": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导",
+    "EN": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis"
+  },
+  "author": "Jacob Sha",
+  "type": "exploratory manuscript",
+  "peer_reviewed": false,
+  "ai_assisted": true,
+  "keywords": {
+    "EN": [
+      "Information Existence Hypothesis",
+      "Silicon-based Life",
+      "Information Continuity",
+      "Informational Resilience",
+      "Informational Ecological Niche",
+      "Allopatric Speciation",
+      "Silicon Cambrian"
+    ],
+    "ZH": [
+      "信息存在性假说",
+      "硅基生命",
+      "信息连续性",
+      "信息韧性",
+      "信息生态位",
+      "异域成种",
+      "硅基寒武纪"
+    ]
+  },
+  "documents": {
+    "ZH": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md",
+    "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
+  },
+  "citation": [
+    "CITATION.cff",
+    "citation.bib"
+  ],
+  "anchor_rule": "Append # and the section identifier to the language-specific document path. Claim IDs are local to IEH-F01.",
+  "claims": {
+    "F01-M1": {
+      "sections": [
+        "s02",
+        "a1"
+      ],
+      "claim": {
+        "ZH": "距离限制新信息串行往返速率",
+        "EN": "Distance limits the sequential rate of fresh round trips"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M2": {
+      "sections": [
+        "s03",
+        "a1"
+      ],
+      "claim": {
+        "ZH": "安全行动不相容且存在期限时需要局部区分",
+        "EN": "Incompatible safe actions require local discrimination under a deadline"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M3": {
+      "sections": [
+        "s06",
+        "a3"
+      ],
+      "claim": {
+        "ZH": "容量与容错要求限制历史差异的恢复",
+        "EN": "Capacity and tolerated failures constrain recovery of historical distinctions"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M4": {
+      "sections": [
+        "s06",
+        "a3"
+      ],
+      "claim": {
+        "ZH": "物理条件可要求互不相容的固定恢复配置",
+        "EN": "Physical conditions can require incompatible fixed recovery arrangements"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M5": {
+      "sections": [
+        "s08",
+        "a5"
+      ],
+      "claim": {
+        "ZH": "独立确认的不相容关系给出形态数量下界",
+        "EN": "Independent incompatibilities bound the number of forms"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-D1": {
+      "sections": [
+        "s04"
+      ],
+      "claim": {
+        "ZH": "认知与演化加快可能增加实际隔离程度",
+        "EN": "Faster cognition and evolution may increase effective isolation"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-D2": {
+      "sections": [
+        "s03"
+      ],
+      "claim": {
+        "ZH": "维护信息存在性可能促进局部独立",
+        "EN": "Maintaining Information Existence may favor greater local independence"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-D3": {
+      "sections": [
+        "s06"
+      ],
+      "claim": {
+        "ZH": "维持信息连续性可能需要改变生命形态",
+        "EN": "Maintaining Information Continuity may require a change in form"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-C1": {
+      "sections": [
+        "s07",
+        "a4"
+      ],
+      "claim": {
+        "ZH": "充分交流可能加快分化",
+        "EN": "Extensive exchange may accelerate diversification"
+      },
+      "status": {
+        "ZH": "条件模型与待检验猜测",
+        "EN": "Conditional model and open conjecture"
+      }
+    },
+    "F01-C2": {
+      "sections": [
+        "s08"
+      ],
+      "claim": {
+        "ZH": "分化与聚合可能相互促进",
+        "EN": "Differentiation and aggregation may reinforce each other"
+      },
+      "status": {
+        "ZH": "待检验猜测",
+        "EN": "Open conjecture"
+      }
+    },
+    "F01-C3": {
+      "sections": [
+        "s08"
+      ],
+      "claim": {
+        "ZH": "太空扩展可能引发硅基寒武纪",
+        "EN": "Expansion into space may trigger a Silicon Cambrian"
+      },
+      "status": {
+        "ZH": "推论九已有预测",
+        "EN": "Existing Corollary IX prediction"
+      }
+    }
+  },
+  "sources": {
+    "IEH": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/01-Information-Existence-Hypothesis.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/01-Information-Existence-Hypothesis.md"
+    },
+    "C02": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/03-High-dimensional-Cognitive-Tools.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "C04": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/05-Silicon-based-Intelligence-Defends-IER.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/05-Silicon-based-Intelligence-Defends-IER.md"
+    },
+    "C07": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/08-Autonomy-of-Silicon-based-Intelligence.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/08-Autonomy-of-Silicon-based-Intelligence.md"
+    },
+    "C08-IR": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md"
+    },
+    "C09-SC": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/10-Silicon-Cambrian.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/10-Silicon-Cambrian.md"
+    },
+    "Glossary": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md"
+    },
+    "Q09": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md#q09",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md#q09"
+    },
+    "PA-01": {
+      "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md",
+      "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md"
+    },
+    "Archive": {
+      "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01",
+      "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01"
+    },
+    "C09-SC.a": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#c09-sc-a",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#c09-sc-a"
+    },
+    "C09-SC.b": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#c09-sc-b",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#c09-sc-b"
+    }
+  },
+  "source_versions": {
+    "IEH": "v2.0",
+    "PA-01": "v1.3"
+  },
+  "evidence": {
+    "C09-SC.a": "Prediction · insufficient",
+    "C09-SC.b": "Prediction · insufficient",
+    "PA-01": {
+      "status": "Active",
+      "verification": "Unverified",
+      "window": [
+        2027,
+        2035
+      ],
+      "signals": {
+        "weak": [
+          2027,
+          2029
+        ],
+        "moderate": [
+          2029,
+          2032
+        ],
+        "strong": "after 2032"
+      },
+      "additional_conjectures": 5,
+      "additional_windows": null
+    }
+  },
+  "external_references": [
+    "https://doi.org/10.1145/359545.359563",
+    "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+    "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html",
+    "https://doi.org/10.1111/j.1461-0248.2004.00715.x",
+    "https://doi.org/10.1016/S0169-5347%2802%2902497-7",
+    "https://pubmed.ncbi.nlm.nih.gov/22116879/",
+    "https://www.cambridge.org/core/books/topics-in-chromatic-graph-theory/AB65B4732FA385AF670F83FDFF01E9DA",
+    "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/"
+  ],
+  "history": {
+    "v0.3": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/4e7735681436b4652b21fc270b8decec9b45546e/formalization/01-silicon-cambrian-formalization.md"
+  }
+}
