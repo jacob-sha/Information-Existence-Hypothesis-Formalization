@@ -1,6 +1,11 @@
 {
   "schema_version": 1,
-  "theory_basis": {"title": "Information Existence Hypothesis", "version": "v2.0", "status": "in_preparation", "citation": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff"},
+  "theory_basis": {
+    "title": "Information Existence Hypothesis",
+    "version": "v2.0",
+    "status": "reference_snapshot",
+    "citation": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff"
+  },
   "author": "Jacob Sha",
   "orcid": "https://orcid.org/0009-0002-0142-2048",
   "repository": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization",
@@ -81,5 +86,34 @@
       "peer_reviewed": false,
       "ai_assisted": true
     }
-  ]
+  ],
+  "archive": {
+    "type": "Report",
+    "title": {
+      "zh": "信息存在性假说数学形式化研究系列",
+      "en": "Information Existence Hypothesis — Mathematical Formalization Series"
+    },
+    "version": "1.0",
+    "doi": "10.5281/zenodo.25786503",
+    "status": "reserved-unpublished",
+    "publication_date": "2026-12-31",
+    "release_commit": null,
+    "relations": {
+      "IsSupplementTo": [
+        "10.5281/zenodo.25715447"
+      ],
+      "References": [
+        "10.5281/zenodo.25716336"
+      ]
+    },
+    "license": "CC-BY-4.0",
+    "code_license": "MIT",
+    "pdf_attachments": [
+      "IEH-F01-v0.4-ZH.pdf",
+      "IEH-F01-v0.4-EN.pdf",
+      "IEH-F02-v0.1-ZH.pdf",
+      "IEH-F02-v0.1-EN.pdf"
+    ],
+    "baseline_commit": "a9f7a280734dbee239a39f0b50a95e93c1389114"
+  }
 }

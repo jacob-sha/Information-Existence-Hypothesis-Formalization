@@ -1,6 +1,8 @@
 # 信息存在性假说 · 数学形式化研究
 # Information Existence Hypothesis · Mathematical Formalization Series
 
+**Information Existence Hypothesis — Mathematical Formalization Series v1.0 · 2026-12-31 · DOI 10.5281/zenodo.25786503** · [引用与授权 / Rights](RIGHTS.md)
+
 **[Jacob Sha](https://orcid.org/0009-0002-0142-2048)** · 中文 / English · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [维护 / Guide](docs/repository-setup.md)
 
 从 IEH 的理论问题出发，给出可复核的数学模型、条件证明与可检验的猜测。各篇独立编号、独立修订。定义和证据评级以主仓为准，预测判据与历史以预测仓为准。
@@ -9,9 +11,9 @@ Each bilingual paper develops a question from IEH through explicit assumptions, 
 
 理论来源 · [信息存在性假说](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) / [Information Existence Hypothesis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [预测档案 / Predictions](https://github.com/jacob-sha/IEH-predictions)
 
-本文集依据 Jacob Sha 提出的信息存在性假说。IEH v2.0 为研究所据的准备稿，正式版本见[主仓引用记录](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff)。数学推导不计作预测命中。
+本文集依据 Jacob Sha 提出的信息存在性假说（IEH v2.0），正式版本见[主仓引用记录](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff)。数学推导不计作预测命中。
 
-The series draws on Jacob Sha’s Information Existence Hypothesis. IEH v2.0 is the working text. See the [theory citation record](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff) for the released version. Mathematical results do not count as empirical confirmation.
+The series draws on Jacob Sha’s Information Existence Hypothesis (IEH v2.0). See the [theory citation record](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff) for the released version. Mathematical results do not count as empirical confirmation.
 
 | 论文 / Paper | 研究问题 / Research question | 中文 | English | 来源 / Prediction | 引用 / Cite |
 |---|---|---|---|---|---|
@@ -74,7 +76,7 @@ IEH distinguishes the continuity of an individual from the persistence of its fo
 
 | 权威来源 · Source of record | 中文 | English |
 |---|---|---|
-| IEH v2.0（准备中 / in preparation） · 定义与理论 / Definitions and theory | [立论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/01-Information-Existence-Hypothesis.md) · [术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [推论八](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md) · [推论九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/10-Silicon-Cambrian.md) · [问题九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md#q09) | [Thesis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/01-Information-Existence-Hypothesis.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [VIII](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md) · [IX](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/10-Silicon-Cambrian.md) · [Q09](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md#q09) |
+| IEH v2.0 · 定义与理论 / Definitions and theory | [立论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/01-Information-Existence-Hypothesis.md) · [术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [推论八](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md) · [推论九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/10-Silicon-Cambrian.md) · [问题九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md#q09) | [Thesis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/01-Information-Existence-Hypothesis.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [VIII](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md) · [IX](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/10-Silicon-Cambrian.md) · [Q09](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md#q09) |
 | C09-SC · 预测 · 不足 / Prediction · insufficient | [个体分化](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#c09-sc-a) · [硅基寒武纪](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#c09-sc-b) | [C09-SC.a](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#c09-sc-a) · [C09-SC.b](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#c09-sc-b) |
 | PA-01 v1.3 · Active / Unverified | [从地球到火星](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md) · [预测索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01) | [From Earth to Mars](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md) · [Archive](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01) |
 

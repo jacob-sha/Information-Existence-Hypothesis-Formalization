@@ -1,5 +1,11 @@
 # 版本记录 · Version history
 
+## 系列 / Series v1.0 · 2026-12-31
+
+首份双语合集收录 F01 v0.4 与 F02 v0.1，保留 F01 v0.3 供回溯。合集编号不改变单篇版本。
+
+The first bilingual collection includes F01 v0.4 and F02 v0.1. F01 v0.3 remains available for historical reference. Paper versions are unchanged.
+
 ## IEH-F02 v0.1 · 式（A25）显示兼容性 / Equation A25
 
 - 中英文式（A25）改用 TeX 比较命令，避免网页解析时丢失比较关系。校验时还原原式，保留审定摘要。

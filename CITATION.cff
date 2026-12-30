@@ -1,10 +1,12 @@
 cff-version: 1.2.0
-message: Cite the specific paper, version, language and section using citations/ or citation.bib. Cite IEH and the prediction archive separately for source claims.
+date-released: 2026-12-31
+message: Original code is MIT licensed. Cite the specific paper, version, language and section using citations/ or citation.bib. Cite IEH and the prediction archive separately for source claims.
 title: Information Existence Hypothesis — Mathematical Formalization Series
 authors:
 - family-names: Sha
   given-names: Jacob
   orcid: "https://orcid.org/0009-0002-0142-2048"
+license: CC-BY-4.0
 repository-code: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization
 keywords:
 - Information Existence Hypothesis
@@ -20,7 +22,12 @@ keywords:
 - Autonomy of Silicon-based Intelligence
 - Economic growth
 - Political institutions
+version: "1.0"
+doi: "10.5281/zenodo.25786503"
 preferred-citation:
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25786503"
   type: unpublished
   title: Information Existence Hypothesis — Mathematical Formalization Series
   authors:
