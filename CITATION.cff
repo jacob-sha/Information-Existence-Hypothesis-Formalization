@@ -1,10 +1,9 @@
 cff-version: 1.2.0
-message: Please cite the manuscript, its version and the section or local claim ID used. Cite IEH and PA-01 separately for their definitions and predictions.
-title: Information Existence Hypothesis — Formalization Notes
+message: Cite the specific paper, version, language and section using citations/ or citation.bib. Cite IEH and the prediction archive separately for source claims.
+title: Information Existence Hypothesis — Mathematical Formalization Series
 authors:
 - family-names: Sha
   given-names: Jacob
-version: v0.4
 repository-code: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization
 keywords:
 - Information Existence Hypothesis
@@ -14,12 +13,9 @@ keywords:
 - Informational Ecological Niche
 - Allopatric Speciation
 - Silicon Cambrian
-preferred-citation:
-  type: unpublished
-  title: 'Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis'
-  authors:
-  - family-names: Sha
-    given-names: Jacob
-  version: v0.4
-  url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization
-  notes: IEH-F01. Bilingual exploratory manuscript, not peer reviewed. 硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导
+- Silicon-based Intelligence
+- Super Prosperity Phase
+- Information Existence Right
+- Autonomy of Silicon-based Intelligence
+- Economic growth
+- Political institutions

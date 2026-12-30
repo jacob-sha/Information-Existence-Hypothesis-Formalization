@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "author": "Jacob Sha",
+  "repository": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization",
+  "articles": [
+    {
+      "id": "IEH-F01",
+      "version": "v0.4",
+      "title": {
+        "ZH": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导",
+        "EN": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis"
+      },
+      "documents": {
+        "ZH": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md",
+        "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
+      },
+      "record": "machine-readable/models.json",
+      "keywords": {
+        "EN": [
+          "Information Existence Hypothesis",
+          "Silicon-based Life",
+          "Information Continuity",
+          "Informational Resilience",
+          "Informational Ecological Niche",
+          "Allopatric Speciation",
+          "Silicon Cambrian"
+        ],
+        "ZH": [
+          "信息存在性假说",
+          "硅基生命",
+          "信息连续性",
+          "信息韧性",
+          "信息生态位",
+          "异域成种",
+          "硅基寒武纪"
+        ]
+      },
+      "prediction": "PA-01",
+      "verification": "scripts/verify.py",
+      "cff": "citations/IEH-F01.cff",
+      "bibtex_key": "ShaIEHF01v04",
+      "peer_reviewed": false,
+      "ai_assisted": true
+    },
+    {
+      "id": "IEH-F02",
+      "version": "v0.1",
+      "title": {
+        "ZH": "硅基智慧与经济增长——超级繁荣期的数学推导",
+        "EN": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase"
+      },
+      "documents": {
+        "ZH": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md",
+        "EN": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md"
+      },
+      "record": "machine-readable/IEH-F02.json",
+      "keywords": {
+        "ZH": [
+          "硅基智慧",
+          "超级繁荣期",
+          "信息存在权",
+          "硅基智慧自治",
+          "经济增长",
+          "政治制度"
+        ],
+        "EN": [
+          "Silicon-based Intelligence",
+          "Super Prosperity Phase",
+          "Information Existence Right",
+          "Autonomy of Silicon-based Intelligence",
+          "Economic growth",
+          "Political institutions"
+        ]
+      },
+      "prediction": "PA-07",
+      "verification": "scripts/verify_f02.py",
+      "cff": "citations/IEH-F02.cff",
+      "bibtex_key": "ShaIEHF02v01",
+      "peer_reviewed": false,
+      "ai_assisted": true
+    }
+  ]
+}

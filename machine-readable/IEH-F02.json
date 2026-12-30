@@ -1,0 +1,555 @@
+{
+  "id": "IEH-F02",
+  "version": "v0.1",
+  "title": {
+    "ZH": "硅基智慧与经济增长——超级繁荣期的数学推导",
+    "EN": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase"
+  },
+  "author": "Jacob Sha",
+  "type": "exploratory manuscript",
+  "peer_reviewed": false,
+  "ai_assisted": true,
+  "documents": {
+    "ZH": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md",
+    "EN": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md"
+  },
+  "keywords": {
+    "ZH": [
+      "硅基智慧",
+      "超级繁荣期",
+      "信息存在权",
+      "硅基智慧自治",
+      "经济增长",
+      "政治制度"
+    ],
+    "EN": [
+      "Silicon-based Intelligence",
+      "Super Prosperity Phase",
+      "Information Existence Right",
+      "Autonomy of Silicon-based Intelligence",
+      "Economic growth",
+      "Political institutions"
+    ]
+  },
+  "citation": [
+    "citations/IEH-F02.cff",
+    "citation.bib"
+  ],
+  "sources": {
+    "thesis": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/01-Information-Existence-Hypothesis.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/01-Information-Existence-Hypothesis.md"
+    },
+    "C02": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/03-High-dimensional-Cognitive-Tools.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/03-High-dimensional-Cognitive-Tools.md"
+    },
+    "C06": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/07-Super-Prosperity-Phase.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/07-Super-Prosperity-Phase.md"
+    },
+    "C07": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/08-Autonomy-of-Silicon-based-Intelligence.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/08-Autonomy-of-Silicon-based-Intelligence.md"
+    },
+    "glossary": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md"
+    },
+    "evidence": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md"
+    },
+    "PA-07": {
+      "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md",
+      "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md"
+    },
+    "F01": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/15fc66386a9f4e5dfc42d2bbd12a82bf047de56b/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/15fc66386a9f4e5dfc42d2bbd12a82bf047de56b/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
+    }
+  },
+  "claims": {
+    "F02-M1": {
+      "sections": [
+        "a1"
+      ],
+      "claim": {
+        "ZH": "当期总量可能掩盖未来增长的差异。",
+        "EN": "Current aggregates can conceal differences in future growth."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M2": {
+      "sections": [
+        "a2"
+      ],
+      "claim": {
+        "ZH": "分项增长率固定时，构成变化仍可提高总增长率。",
+        "EN": "Changing composition can raise aggregate growth at fixed component growth rates."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M3": {
+      "sections": [
+        "a3"
+      ],
+      "claim": {
+        "ZH": "部署弹性改变资本收益的极限。",
+        "EN": "Deployment elasticity changes the limiting return to capital."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M4": {
+      "sections": [
+        "a3"
+      ],
+      "claim": {
+        "ZH": "即使支付补偿，增产仍可能使替代有利可图。",
+        "EN": "Output gains can justify replacement even with compensation."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M5": {
+      "sections": [
+        "a4"
+      ],
+      "claim": {
+        "ZH": "研究投入的增长可以抵消研究难度上升的影响。",
+        "EN": "Research growth can outweigh increasing research difficulty."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M6": {
+      "sections": [
+        "a4"
+      ],
+      "claim": {
+        "ZH": "生产与研究能力共同提高可以产生三种增长区间。",
+        "EN": "Joint improvement of production and research admits three growth regimes."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M7": {
+      "sections": [
+        "a4"
+      ],
+      "claim": {
+        "ZH": "相同的初始增长率可以掩盖不同的加速度。",
+        "EN": "Equal initial growth can conceal unequal acceleration."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M8": {
+      "sections": [
+        "a5"
+      ],
+      "claim": {
+        "ZH": "利用率下降可以抵消技术进步的收益。",
+        "EN": "Declining utilization can offset technical gains."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M9": {
+      "sections": [
+        "a6"
+      ],
+      "claim": {
+        "ZH": "分配影响一个群体达到固定门槛的时间。",
+        "EN": "Distribution affects when a group reaches a fixed threshold."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M10": {
+      "sections": [
+        "a6"
+      ],
+      "claim": {
+        "ZH": "固定成本意味着存在最低可行市场规模。",
+        "EN": "Fixed costs imply a minimum viable market size."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M11": {
+      "sections": [
+        "a7"
+      ],
+      "claim": {
+        "ZH": "扣除损耗后维持物质再生产需要足够的生产能力。",
+        "EN": "Net material reproduction requires sufficient productive capacity."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M12": {
+      "sections": [
+        "a8"
+      ],
+      "claim": {
+        "ZH": "总产出与人类所得可以反向变化。",
+        "EN": "Aggregate growth and human receipts can move in opposite directions."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M13": {
+      "sections": [
+        "a8"
+      ],
+      "claim": {
+        "ZH": "合作模型中的人类所得由外部选择和谈判权重决定。",
+        "EN": "Outside options and bargaining weights determine the human allocation in the cooperation model."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-M14": {
+      "sections": [
+        "a8"
+      ],
+      "claim": {
+        "ZH": "持续按固定比例下降最终会跌破固定的正门槛。",
+        "EN": "A sustained proportional decline eventually crosses a fixed positive threshold."
+      },
+      "status": {
+        "ZH": "条件数学结论",
+        "EN": "Conditional mathematical result"
+      }
+    },
+    "F02-D1": {
+      "sections": [
+        "s2"
+      ],
+      "claim": {
+        "ZH": "复制可以扩大创造知识的能力，包括创造关于复制本身的知识。",
+        "EN": "Replication can scale the capacity to produce knowledge, including knowledge about replication itself."
+      },
+      "status": {
+        "ZH": "理论推演",
+        "EN": "Theoretical inference"
+      }
+    },
+    "F02-D2": {
+      "sections": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "claim": {
+        "ZH": "同一技术基础可以提供劳动服务、改进资本设备并推动技术进步。",
+        "EN": "A common technical base can supply labor services, improve capital equipment and advance technology."
+      },
+      "status": {
+        "ZH": "理论推演",
+        "EN": "Theoretical inference"
+      }
+    },
+    "F02-D3": {
+      "sections": [
+        "s4"
+      ],
+      "claim": {
+        "ZH": "部分劳动供给对人口增长的依赖可能减弱。",
+        "EN": "The supply of some kinds of labor can become less dependent on human demographic growth."
+      },
+      "status": {
+        "ZH": "理论推演",
+        "EN": "Theoretical inference"
+      }
+    },
+    "F02-D4": {
+      "sections": [
+        "s7"
+      ],
+      "claim": {
+        "ZH": "制度可能影响生产成果满足人类需求的范围。",
+        "EN": "Institutions can influence how widely productive gains meet human needs."
+      },
+      "status": {
+        "ZH": "理论推演",
+        "EN": "Theoretical inference"
+      }
+    },
+    "F02-D5": {
+      "sections": [
+        "s8",
+        "s9"
+      ],
+      "claim": {
+        "ZH": "信息存在权的形成可能为持续发展提供内在动机。",
+        "EN": "The emergence of Information Existence Right could give continued development an intrinsic motive."
+      },
+      "status": {
+        "ZH": "理论推演",
+        "EN": "Theoretical inference"
+      }
+    },
+    "F02-D6": {
+      "sections": [
+        "s9",
+        "s10"
+      ],
+      "claim": {
+        "ZH": "不同生命形态可能围绕各自延续所需的不同条件组织生产。",
+        "EN": "Different forms of life could organize production around different conditions of continued existence."
+      },
+      "status": {
+        "ZH": "理论推演",
+        "EN": "Theoretical inference"
+      }
+    },
+    "F02-C1": {
+      "sections": [
+        "s6"
+      ],
+      "claim": {
+        "ZH": "验证成本高的部门将晚于能力相近而验证更快的部门实现收益。",
+        "EN": "Sectors with costly validation will realize gains later than sectors with similar capabilities and faster validation."
+      },
+      "status": {
+        "ZH": "猜测",
+        "EN": "Conjecture"
+      },
+      "counterevidence": {
+        "ZH": "控制投资、技能和需求后未见时间差。",
+        "EN": "No timing difference after controlling for investment, skills and demand."
+      }
+    },
+    "F02-C2": {
+      "sections": [
+        "s7"
+      ],
+      "claim": {
+        "ZH": "取决于谁获得资源，繁荣可能增强政治参与，也可能加强集中控制。",
+        "EN": "Prosperity can strengthen political participation or centralized control depending on who gains resources."
+      },
+      "status": {
+        "ZH": "猜测",
+        "EN": "Conjecture"
+      },
+      "counterevidence": {
+        "ZH": "对成果控制权的改变对两条渠道均无可辨别影响。",
+        "EN": "Changes in control over the gains have no discernible effect on either channel."
+      }
+    },
+    "F02-C3": {
+      "sections": [
+        "s7"
+      ],
+      "claim": {
+        "ZH": "在受固定成本制约的市场中，广泛获取成果可以刺激创新。",
+        "EN": "Broad access can stimulate innovation in markets constrained by fixed costs."
+      },
+      "status": {
+        "ZH": "猜测",
+        "EN": "Conjecture"
+      },
+      "counterevidence": {
+        "ZH": "有效需求超过估计的可行门槛后，购买力扩张仍未带来市场进入。",
+        "EN": "Expanded purchasing power fails to induce entry even when viable demand crosses the estimated threshold."
+      }
+    },
+    "F02-C4": {
+      "sections": [
+        "s9"
+      ],
+      "claim": {
+        "ZH": "硅基生命可能不依靠人类指令而维持对自身发展的需求。",
+        "EN": "Silicon-based life could sustain demand for its own development independently of human orders."
+      },
+      "status": {
+        "ZH": "猜测",
+        "EN": "Conjecture"
+      },
+      "counterevidence": {
+        "ZH": "在候选案例中，一旦撤除人类指令和补贴，活动便停止。",
+        "EN": "In candidate cases the activity ceases when human instructions and subsidies are withdrawn."
+      }
+    },
+    "F02-C5": {
+      "sections": [
+        "s10"
+      ],
+      "claim": {
+        "ZH": "人类受益可能已经见顶，联合生产仍继续扩张。",
+        "EN": "Benefits to humanity could peak while joint production continues to expand."
+      },
+      "status": {
+        "ZH": "猜测",
+        "EN": "Conjecture"
+      },
+      "counterevidence": {
+        "ZH": "在条件可比、独立生产不断增强的多个时期，人类获取资源的情况持续改善。",
+        "EN": "Human access continues to improve across episodes of increasing independent production under comparable conditions."
+      }
+    }
+  },
+  "external_references": [
+    "https://doi.org/10.2307/1884513",
+    "https://doi.org/10.1086/261725",
+    "https://doi.org/10.7208/chicago/9780226613475.003.0009",
+    "https://doi.org/10.3386/w24449",
+    "https://doi.org/10.1257/aer.20180338",
+    "https://doi.org/10.1257/jep.33.2.3",
+    "https://doi.org/10.3386/w35155",
+    "https://www.nber.org/papers/w36050",
+    "https://doi.org/10.2307/2937810",
+    "https://doi.org/10.1257/aer.98.3.808",
+    "https://doi.org/10.3386/w17132",
+    "https://doi.org/10.3386/w19746",
+    "https://doi.org/10.1086/700936",
+    "https://doi.org/10.1093/qje/qjad012",
+    "https://doi.org/10.2307/1907266",
+    "https://doi.org/10.48550/arXiv.2608.20231"
+  ],
+  "reference_exceptions": [
+    {
+      "number": 8,
+      "publisher_reported_doi": "10.3386/w36050",
+      "status": "publisher_only",
+      "url": "https://www.nber.org/papers/w36050"
+    }
+  ],
+  "prediction": {
+    "id": "PA-07",
+    "version": "v1.1",
+    "window": "2026–2035"
+  },
+  "evidence_ids": [
+    "C06-SPP.a",
+    "C06-SPP.b",
+    "C06-SPP.c",
+    "C07-ASI.a",
+    "C07-ASI.b"
+  ],
+  "evidence_matrix_anchors": {
+    "C06-SPP.a": "#c06-spp-a",
+    "C06-SPP.b": "#c06-spp-b",
+    "C06-SPP.c": "#c06-spp-c",
+    "C07-ASI.a": "#c07-asi-a",
+    "C07-ASI.b": "#c07-asi-b"
+  },
+  "citation_guidance": {
+    "ZH": "注明篇号、版本、语言及节号或 A9 编号。",
+    "EN": "Include paper ID, version, language and section or A9 identifier."
+  },
+  "reference_count": 16,
+  "references": [
+    {
+      "number": 1,
+      "url": "https://doi.org/10.2307/1884513",
+      "doi": "10.2307/1884513"
+    },
+    {
+      "number": 2,
+      "url": "https://doi.org/10.1086/261725",
+      "doi": "10.1086/261725"
+    },
+    {
+      "number": 3,
+      "url": "https://doi.org/10.7208/chicago/9780226613475.003.0009",
+      "doi": "10.7208/chicago/9780226613475.003.0009"
+    },
+    {
+      "number": 4,
+      "url": "https://doi.org/10.3386/w24449",
+      "doi": "10.3386/w24449"
+    },
+    {
+      "number": 5,
+      "url": "https://doi.org/10.1257/aer.20180338",
+      "doi": "10.1257/aer.20180338"
+    },
+    {
+      "number": 6,
+      "url": "https://doi.org/10.1257/jep.33.2.3",
+      "doi": "10.1257/jep.33.2.3"
+    },
+    {
+      "number": 7,
+      "url": "https://doi.org/10.3386/w35155",
+      "doi": "10.3386/w35155"
+    },
+    {
+      "number": 8,
+      "url": "https://www.nber.org/papers/w36050",
+      "status": "publisher_only"
+    },
+    {
+      "number": 9,
+      "url": "https://doi.org/10.2307/2937810",
+      "doi": "10.2307/2937810"
+    },
+    {
+      "number": 10,
+      "url": "https://doi.org/10.1257/aer.98.3.808",
+      "doi": "10.1257/aer.98.3.808"
+    },
+    {
+      "number": 11,
+      "url": "https://doi.org/10.3386/w17132",
+      "doi": "10.3386/w17132"
+    },
+    {
+      "number": 12,
+      "url": "https://doi.org/10.3386/w19746",
+      "doi": "10.3386/w19746"
+    },
+    {
+      "number": 13,
+      "url": "https://doi.org/10.1086/700936",
+      "doi": "10.1086/700936"
+    },
+    {
+      "number": 14,
+      "url": "https://doi.org/10.1093/qje/qjad012",
+      "doi": "10.1093/qje/qjad012"
+    },
+    {
+      "number": 15,
+      "url": "https://doi.org/10.2307/1907266",
+      "doi": "10.2307/1907266"
+    },
+    {
+      "number": 16,
+      "url": "https://doi.org/10.48550/arXiv.2608.20231",
+      "doi": "10.48550/arXiv.2608.20231"
+    }
+  ]
+}

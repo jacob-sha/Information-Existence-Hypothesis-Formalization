@@ -1,4 +1,4 @@
-"""Check the F01 bilingual manuscript and local links. No network or third-party packages."""
+"""Validate the bilingual series, citation records and local links. No network or third-party packages."""
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import json
@@ -47,7 +47,7 @@ def check_pair():
         for ref in rec["sources"].values():
             require(ref[lang] in doc + read(ROOT / "README.md"), ref[lang])
     require(pair[0] == pair[1], "language mismatch")
-    for name in rec["citation"]:
+    for name in ("citations/IEH-F01.cff", "citation.bib"):
         data = read(ROOT / name).replace("\n", " ")
         require(rec["title"]["EN"] in data and rec["version"] in data, name)
     print("F01: 2 texts, 20 anchors each, 29 identical math blocks, 19 equations, 9 tables, 11 claims.")
@@ -69,6 +69,72 @@ def check_links():
     print(f"Local links and explicit anchors: {count} passed.")
 
 
+def check_series():
+    catalog = json.loads(read(ROOT / "machine-readable/series.json"))
+    seen = set()
+    bib = read(ROOT / "citation.bib")
+    home = read(ROOT / "README.md")
+    for entry in catalog["articles"]:
+        key = entry["id"]
+        require(key not in seen and key in home, key)
+        seen.add(key)
+        paper = json.loads(read(ROOT / entry["record"]))
+        for field in ("id", "title", "version", "documents", "keywords"):
+            require(entry[field] == paper[field], field)
+        require((ROOT / entry["verification"]).is_file(), key)
+        cff = read(ROOT / entry["cff"])
+        require(entry["title"]["EN"] in cff and entry["version"] in cff, key)
+        require(bib.count("{" + entry["bibtex_key"] + ",") == 1, key)
+        anchors = []
+        for lang, path in entry["documents"].items():
+            doc = read(ROOT / path)
+            require(doc.startswith("# " + paper["title"][lang] + "\n"), path)
+            require(key + " · " + entry["version"] in doc and path in home, path)
+            ids = re.findall(r'<a id="([^"]+)"', doc)
+            require(len(ids) == len(set(ids)), path)
+            anchors.append(ids)
+            for name, claim in paper["claims"].items():
+                require(set(claim["sections"]) <= set(ids), name)
+                require("| " + name + " | " + claim["claim"][lang] + " |" in doc, name)
+                if "counterevidence" in claim:
+                    require(claim["counterevidence"][lang] in doc, name)
+        require(anchors[0] == anchors[1], key)
+    require({"IEH-F01", "IEH-F02"} <= seen, seen)
+    print("Catalog and citations:", sorted(seen))
+
+
+def check_f02():
+    rec = json.loads(read(ROOT / "machine-readable/IEH-F02.json"))
+    require(rec["version"] == "v0.1" and len(rec["claims"]) == 25, "F02 version/count")
+    expected = [str(i) for i in range(1, 33)] + ["A" + str(i) for i in range(1, 41)]
+    signatures = []
+    for lang, path in rec["documents"].items():
+        doc = read(ROOT / path)
+        require(re.findall(r"\\tag\{(A?\d+)\}", doc) == expected, "F02 equations")
+        require(doc.count("2026–2035") == 1 and doc.count("\n> ") == 4, "quotes/window")
+        require(len(re.findall(r"^## \d+\.", doc, re.M)) == 10, "sections")
+        require(len(re.findall(r"^### A\d\.", doc, re.M)) == 9, "appendices")
+        require(len(re.findall(r"^\d+\. ", doc, re.M)) == 16, "bibliography")
+        require(all(ref[lang] in doc for ref in rec["sources"].values()), lang)
+        require(all(link in doc for link in rec["external_references"]), lang)
+        require(len(rec["external_references"]) == rec["reference_count"] == 16, "sources")
+        for number, ref in enumerate(rec["references"], 1):
+            require(ref["number"] == number and rec["external_references"][number-1] == ref["url"], ref)
+            line = next(x for x in doc.splitlines() if x.startswith(str(number) + ". "))
+            require(ref["url"] in line, line)
+        for item in rec["evidence_ids"]:
+            require("| " + item + " |" in doc, item)
+        for ref in rec["reference_exceptions"]:
+            require(ref["url"] in doc and ref["publisher_reported_doi"] in doc, ref)
+        blocks = re.findall(r"\$\$(.*?)\$\$", doc, re.S)
+        lines = re.sub(r"\$\$.*?\$\$", "DISPLAY", doc, flags=re.S).splitlines()
+        signatures.append((blocks, [(not x, x.count("|"), re.findall(r"\$[^$]+\$|\[\d+(?:, \d+)*\]|F02-[MCD]\d+", x)) for x in lines]))
+    require(signatures[0] == signatures[1], "F02 alignment")
+    print("F02: aligned paragraphs and equations, 25 entries, 16 sources.")
+
+
 if __name__ == "__main__":
     check_pair()
+    check_f02()
+    check_series()
     check_links()

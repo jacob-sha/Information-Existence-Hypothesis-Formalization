@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite this paper by version and section.
+title: 'Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis'
+authors: &id001
+- family-names: Sha
+  given-names: Jacob
+version: v0.4
+url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md
+keywords:
+- Information Existence Hypothesis
+- Silicon-based Life
+- Information Continuity
+- Informational Resilience
+- Informational Ecological Niche
+- Allopatric Speciation
+- Silicon Cambrian
+preferred-citation:
+  type: unpublished
+  title: 'Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis'
+  authors: *id001
+  version: v0.4
+  url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md
+  notes: IEH-F01. 硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导. AI-assisted exploratory manuscript, not peer reviewed.

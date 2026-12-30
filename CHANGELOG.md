@@ -1,5 +1,11 @@
 # 版本记录 · Version history
 
+## IEH-F02 v0.1 · 系列目录 / Series catalog
+
+- 新增《硅基智慧与经济增长——超级繁荣期的数学推导》中英文稿及复算脚本。Add the bilingual economic growth paper and reproducible examples.
+- 增加分篇引用、机器目录和系列检查。保留 IEH-F01 v0.4 及其原索引和历史稿。Add per-paper citations and checks while preserving F01 and its original index.
+- PA-07 and IEH evidence assessments remain under their original repositories. No release is implied.
+
 ## IEH-F01 v0.4
 
 [中文](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) · [English](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md)

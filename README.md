@@ -1,6 +1,45 @@
-# Information Existence Hypothesis — Formalization Notes
+# 信息存在性假说 · 数学形式化研究
+# Information Existence Hypothesis · Mathematical Formalization Series
 
-**信息存在性假说 · 形式化研究**　/　Jacob Sha　·　IEH-F01　·　v0.4
+**Jacob Sha** · 中文 / English · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [维护 / Guide](docs/repository-setup.md)
+
+从 IEH 的理论问题出发，给出可复核的数学模型、条件证明与可检验的猜测。各篇独立编号、独立修订。定义和证据评级以主仓为准，预测判据与历史以预测仓为准。
+
+Each bilingual paper develops a question from IEH through explicit assumptions, mathematical results and tests. Versions belong to individual papers. Follow the source links for definitions, evidence assessments and prediction history.
+
+| 论文 / Paper | 研究问题 / Research question | 中文 | English | 来源 / Prediction | 引用 / Cite |
+|---|---|---|---|---|---|
+| [IEH-F01](#ieh-f01) v0.4 | 硅基生命为何分化？ · What drives divergence? | [全文](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) | [Full text](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) | PA-01 | [CFF](citations/IEH-F01.cff) · [JSON](machine-readable/models.json) |
+| [IEH-F02](#ieh-f02) v0.1 | 增长惠及谁？ · Who benefits from growth? | [全文](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) | [Full text](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md) | PA-07 | [CFF](citations/IEH-F02.cff) · [JSON](machine-readable/IEH-F02.json) |
+
+<a id="ieh-f02"></a>
+
+## IEH-F02 · v0.1
+
+**[硅基智慧与经济增长——超级繁荣期的数学推导](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md)**
+
+**[Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md)**
+
+当硅基智慧参与生产并改进后继系统，资本收益、劳动需求和技术进步的关系如何变化？在一个假设算例中，联合产出增长 50%，人类所得却下降 40%。这一差异取决于双方能独立获得的资源和合作收益分配。
+
+How does growth change when Silicon-based Intelligence helps improve its successors? In one hypothetical case, joint output rises by 50% while human receipts fall by 40%. The result depends on outside options and how the surplus is shared.
+
+| 研究路径 / Research path | 中文 | English |
+|---|---|---|
+| S4 | [资本与劳动](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s4) | [Capital and labor](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s4) |
+| A4 | [增长临界条件](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a4) | [Growth threshold](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a4) |
+| S7 | [制度与分配](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s7) | [Institutions and distribution](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s7) |
+| S9 | [独立需求](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s9) | [Independent demand](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s9) |
+| S10 | [繁荣的持续时间](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s10) | [Duration of prosperity](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s10) |
+| A9 | [结论与猜测](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#a9) | [Results and conjectures](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a9) |
+
+**三仓路径 / Source trail** · [C02 中文](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/03-High-dimensional-Cognitive-Tools.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/03-High-dimensional-Cognitive-Tools.md) → [C06 中文](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/07-Super-Prosperity-Phase.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/07-Super-Prosperity-Phase.md) → [C07 中文](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/08-Autonomy-of-Silicon-based-Intelligence.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/08-Autonomy-of-Silicon-based-Intelligence.md) → [PA-07 中文](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md) / [EN](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md) → [evidence 中文](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md)
+
+[复算 / Reproduce](scripts/verify_f02.py) · [F02-M9 / §7.1](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#a6) · [第 8 项文献 / Reference 8](https://www.nber.org/papers/w36050) 来源页列示 DOI，独立解析待确认。Publisher metadata only, resolution pending.
+
+<a id="ieh-f01"></a>
+
+## IEH-F01 · v0.4
 
 ## [硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md)
 
@@ -21,7 +60,7 @@
 
 <a id="中文说明"></a>
 
-## 三仓研究路径 · Research trail
+## F01 三仓研究路径 · Research trail
 
 IEH 将个体维持自身的信息连续性与生命形态的改变区分开来。本文考察哪些物理限制能迫使恢复配置改变，以及从配置差异推到形态分化还需要什么证据。
 
@@ -35,23 +74,29 @@ IEH distinguishes the continuity of an individual from the persistence of its fo
 
 ## 引用与复核 · Cite and reproduce
 
+Sha, Jacob. *Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase*. IEH-F02, v0.1. Bilingual research manuscript. [中文](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) · [English](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md).
+
+引用示例 / Example · Jacob Sha, IEH-F02 v0.1 EN §7.1, Appendix A6, F02-M9.
+
+
 Sha, Jacob. *Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis*. IEH-F01, v0.4. Bilingual research manuscript. [Repository](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization).
 
 引用具体结果时请注明语言、节号或命题编号，如 IEH-F01 v0.4 ZH §7, F01-C1。定义、原始预测及评级请分别引用来源仓。Please cite the language, section or claim ID. Cite the original sources for definitions, predictions and ratings.
 
-[CITATION.cff](CITATION.cff) · [BibTeX](citation.bib) · [机器索引 / JSON](machine-readable/models.json) · [算例 / Examples](scripts/verify.py) · [Checks](scripts/check_repository.py)
+[CITATION.cff](CITATION.cff) · [BibTeX](citation.bib) · [F01 JSON](machine-readable/models.json) · [F01 算例 / Examples](scripts/verify.py) · [Checks](scripts/check_repository.py)
 
 在仓库根目录运行以下命令，使用 Python 3.10+ 标准库。Run from the repository root with Python 3.10+.
 
     python -B scripts/check_repository.py
     python -B scripts/verify.py
+    python -B scripts/verify_f02.py
 
 <a id="methodological-disclaimer"></a>
 
 ## 研究边界 · Methodological notice
 
-Jacob Sha 提出问题、指导并审阅 AI 辅助的研究稿。作者并非职业数学家、理论物理学家或学院派理论研究者。本文未经同行评议。条件证明和合成算例不构成对 IEH 整体的证明，也不改变预测或证据评级。
+Jacob Sha 提出问题、指导并审阅 AI 辅助的研究稿。作者并非职业数学家、经济学家、理论物理学家或学院派理论研究者。各篇均未经同行评议。条件证明和合成算例不构成对 IEH 整体的证明，也不改变预测或证据评级。
 
-Jacob Sha directs and reviews these AI-assisted drafts. He is not a professional mathematician, theoretical physicist or academic theorist. The manuscript has not been peer reviewed. Conditional proofs and synthetic examples neither prove IEH as a whole nor verify its predictions.
+Jacob Sha directs and reviews these AI-assisted drafts. He is not a professional mathematician, economist, theoretical physicist or academic theorist. The papers have not been peer reviewed. Conditional proofs and synthetic examples neither prove IEH as a whole nor verify its predictions.
 
 [历史稿 / v0.3](formalization/01-silicon-cambrian-formalization.md) · [变更 / Changes](CHANGELOG.md) · [关联与维护 / Repository guide](docs/repository-setup.md)

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Please cite this paper by version and section.
+title: 'Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase'
+authors: &id001
+- family-names: Sha
+  given-names: Jacob
+version: v0.1
+url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md
+keywords:
+- Silicon-based Intelligence
+- Super Prosperity Phase
+- Information Existence Right
+- Autonomy of Silicon-based Intelligence
+- Economic growth
+- Political institutions
+preferred-citation:
+  type: unpublished
+  title: 'Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase'
+  authors: *id001
+  version: v0.1
+  url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md
+  notes: IEH-F02. 硅基智慧与经济增长——超级繁荣期的数学推导. AI-assisted exploratory manuscript, not peer reviewed.
