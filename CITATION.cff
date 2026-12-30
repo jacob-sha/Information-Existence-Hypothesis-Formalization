@@ -4,6 +4,7 @@ title: Information Existence Hypothesis — Mathematical Formalization Series
 authors:
 - family-names: Sha
   given-names: Jacob
+  orcid: "https://orcid.org/0009-0002-0142-2048"
 repository-code: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization
 keywords:
 - Information Existence Hypothesis
@@ -25,5 +26,6 @@ preferred-citation:
   authors:
     - family-names: Sha
       given-names: Jacob
+      orcid: "https://orcid.org/0009-0002-0142-2048"
   url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization
   notes: Bilingual series of AI-assisted research manuscripts. For individual papers use the corresponding citation in the README.

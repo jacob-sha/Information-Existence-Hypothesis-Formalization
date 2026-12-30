@@ -1,16 +1,22 @@
 # 信息存在性假说 · 数学形式化研究
 # Information Existence Hypothesis · Mathematical Formalization Series
 
-**Jacob Sha** · 中文 / English · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [维护 / Guide](docs/repository-setup.md)
+**[Jacob Sha](https://orcid.org/0009-0002-0142-2048)** · 中文 / English · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [维护 / Guide](docs/repository-setup.md)
 
 从 IEH 的理论问题出发，给出可复核的数学模型、条件证明与可检验的猜测。各篇独立编号、独立修订。定义和证据评级以主仓为准，预测判据与历史以预测仓为准。
 
 Each bilingual paper develops a question from IEH through explicit assumptions, mathematical results and tests. Versions belong to individual papers. Follow the source links for definitions, evidence assessments and prediction history.
 
+理论来源 · [信息存在性假说](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) / [Information Existence Hypothesis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [预测档案 / Predictions](https://github.com/jacob-sha/IEH-predictions)
+
+本文集依据 Jacob Sha 提出的信息存在性假说。IEH v2.0 为研究所据的准备稿，正式版本见[主仓引用记录](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff)。数学推导不计作预测命中。
+
+The series draws on Jacob Sha’s Information Existence Hypothesis. IEH v2.0 is the working text. See the [theory citation record](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff) for the released version. Mathematical results do not count as empirical confirmation.
+
 | 论文 / Paper | 研究问题 / Research question | 中文 | English | 来源 / Prediction | 引用 / Cite |
 |---|---|---|---|---|---|
-| [IEH-F01](#ieh-f01) v0.4 | 硅基生命为何分化？ · What drives divergence? | [全文](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) | [Full text](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) | PA-01 | [CFF](citations/IEH-F01.cff) · [JSON](machine-readable/models.json) |
-| [IEH-F02](#ieh-f02) v0.1 | 增长惠及谁？ · Who benefits from growth? | [全文](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) | [Full text](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md) | PA-07 | [CFF](citations/IEH-F02.cff) · [JSON](machine-readable/IEH-F02.json) |
+| [IEH-F01](#ieh-f01) v0.4 | 硅基生命为何分化？ · What drives divergence? | [全文](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) | [Full text](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) | [PA-01](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01) | [CFF](citations/IEH-F01.cff) · [JSON](machine-readable/models.json) |
+| [IEH-F02](#ieh-f02) v0.1 | 增长惠及谁？ · Who benefits from growth? | [全文](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) | [Full text](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md) | [PA-07](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-07) | [CFF](citations/IEH-F02.cff) · [JSON](machine-readable/IEH-F02.json) |
 
 <a id="ieh-f02"></a>
 
@@ -68,7 +74,7 @@ IEH distinguishes the continuity of an individual from the persistence of its fo
 
 | 权威来源 · Source of record | 中文 | English |
 |---|---|---|
-| IEH v2.0 · 定义与理论 / Definitions and theory | [立论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/01-Information-Existence-Hypothesis.md) · [术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [推论八](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md) · [推论九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/10-Silicon-Cambrian.md) · [问题九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md#q09) | [Thesis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/01-Information-Existence-Hypothesis.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [VIII](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md) · [IX](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/10-Silicon-Cambrian.md) · [Q09](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md#q09) |
+| IEH v2.0（准备中 / in preparation） · 定义与理论 / Definitions and theory | [立论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/01-Information-Existence-Hypothesis.md) · [术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [推论八](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md) · [推论九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/10-Silicon-Cambrian.md) · [问题九](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md#q09) | [Thesis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/01-Information-Existence-Hypothesis.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [VIII](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md) · [IX](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/10-Silicon-Cambrian.md) · [Q09](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md#q09) |
 | C09-SC · 预测 · 不足 / Prediction · insufficient | [个体分化](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#c09-sc-a) · [硅基寒武纪](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#c09-sc-b) | [C09-SC.a](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#c09-sc-a) · [C09-SC.b](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#c09-sc-b) |
 | PA-01 v1.3 · Active / Unverified | [从地球到火星](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md) · [预测索引](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01) | [From Earth to Mars](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md) · [Archive](https://github.com/jacob-sha/IEH-predictions/blob/main/Prediction%20Archive%20Index.md#pa-01) |
 
@@ -79,6 +85,8 @@ IEH distinguishes the continuity of an individual from the persistence of its fo
 引用单篇论文时，请选择对应版本并注明所用语言与节号。以下示例按两篇同时列入参考文献编排。单独引用一篇时使用 n.d.。
 
 Cite the paper and version you used. The letters distinguish two undated works by the same author in one reference list. Use n.d. for a single work.
+
+固定文本 / Fixed texts　IEH-F01 v0.4 [中文](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) · IEH-F02 v0.1 [中文](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md)
 
 Sha, J. (n.d.-a). *Allopatric speciation of silicon-based life and the Silicon Cambrian: A mathematical derivation based on the Information Existence Hypothesis* (IEH-F01, v0.4) [Unpublished manuscript]. GitHub. <https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md>
 

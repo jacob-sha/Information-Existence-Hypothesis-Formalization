@@ -1,6 +1,8 @@
 {
   "schema_version": 1,
+  "theory_basis": {"title": "Information Existence Hypothesis", "version": "v2.0", "status": "in_preparation", "citation": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/CITATION.cff"},
   "author": "Jacob Sha",
+  "orcid": "https://orcid.org/0009-0002-0142-2048",
   "repository": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization",
   "articles": [
     {
