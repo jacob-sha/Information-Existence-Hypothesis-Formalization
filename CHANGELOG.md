@@ -1,5 +1,10 @@
 # 版本记录 · Version history
 
+## IEH-F02 v0.1 · 式（A25）显示兼容性 / Equation A25
+
+- 中英文式（A25）改用 TeX 比较命令，避免网页解析时丢失比较关系。校验时还原原式，保留审定摘要。
+- Use TeX comparison commands in both languages. Check the full relation and restore the original symbols for the existing manuscript hashes.
+
 ## IEH-F02 v0.1 · GitHub 数学排版与引用 / Math display and citations
 
 - 双语稿采用数学围栏和受保护的行内公式，编号移至公式外并提供独立锚点。The checker restores the approved source for comparison, including the original equation numbers.

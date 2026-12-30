@@ -1008,7 +1008,7 @@ If growth rates differ, put $`C=n(P-W_0)/d_0`$. With both dates positive,
 **(A25)**
 
 ```math
-T_B<T_A\quad\Longleftrightarrow\quad\frac{g_B}{g_A}>\frac{\ln(C/x_B)}{\ln(C/x_A)}.
+T_B\lt T_A\quad\Longleftrightarrow\quad\frac{g_B}{g_A}\gt \frac{\ln(C/x_B)}{\ln(C/x_A)}.
 ```
 
 Faster growth can offset a smaller share. Test group heterogeneity with individual budgets, service quality and actual use. Do not infer whole-country SPP dates from this calculation.

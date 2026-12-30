@@ -1008,7 +1008,7 @@ T_B-T_A=\frac1g\ln(x_A/x_B).
 **(A25)**
 
 ```math
-T_B<T_A\quad\Longleftrightarrow\quad\frac{g_B}{g_A}>\frac{\ln(C/x_B)}{\ln(C/x_A)}.
+T_B\lt T_A\quad\Longleftrightarrow\quad\frac{g_B}{g_A}\gt \frac{\ln(C/x_B)}{\ln(C/x_A)}.
 ```
 
 更快的增长可以抵消较小的份额。应利用个人预算、服务质量和实际使用情况检验组内差异。不能据此推算整个国家进入超级繁荣期的日期。

@@ -134,6 +134,13 @@ def check_math_layout(doc, lang):
         body = m["block"]
         require("`" not in body and "$" not in body and r"\tag" not in body,
                 f"{lang} nested delimiter or internal tag in block {len(blocks) + 1}")
+        if m["tag"] == "A25":
+            # Keep the comparison signs out of HTML-like angle-bracket pairs.
+            require(body == (r"T_B\lt T_A\quad\Longleftrightarrow\quad"
+                             r"\frac{g_B}{g_A}\gt \frac{\ln(C/x_B)}{\ln(C/x_A)}."),
+                    f"{lang} A25: check both comparisons, equivalence and fractions")
+            # Reverse only this presentation change for the original digest.
+            body = body.replace(r"\lt ", "<", 1).replace(r"\gt ", ">", 1)
         blocks.append(body)
         if m["tag"]:
             require(m["anchor"] == m["tag"], f"{lang} anchor {m['anchor']}")
