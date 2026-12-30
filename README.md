@@ -74,14 +74,23 @@ IEH distinguishes the continuity of an individual from the persistence of its fo
 
 ## 引用与复核 · Cite and reproduce
 
-Sha, Jacob. *Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase*. IEH-F02, v0.1. Bilingual research manuscript. [中文](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) · [English](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md).
+### 分篇引用 · APA
 
-引用示例 / Example · Jacob Sha, IEH-F02 v0.1 EN §7.1, Appendix A6, F02-M9.
+引用单篇论文时，请选择对应版本并注明所用语言与节号。以下示例按两篇同时列入参考文献编排。单独引用一篇时使用 n.d.。
 
+Cite the paper and version you used. The letters distinguish two undated works by the same author in one reference list. Use n.d. for a single work.
 
-Sha, Jacob. *Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis*. IEH-F01, v0.4. Bilingual research manuscript. [Repository](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization).
+Sha, J. (n.d.-a). *Allopatric speciation of silicon-based life and the Silicon Cambrian: A mathematical derivation based on the Information Existence Hypothesis* (IEH-F01, v0.4) [Unpublished manuscript]. GitHub. <https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md>
 
-引用具体结果时请注明语言、节号或命题编号，如 IEH-F01 v0.4 ZH §7, F01-C1。定义、原始预测及评级请分别引用来源仓。Please cite the language, section or claim ID. Cite the original sources for definitions, predictions and ratings.
+[中文原稿](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) · [IEH-F01 CFF](citations/IEH-F01.cff) · BibTeX `ShaIEHF01v04`
+
+Sha, J. (n.d.-b). *Silicon-based intelligence and economic growth: A mathematical derivation of the Super Prosperity Phase* (IEH-F02, v0.1) [Unpublished manuscript]. GitHub. <https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md>
+
+[中文原稿](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) · [IEH-F02 CFF](citations/IEH-F02.cff) · BibTeX `ShaIEHF02v01`
+
+定位示例 / Pinpoint examples · IEH-F01 v0.4 ZH §7, F01-C1 · IEH-F02 v0.1 EN §7.1, [Eq. (22)](formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#eq-22), Appendix A6, F02-M9.
+
+系列引用使用根目录 CFF。定义、预测与证据评级请分别引用原始来源。Use the root CFF for the series. Cite the original sources for definitions, predictions and evidence assessments.
 
 [CITATION.cff](CITATION.cff) · [BibTeX](citation.bib) · [F01 JSON](machine-readable/models.json) · [F01 算例 / Examples](scripts/verify.py) · [Checks](scripts/check_repository.py)
 

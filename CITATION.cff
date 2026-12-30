@@ -19,3 +19,11 @@ keywords:
 - Autonomy of Silicon-based Intelligence
 - Economic growth
 - Political institutions
+preferred-citation:
+  type: unpublished
+  title: Information Existence Hypothesis — Mathematical Formalization Series
+  authors:
+    - family-names: Sha
+      given-names: Jacob
+  url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization
+  notes: Bilingual series of AI-assisted research manuscripts. For individual papers use the corresponding citation in the README.

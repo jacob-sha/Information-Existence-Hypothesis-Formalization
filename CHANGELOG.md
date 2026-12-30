@@ -1,5 +1,10 @@
 # 版本记录 · Version history
 
+## IEH-F02 v0.1 · GitHub 数学排版与引用 / Math display and citations
+
+- 双语稿采用数学围栏和受保护的行内公式，编号移至公式外并提供独立锚点。The checker restores the approved source for comparison, including the original equation numbers.
+- 校正 F01 分篇引用路径，补充双篇 APA 引例及系列引用类型。Correct the F01 citation path, add per-paper APA examples and distinguish the manuscript series from software.
+
 ## IEH-F02 v0.1 · 系列目录 / Series catalog
 
 - 新增《硅基智慧与经济增长——超级繁荣期的数学推导》中英文稿及复算脚本。Add the bilingual economic growth paper and reproducible examples.

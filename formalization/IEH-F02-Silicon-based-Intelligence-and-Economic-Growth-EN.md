@@ -44,21 +44,33 @@ A country can build many factories in a few years. It would struggle to train te
 
 A familiar starting point in growth theory [1] is
 
-$$
-Y=AF(K,L).\tag{1}
-$$
+<a id="eq-1"></a>
 
-Here $Y$ is output, $A$ a technology or total factor productivity term, $K$ capital and $L$ labor. With a Cobb–Douglas technology,
+**(1)**
 
-$$
-Y=AK^\alpha L^{1-\alpha},\qquad 0<\alpha<1.\tag{2}
-$$
+```math
+Y=AF(K,L).
+```
 
-Writing $g_X=\dot X/X$ for a positive variable gives
+Here $`Y`$ is output, $`A`$ a technology or total factor productivity term, $`K`$ capital and $`L`$ labor. With a Cobb–Douglas technology,
 
-$$
-g_Y=g_A+\alpha g_K+(1-\alpha)g_L.\tag{3}
-$$
+<a id="eq-2"></a>
+
+**(2)**
+
+```math
+Y=AK^\alpha L^{1-\alpha},\qquad 0<\alpha<1.
+```
+
+Writing $`g_X=\dot X/X`$ for a positive variable gives
+
+<a id="eq-3"></a>
+
+**(3)**
+
+```math
+g_Y=g_A+\alpha g_K+(1-\alpha)g_L.
+```
 
 Human beings discover regularities in nature, develop resources, design equipment and organize production. Education and technology increase what people can accomplish. Endogenous growth theory makes investment in the creation of knowledge explicit [2]. Yet the capacity to create knowledge has historically depended in part on population, biological development, years of training and the length of a human working life.
 
@@ -76,23 +88,35 @@ Printing a million copies of Newton’s work does not give a society a million r
 
 For a specified class of tasks, write the effective human cognitive services available per period as
 
-$$
-H=N_Hhu_H,\tag{4}
-$$
+<a id="eq-4"></a>
 
-where $N_H$ is the number of qualified people, $h$ their average capacity on those tasks and $u_H$ the fraction used. For Silicon-based Intelligence, consider
+**(4)**
 
-$$
-S=u_SqB^\kappa,\qquad 0<\kappa\leq1.\tag{5}
-$$
+```math
+H=N_Hhu_H,
+```
 
-$B$ measures deployment at a standardized scale, $q$ the capability of a reference unit, $u_S$ the fraction available for scheduling and $\kappa$ the elasticity of effective capacity with respect to deployment. Assess $q$ on independently scored tasks at a fixed resource budget. A count of chips, copies or parameters cannot supply this measure by itself.
+where $`N_H`$ is the number of qualified people, $`h`$ their average capacity on those tasks and $`u_H`$ the fraction used. For Silicon-based Intelligence, consider
 
-With constant $\kappa$,
+<a id="eq-5"></a>
 
-$$
-g_S=g_{u_S}+g_q+\kappa g_B.\tag{6}
-$$
+**(5)**
+
+```math
+S=u_SqB^\kappa,\qquad 0<\kappa\leq1.
+```
+
+$`B`$ measures deployment at a standardized scale, $`q`$ the capability of a reference unit, $`u_S`$ the fraction available for scheduling and $`\kappa`$ the elasticity of effective capacity with respect to deployment. Assess $`q`$ on independently scored tasks at a fixed resource budget. A count of chips, copies or parameters cannot supply this measure by itself.
+
+With constant $`\kappa`$,
+
+<a id="eq-6"></a>
+
+**(6)**
+
+```math
+g_S=g_{u_S}+g_q+\kappa g_B.
+```
 
 Both scale and capability per unit can rise. Even if the growth rates of human and machine services are each constant, the combined rate can rise as the faster-growing component gains weight [A2](#a2).
 
@@ -112,27 +136,35 @@ When an existing system helps to produce a more capable successor, **Silicon-bas
 
 Partition physical capital at consistent prices:
 
-$$
-K=K_O+K_S.\tag{7}
-$$
+<a id="eq-7"></a>
 
-$K_S$ comprises the facilities that support Silicon-based Intelligence. $K_O$ is other productive capital. In a common service unit, allocate the available cognitive services once:
+**(7)**
 
-$$
-S=S_P+S_K+S_A+S_D+S_U.\tag{8}
-$$
+```math
+K=K_O+K_S.
+```
+
+$`K_S`$ comprises the facilities that support Silicon-based Intelligence. $`K_O`$ is other productive capital. In a common service unit, allocate the available cognitive services once:
+
+<a id="eq-8"></a>
+
+**(8)**
+
+```math
+S=S_P+S_K+S_A+S_D+S_U.
+```
 
 | Allocation | Use |
 |---|---|
-| $S_P$ | Current goods and services |
-| $S_K$ | Equipment, maintenance and resource development |
-| $S_A$ | General research and technological innovation |
-| $S_D$ | Development of Silicon-based Intelligence itself |
-| $S_U$ | Unused but available capacity |
+| $`S_P`$ | Current goods and services |
+| $`S_K`$ | Equipment, maintenance and resource development |
+| $`S_A`$ | General research and technological innovation |
+| $`S_D`$ | Development of Silicon-based Intelligence itself |
+| $`S_U`$ | Unused but available capacity |
 
-In (5) and (8), $u_S$ measures the fraction of installed capacity available to schedule. $S_U$ is the idle portion of that available pool. If utilization is measured from completed work instead, omit $S_U$ and apply (8) to services delivered. Where tasks are incommensurable, keep separate resource accounts.
+In (5) and (8), $`u_S`$ measures the fraction of installed capacity available to schedule. $`S_U`$ is the idle portion of that available pool. If utilization is measured from completed work instead, omit $`S_U`$ and apply (8) to services delivered. Where tasks are incommensurable, keep separate resource accounts.
 
-A discovery can be shared across sites. The compute, energy and time used to obtain it still have competing uses. Track the assets, the services they deliver and the knowledge retained after the work separately. When $K_S$ enters a production function through its services, exclude the same assets from the general equipment term.
+A discovery can be shared across sites. The compute, energy and time used to obtain it still have competing uses. Track the assets, the services they deliver and the knowledge retained after the work separately. When $`K_S`$ enters a production function through its services, exclude the same assets from the general equipment term.
 
 ### 3.2 Why model cognitive capability separately?
 
@@ -150,32 +182,48 @@ Consider two economies with equal capital, labor, skills, current output and pro
 
 At fixed technology and labor, (2) implies
 
-$$
-\lim_{K\to\infty}\frac{\partial Y}{\partial K}=0.\tag{9}
-$$
+<a id="eq-9"></a>
 
-An additional machine is of little use if nobody can operate it. Now allocate a fixed fraction $s$ of capital to facilities that supply the relevant labor services and the rest to other equipment. With sufficient energy, a constant conversion efficiency $\chi$ and task equivalence $\theta$, consider
+**(9)**
 
-$$
-Y=A[(1-s)K]^\alpha[L_H+\theta\chi sK]^{1-\alpha}.\tag{10}
-$$
+```math
+\lim_{K\to\infty}\frac{\partial Y}{\partial K}=0.
+```
 
-$L_H$ is human labor in effective service units. Facility costs and the fixed fraction devoted to production enter $\chi$. For $0<s<1$ and positive efficiencies,
+An additional machine is of little use if nobody can operate it. Now allocate a fixed fraction $`s`$ of capital to facilities that supply the relevant labor services and the rest to other equipment. With sufficient energy, a constant conversion efficiency $`\chi`$ and task equivalence $`\theta`$, consider
 
-$$
+<a id="eq-10"></a>
+
+**(10)**
+
+```math
+Y=A[(1-s)K]^\alpha[L_H+\theta\chi sK]^{1-\alpha}.
+```
+
+$`L_H`$ is human labor in effective service units. Facility costs and the fixed fraction devoted to production enter $`\chi`$. For $`0<s<1`$ and positive efficiencies,
+
+<a id="eq-11"></a>
+
+**(11)**
+
+```math
 \lim_{K\to\infty}\frac{\partial Y}{\partial K}
-=A(1-s)^\alpha(\theta\chi s)^{1-\alpha}>0.\tag{11}
-$$
+=A(1-s)^\alpha(\theta\chi s)^{1-\alpha}>0.
+```
 
 The derivative follows a fixed allocation of **total** capital. It is not the marginal product of ordinary equipment with all other inputs fixed.
 
-With diminishing effectiveness of deployment, replace $sK$ in the labor term by $(sK)^\kappa$. Then, for positive $\kappa$ and fixed $L_H$,
+With diminishing effectiveness of deployment, replace $`sK`$ in the labor term by $`(sK)^\kappa`$. Then, for positive $`\kappa`$ and fixed $`L_H`$,
 
-$$
-Y\sim CK^{\alpha+\kappa(1-\alpha)}.\tag{12}
-$$
+<a id="eq-12"></a>
 
-| Deployment elasticity | Asymptotic output elasticity of capital when $\alpha=0.4$ |
+**(12)**
+
+```math
+Y\sim CK^{\alpha+\kappa(1-\alpha)}.
+```
+
+| Deployment elasticity | Asymptotic output elasticity of capital when $`\alpha=0.4`$ |
 |---:|---:|
 | 0, fixed-service benchmark | 0.40 |
 | 0.25 | 0.55 |
@@ -183,21 +231,29 @@ $$
 | 0.75 | 0.85 |
 | 1.00 | 1.00 |
 
-For $0<\kappa<1$ the marginal return still tends to zero. An essential human task can impose a stronger limit [A3](#a3). Work on automation and weak links in production provides the relevant comparison [3, 8].
+For $`0<\kappa<1`$ the marginal return still tends to zero. An essential human task can impose a stronger limit [A3](#a3). Work on automation and weak links in production provides the relevant comparison [3, 8].
 
 ### Would a firm replace a worker who offered to work for free?
 
-Let $V_H$ and $V_S$ be the value produced by mutually exclusive human and AI methods for the same task, before the respective labor or AI costs. Include quality, time, errors and downstream effects consistently. Let $w_S$ include the incremental cost of the AI method. Even at a human wage of zero, AI yields a higher net return if
+Let $`V_H`$ and $`V_S`$ be the value produced by mutually exclusive human and AI methods for the same task, before the respective labor or AI costs. Include quality, time, errors and downstream effects consistently. Let $`w_S`$ include the incremental cost of the AI method. Even at a human wage of zero, AI yields a higher net return if
 
-$$
-V_S-V_H>w_S.\tag{13}
-$$
+<a id="eq-13"></a>
 
-Suppose instead that the firm continues to pay the worker’s previous wage and adds $\Delta W$. Switching still raises its net return if
+**(13)**
 
-$$
-V_S-V_H>w_S+\Delta W.\tag{14}
-$$
+```math
+V_S-V_H>w_S.
+```
+
+Suppose instead that the firm continues to pay the worker’s previous wage and adds $`\Delta W`$. Switching still raises its net return if
+
+<a id="eq-14"></a>
+
+**(14)**
+
+```math
+V_S-V_H>w_S+\Delta W.
+```
 
 Higher output, higher profits, higher income for the former worker and fewer hours of work can coexist. Whether the worker receives the payment depends on contracts, ownership and institutions. New tasks and complementary jobs also matter for aggregate employment [6].
 
@@ -207,49 +263,69 @@ Higher output, higher profits, higher income for the former worker and fewer hou
 
 Machine tools can manufacture machine tools. The question here is how far a system can change its own design, the methods used to improve that design and the productivity of future research.
 
-Let $Q_R$ denote effective research input and $\eta$ research efficiency:
+Let $`Q_R`$ denote effective research input and $`\eta`$ research efficiency:
 
-$$
-\dot A=\eta Q_R^\lambda A^\phi,\qquad 0<\lambda\leq1.\tag{15}
-$$
+<a id="eq-15"></a>
 
-With $\phi<1$ and fixed efficiency, maintaining a given proportional rate of progress requires rising research effort. Evidence from several fields motivates examining this possibility [5]. Allowing efficiency to change gives
+**(15)**
 
-$$
-\frac{\dot g_A}{g_A}=g_\eta+\lambda g_{Q_R}-(1-\phi)g_A.\tag{16}
-$$
+```math
+\dot A=\eta Q_R^\lambda A^\phi,\qquad 0<\lambda\leq1.
+```
+
+With $`\phi<1`$ and fixed efficiency, maintaining a given proportional rate of progress requires rising research effort. Evidence from several fields motivates examining this possibility [5]. Allowing efficiency to change gives
+
+<a id="eq-16"></a>
+
+**(16)**
+
+```math
+\frac{\dot g_A}{g_A}=g_\eta+\lambda g_{Q_R}-(1-\phi)g_A.
+```
 
 Technological progress accelerates when the first two terms together outweigh the third. Deployment may raise research capacity. The High-dimensional Cognitive Tools (HDCT) proposed in [Corollary II](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/03-High-dimensional-Cognitive-Tools.md) could also change how discoveries are made. An ordinary efficiency gain alone does not establish HDCT.
 
 ### 5.1 Production and research can reinforce each other
 
-Let $q_P$ measure capability in current production and $q_R$ capability in research that improves future technology. With fixed resource shares, consider
+Let $`q_P`$ measure capability in current production and $`q_R`$ capability in research that improves future technology. With fixed resource shares, consider
 
-$$
+<a id="eq-17"></a>
+
+**(17)**
+
+```math
 \begin{aligned}
 \dot K&=iCK^\beta q_P^\gamma-\delta K,\\
 \dot q_P&=d_PK^rq_R^\lambda q_P^{\phi_P},\\
 \dot q_R&=d_RK^rq_R^{\lambda+\phi_R}.
-\end{aligned}\tag{17}
-$$
+\end{aligned}
+```
 
-Here $i$ is the investment share, $\delta$ depreciation, $r$ the capital elasticity of the research term, and $d_P,d_R$ conversion efficiencies. The first equation finances accumulation from realized output. The next two describe improvements to production and to research capability itself. The same research pool is split in fixed shares absorbed into the coefficients. Equation (15) motivates these two laws. Its $A$ is not multiplied into (17) again.
+Here $`i`$ is the investment share, $`\delta`$ depreciation, $`r`$ the capital elasticity of the research term, and $`d_P,d_R`$ conversion efficiencies. The first equation finances accumulation from realized output. The next two describe improvements to production and to research capability itself. The same research pool is split in fixed shares absorbed into the coefficients. Equation (15) motivates these two laws. Its $`A`$ is not multiplied into (17) again.
 
 In the unconstrained, zero-depreciation case specified in [A4](#a4), growth crosses into the superexponential regime when
 
-$$
-\frac{1-\phi_R}{1-\phi_P}r>(1-\kappa)(1-\lambda-\phi_R).\tag{18}
-$$
+<a id="eq-18"></a>
+
+**(18)**
+
+```math
+\frac{1-\phi_R}{1-\phi_P}r>(1-\kappa)(1-\lambda-\phi_R).
+```
 
 Expanding deployment and advancing research capability can each face diminishing returns in isolation while their interaction accelerates growth. Related work already derives explosive-growth conditions for AI research networks [7]. Here the question is how deployment and distinct capabilities enter the threshold. It is a property of this model.
 
 ### 5.2 Equal prosperity today, different prospects tomorrow
 
-Two economies may have the same output, growth rate and measured productive capabilities today. Suppose their only difference is the efficiency $d_R$ with which research improves future research. At the normalized initial conditions in A4,
+Two economies may have the same output, growth rate and measured productive capabilities today. Suppose their only difference is the efficiency $`d_R`$ with which research improves future research. At the normalized initial conditions in A4,
 
-$$
-\dot g_{Y,2}(0)-\dot g_{Y,1}(0)=\gamma\lambda(d_{R,2}-d_{R,1}).\tag{19}
-$$
+<a id="eq-19"></a>
+
+**(19)**
+
+```math
+\dot g_{Y,2}(0)-\dot g_{Y,1}(0)=\gamma\lambda(d_{R,2}-d_{R,1}).
+```
 
 The difference appears first in the change in growth rates. A useful leading indicator would measure verified contributions to subsequent research methods, separately from current task performance.
 
@@ -261,17 +337,25 @@ Energy, materials, experiments, construction times and indispensable tasks limit
 
 Society might increase its capacity to produce food a hundredfold without increasing the amount each person eats a hundredfold. How quickly can new uses emerge as productive capacity expands?
 
-Measure potential output $P$ and effective human demand $D_H$ in comparable, quality-adjusted units. For a sector serving human final uses, abstracting from other buyers, inventories and intertemporal adjustment, write
+Measure potential output $`P`$ and effective human demand $`D_H`$ in comparable, quality-adjusted units. For a sector serving human final uses, abstracting from other buyers, inventories and intertemporal adjustment, write
 
-$$
-Y_H=\min\{P,D_H\}.\tag{20}
-$$
+<a id="eq-20"></a>
 
-Where demand binds, capacity utilization $u=D_H/P$ obeys
+**(20)**
 
-$$
-g_u=g_{D_H}-g_P.\tag{21}
-$$
+```math
+Y_H=\min\{P,D_H\}.
+```
+
+Where demand binds, capacity utilization $`u=D_H/P`$ obeys
+
+<a id="eq-21"></a>
+
+**(21)**
+
+```math
+g_u=g_{D_H}-g_P.
+```
 
 If capacity and demand start at one and grow continuously at 20% and 5% per year respectively, the path is as follows.
 
@@ -302,17 +386,25 @@ The IEH definition requires evidence about the fulfillment of diverse human need
 
 ### 7.1 How far apart can the benefits arrive?
 
-Let $d(t)=d_0e^{gt}$ be new distributable resources per person. A majority comprising fraction $n$ of the population receives fraction $x$ of those gains. In a homogeneous-group illustration, each member starts with a budget $W_0<P$ for a service of fixed quality and price $P$. If the additional resources can be used for that service, the affordability date is
+Let $`d(t)=d_0e^{gt}`$ be new distributable resources per person. A majority comprising fraction $`n`$ of the population receives fraction $`x`$ of those gains. In a homogeneous-group illustration, each member starts with a budget $`W_0<P`$ for a service of fixed quality and price $`P`$. If the additional resources can be used for that service, the affordability date is
 
-$$
-T(x)=\max\left\{0,\frac1g\ln\frac{n(P-W_0)}{xd_0}\right\}.\tag{22}
-$$
+<a id="eq-22"></a>
 
-If both groups start below the threshold, all other conditions are equal and $x_A>x_B>0$, then
+**(22)**
 
-$$
-T_B-T_A=\frac1g\ln\frac{x_A}{x_B}.\tag{23}
-$$
+```math
+T(x)=\max\left\{0,\frac1g\ln\frac{n(P-W_0)}{xd_0}\right\}.
+```
+
+If both groups start below the threshold, all other conditions are equal and $`x_A>x_B>0`$, then
+
+<a id="eq-23"></a>
+
+**(23)**
+
+```math
+T_B-T_A=\frac1g\ln\frac{x_A}{x_B}.
+```
 
 | Continuous annual growth of distributable gains | Delay if the majority receives 20% instead of 70% |
 |---:|---:|
@@ -330,11 +422,15 @@ Elections, scrutiny and organized representation may give ordinary citizens grea
 
 Greater economic independence could give citizens more time, education and scope to organize, express preferences and seek reform. The same technologies may give incumbents greater control over information and resources. Research on income and democracy reaches different conclusions over different horizons [10, 11]. Evidence on facial recognition procurement in China illustrates a specific way AI innovation and political control can reinforce one another [14].
 
-Let $E$ measure citizens’ practical capacity to participate and press for change and $C$ the incumbent power structure’s capacity to resist it. For $R=E/C$,
+Let $`E`$ measure citizens’ practical capacity to participate and press for change and $`C`$ the incumbent power structure’s capacity to resist it. For $`R=E/C`$,
 
-$$
-g_R=g_E-g_C.\tag{24}
-$$
+<a id="eq-24"></a>
+
+**(24)**
+
+```math
+g_R=g_E-g_C.
+```
 
 This identity does not explain either rate. A6 specifies two competing uses of new resources. Test them with separate measures of citizens’ independent access to income, information and organization, and incumbents’ capacity to restrict participation. Measure actual reforms separately.
 
@@ -342,11 +438,15 @@ This identity does not explain either rate. A6 specifies two competing uses of n
 
 ### 7.3 Can sharing the gains sustain growth?
 
-For a new service with fixed development and deployment cost $F$, price $p$ and incremental cost $c<p$, the number of paying users required to break even is
+For a new service with fixed development and deployment cost $`F`$, price $`p`$ and incremental cost $`c<p`$, the number of paying users required to break even is
 
-$$
-N_D\geq\frac F{p-c}.\tag{25}
-$$
+<a id="eq-25"></a>
+
+**(25)**
+
+```math
+N_D\geq\frac F{p-c}.
+```
 
 The same technology can be commercially viable in one society and remain unavailable in another. Purchasing power can change which inventions attract investment, particularly when suppliers need a large domestic market [9].
 
@@ -362,11 +462,15 @@ Suppose people already have ample food, housing, energy, transport and everyday 
 
 A country may value a strong research community before it knows which problems it will face. People, firms and governments may likewise seek more capable Silicon-based Intelligence and more durable access to it before identifying all its future uses.
 
-Consider mutually exclusive future states $\omega_j$ with probabilities $\pi_j$. Let $V_j(S)$ be the net payoff from an opportunity in state $j$, excluding the common cost $C(S)$ of acquiring and maintaining capacity. Under risk neutrality and the option to decline a use,
+Consider mutually exclusive future states $`\omega_j`$ with probabilities $`\pi_j`$. Let $`V_j(S)`$ be the net payoff from an opportunity in state $`j`$, excluding the common cost $`C(S)`$ of acquiring and maintaining capacity. Under risk neutrality and the option to decline a use,
 
-$$
-V(S)=\sum_j\pi_j\max\{V_j(S),0\}-C(S).\tag{26}
-$$
+<a id="eq-26"></a>
+
+**(26)**
+
+```math
+V(S)=\sum_j\pi_j\max\{V_j(S),0\}-C(S).
+```
 
 A system can be valuable today because it makes a future response feasible. Additional capacity is worth acquiring only if the expected incremental benefit covers its incremental cost.
 
@@ -392,17 +496,25 @@ Information Existence Right (IER) is the intrinsic attribute life exhibits in ac
 
 > Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
 
-For this separate model let $K_S$ be productive assets under the effective control of silicon-based life. Output $A_SK_S^\beta$ is available after purchased intermediate inputs, before the running costs $mK_S$ and depreciation $\delta K_S$ specified here. Let $\eta$ be the fraction of the operating surplus converted into capital. With no additional resource transfer from humans,
+For this separate model let $`K_S`$ be productive assets under the effective control of silicon-based life. Output $`A_SK_S^\beta`$ is available after purchased intermediate inputs, before the running costs $`mK_S`$ and depreciation $`\delta K_S`$ specified here. Let $`\eta`$ be the fraction of the operating surplus converted into capital. With no additional resource transfer from humans,
 
-$$
-\dot K_S=\eta(A_SK_S^\beta-mK_S)-\delta K_S.\tag{27}
-$$
+<a id="eq-27"></a>
 
-When $\beta=1$, expansion requires and, in this model, follows from
+**(27)**
 
-$$
-\eta(A_S-m)>\delta.\tag{28}
-$$
+```math
+\dot K_S=\eta(A_SK_S^\beta-mK_S)-\delta K_S.
+```
+
+When $`\beta=1`$, expansion requires and, in this model, follows from
+
+<a id="eq-28"></a>
+
+**(28)**
+
+```math
+\eta(A_S-m)>\delta.
+```
 
 Physical reproduction can continue without new human final demand if the inputs remain available. A factory executing an externally imposed expansion rule could satisfy exactly the same inequality. A7 shows why even an autonomous system could settle at a stable scale.
 
@@ -414,13 +526,17 @@ Sharma [16] models machine consumption and an expanding corporate economy with l
 
 Human knowledge, resources and services might remain valuable to silicon-based life. Greater independence in energy, fabrication and research might also reduce the value of some human contributions. No economic identity can tell us what silicon-based life would choose.
 
-To isolate one mechanism, let $Y$ be joint output and $H_0,S_0$ what humans and silicon-based life can respectively obtain without this particular cooperation. With transferable resources, a feasible agreement and a human share $\theta$ of the surplus,
+To isolate one mechanism, let $`Y`$ be joint output and $`H_0,S_0`$ what humans and silicon-based life can respectively obtain without this particular cooperation. With transferable resources, a feasible agreement and a human share $`\theta`$ of the surplus,
 
-$$
-H=H_0+\theta(Y-H_0-S_0).\tag{29}
-$$
+<a id="eq-29"></a>
 
-Here $H$ denotes the human allocation. The human outside option is what people could obtain independently at the same date. It is distinct from what they received last year.
+**(29)**
+
+```math
+H=H_0+\theta(Y-H_0-S_0).
+```
+
+Here $`H`$ denotes the human allocation. The human outside option is what people could obtain independently at the same date. It is distinct from what they received last year.
 
 | Case | Joint output | Human outside option | Other outside option | Human allocation at 40% of surplus |
 |---|---:|---:|---:|---:|
@@ -444,17 +560,25 @@ Humans may seek better health, more time and greater security. Silicon-based lif
 
 Separate final resource uses attributable to humans and silicon-based life:
 
-$$
-Y_T=Y_H+Y_S.\tag{30}
-$$
+<a id="eq-30"></a>
+
+**(30)**
+
+```math
+Y_T=Y_H+Y_S.
+```
 
 Use consistent reference values, remove intermediate transactions, and allocate joint uses once. Report genuinely inseparable benefits separately or test alternative allocations. This is a proposed resource account, not a redefinition of measured GDP.
 
-Let $\omega_H=Y_H/Y_T$ be the human share, $x_M$ the share of human resources reaching a specified majority group, and $N_M$ its population. Then $y_M=x_M\omega_HY_T/N_M$ and
+Let $`\omega_H=Y_H/Y_T`$ be the human share, $`x_M`$ the share of human resources reaching a specified majority group, and $`N_M`$ its population. Then $`y_M=x_M\omega_HY_T/N_M`$ and
 
-$$
-g_{y_M}=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}.\tag{31}
-$$
+<a id="eq-31"></a>
+
+**(31)**
+
+```math
+g_{y_M}=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}.
+```
 
 | Total growth | Change in human share | Change in majority share within humanity | Per-person growth for that majority |
 |---:|---:|---:|---:|
@@ -469,9 +593,13 @@ Population is fixed in the table. Changes in shares are proportional rates, not 
 
 Avoiding a decline in the group’s resources per person requires
 
-$$
-g_{Y_T}\geq g_{N_M}-g_{\omega_H}-g_{x_M}.\tag{32}
-$$
+<a id="eq-32"></a>
+
+**(32)**
+
+```math
+g_{Y_T}\geq g_{N_M}-g_{\omega_H}-g_{x_M}.
+```
 
 If real resources per person start at twice a fixed living-standard threshold and decline continuously by 3% a year, the threshold is reached in about 23.1 years [A8](#a8). This is an illustration of exposure to a sustained decline, not an estimate of the duration of an SPP. Access, quality, freedom of choice and the cost of meeting needs also change.
 
@@ -489,61 +617,81 @@ In seeking to maintain and enhance their own Information Existence, people may c
 
 ## Mathematical appendices
 
-Symbols are local to each model. Unless a boundary case is stated, quantities used in logarithms and ratios are positive. A dot denotes a time derivative, $\sim$ asymptotic equivalence and $g_X=\dot X/X$. The labels in [A9](#a9) are citation keys. The proofs and examples below are organized by question.
+Symbols are local to each model. Unless a boundary case is stated, quantities used in logarithms and ratios are positive. A dot denotes a time derivative, $`\sim`$ asymptotic equivalence and $`g_X=\dot X/X`$. The labels in [A9](#a9) are citation keys. The proofs and examples below are organized by question.
 
 <a id="a1"></a>
 
 ### A1. When do conventional state variables lose information?
 
-**Matching current output.** Given positive functions $F$ and $F_0$, define a residual $A^*$ by
+**Matching current output.** Given positive functions $`F`$ and $`F_0`$, define a residual $`A^*`$ by
 
-$$
-A^*=\frac{F(K,L,H,S)}{F_0(K,L,H)},\qquad Y=A^*F_0(K,L,H).\tag{A1}
-$$
+<a id="eq-A1"></a>
+
+**(A1)**
+
+```math
+A^*=\frac{F(K,L,H,S)}{F_0(K,L,H)},\qquad Y=A^*F_0(K,L,H).
+```
 
 This always fits the observation. It says nothing about whether the compressed state predicts the next one.
 
-**Dynamic sufficiency.** Let the full state obey $\dot X=F(X,u)$ under control $u$, and set $Z=\pi(X)$ for a differentiable map. If $\dot Z=G(Z,u)$, the chain rule requires $G(\pi(X),u)=D\pi(X)F(X,u)$. Thus, for every pair of attainable states with $\pi(X_1)=\pi(X_2)$ under the same control,
+**Dynamic sufficiency.** Let the full state obey $`\dot X=F(X,u)`$ under control $`u`$, and set $`Z=\pi(X)`$ for a differentiable map. If $`\dot Z=G(Z,u)`$, the chain rule requires $`G(\pi(X),u)=D\pi(X)F(X,u)`$. Thus, for every pair of attainable states with $`\pi(X_1)=\pi(X_2)`$ under the same control,
 
-$$
-D\pi(X_1)F(X_1,u)=D\pi(X_2)F(X_2,u).\tag{A2}
-$$
+<a id="eq-A2"></a>
+
+**(A2)**
+
+```math
+D\pi(X_1)F(X_1,u)=D\pi(X_2)F(X_2,u).
+```
 
 Conversely, if this holds on every such set, the common value defines a single-valued reduced vector field there. Uniqueness of trajectories requires the usual additional regularity.
 
-For a counterexample take $Y=AK^\alpha L^\beta H^\gamma S_P^\eta$ and $\dot A=\mu(H_R+\omega S_R)^\lambda A^\phi$. Here $H$ represents skills, $H_R$ human research input, and $S_P,S_R$ distinct capabilities in production and research. With equal current $K,L,H,A,S_P,H_R$ but $S_{R,2}>S_{R,1}$,
+For a counterexample take $`Y=AK^\alpha L^\beta H^\gamma S_P^\eta`$ and $`\dot A=\mu(H_R+\omega S_R)^\lambda A^\phi`$. Here $`H`$ represents skills, $`H_R`$ human research input, and $`S_P,S_R`$ distinct capabilities in production and research. With equal current $`K,L,H,A,S_P,H_R`$ but $`S_{R,2}>S_{R,1}`$,
 
-$$
+```math
 \dot A_2-\dot A_1=\mu A^\phi[(H_R+\omega S_{R,2})^\lambda-(H_R+\omega S_{R,1})^\lambda]>0.
-$$
+```
 
-For positive $\mu,\omega,\lambda$ and equal growth rates of the other inputs, current outputs coincide but their growth rates differ. A state retaining only current productivity and conventional inputs fails (A2) in this example.
+For positive $`\mu,\omega,\lambda`$ and equal growth rates of the other inputs, current outputs coincide but their growth rates differ. A state retaining only current productivity and conventional inputs fails (A2) in this example.
 
 <a id="a2"></a>
 
 ### A2. Replication, composition and common errors
 
-**Composition.** Let $Q=H+\theta S$ with constant $\theta>0$, $\dot H=r_HH$ and $\dot S=r_SS$ at fixed rates. Define $w_S=\theta S/Q$. Then $g_Q=r_H+(r_S-r_H)w_S$ and $\dot w_S=w_S(1-w_S)(r_S-r_H)$. Differentiating gives
+**Composition.** Let $`Q=H+\theta S`$ with constant $`\theta>0`$, $`\dot H=r_HH`$ and $`\dot S=r_SS`$ at fixed rates. Define $`w_S=\theta S/Q`$. Then $`g_Q=r_H+(r_S-r_H)w_S`$ and $`\dot w_S=w_S(1-w_S)(r_S-r_H)`$. Differentiating gives
 
-$$
-\dot g_Q=w_S(1-w_S)(r_S-r_H)^2.\tag{A3}
-$$
+<a id="eq-A3"></a>
+
+**(A3)**
+
+```math
+\dot g_Q=w_S(1-w_S)(r_S-r_H)^2.
+```
 
 With both components present and their rates unequal, the aggregate growth rate rises toward the larger rate. This transitory acceleration needs no improvement in either component’s own growth rate.
 
-**Common errors.** If a common failure rules out success with probability $c$, and otherwise each of $n$ attempts succeeds independently with probability $p\in(0,1)$, then
+**Common errors.** If a common failure rules out success with probability $`c`$, and otherwise each of $`n`$ attempts succeeds independently with probability $`p\in(0,1)`$, then
 
-$$
-P(n)=(1-c)[1-(1-p)^n],\qquad \lim_{n\to\infty}P(n)=1-c.\tag{A4}
-$$
+<a id="eq-A4"></a>
 
-For $m$ groups with independent group outcomes and the same within-group structure,
+**(A4)**
 
-$$
-P(m,n)=1-[c+(1-c)(1-p)^n]^m,\qquad \lim_{n\to\infty}P(m,n)=1-c^m.\tag{A5}
-$$
+```math
+P(n)=(1-c)[1-(1-p)^n],\qquad \lim_{n\to\infty}P(n)=1-c.
+```
 
-| Independent groups | Limiting success probability at $c=0.40$ |
+For $`m`$ groups with independent group outcomes and the same within-group structure,
+
+<a id="eq-A5"></a>
+
+**(A5)**
+
+```math
+P(m,n)=1-[c+(1-c)(1-p)^n]^m,\qquad \lim_{n\to\infty}P(m,n)=1-c^m.
+```
+
+| Independent groups | Limiting success probability at $`c=0.40`$ |
 |---:|---:|
 | 1 | 60.00% |
 | 2 | 84.00% |
@@ -557,57 +705,73 @@ Shared data, theories or hardware can invalidate independence. These limits incr
 
 ### A3. Capital accumulation, labor substitution and diminishing returns
 
-**Marginal return along the investment path.** Put $a=\theta\chi s>0$ in (10). Differentiation gives
+**Marginal return along the investment path.** Put $`a=\theta\chi s>0`$ in (10). Differentiation gives
 
-$$
+```math
 \frac{\partial Y}{\partial K}=A(1-s)^\alpha\left[\alpha K^{\alpha-1}(L_H+aK)^{1-\alpha}+(1-\alpha)aK^\alpha(L_H+aK)^{-\alpha}\right].
-$$
+```
 
-Factor out powers of $K$ and let $L_H/K$ tend to zero. The terms in brackets tend to $\alpha a^{1-\alpha}$ and $(1-\alpha)a^{1-\alpha}$ respectively. Hence
+Factor out powers of $`K`$ and let $`L_H/K`$ tend to zero. The terms in brackets tend to $`\alpha a^{1-\alpha}`$ and $`(1-\alpha)a^{1-\alpha}`$ respectively. Hence
 
-$$
-\lim_{K\to\infty}\frac{\partial Y}{\partial K}=A(1-s)^\alpha a^{1-\alpha}>0.\tag{A6}
-$$
+<a id="eq-A6"></a>
 
-For (12) the elasticity tends to $\alpha+\kappa(1-\alpha)$, as follows by differentiating the log of the exact production function before taking the limit.
+**(A6)**
 
-**Allocation.** Under linear conversion, the asymptotic output-to-capital ratio is proportional to $f(s)=(1-s)^\alpha s^{1-\alpha}$. The derivative of $\ln f$ is $-\alpha/(1-s)+(1-\alpha)/s$ and its second derivative is strictly negative. Thus
+```math
+\lim_{K\to\infty}\frac{\partial Y}{\partial K}=A(1-s)^\alpha a^{1-\alpha}>0.
+```
 
-$$
-s^*=1-\alpha.\tag{A7}
-$$
+For (12) the elasticity tends to $`\alpha+\kappa(1-\alpha)`$, as follows by differentiating the log of the exact production function before taking the limit.
+
+**Allocation.** Under linear conversion, the asymptotic output-to-capital ratio is proportional to $`f(s)=(1-s)^\alpha s^{1-\alpha}`$. The derivative of $`\ln f`$ is $`-\alpha/(1-s)+(1-\alpha)/s`$ and its second derivative is strictly negative. Thus
+
+<a id="eq-A7"></a>
+
+**(A7)**
+
+```math
+s^*=1-\alpha.
+```
 
 This is the optimum of the limiting expression under free reallocation and fixed efficiencies. It is not a recommended AI investment share.
 
-**Accumulation.** With $\dot K=iY-\delta K$, a sufficient condition for positive sustained proportional growth along the fixed-share path is
+**Accumulation.** With $`\dot K=iY-\delta K`$, a sufficient condition for positive sustained proportional growth along the fixed-share path is
 
-$$
-iA(1-s)^\alpha(\theta\chi s)^{1-\alpha}>\delta.\tag{A8}
-$$
+<a id="eq-A8"></a>
 
-Indeed, $Y/K$ approaches the ratio in (A6) from above or equals it when $L_H=0$. Investment must come from realized output.
+**(A8)**
 
-**Robustness to complementarity.** For $0<a<1$, $\rho<1$ and fixed $L_H>0$, consider
+```math
+iA(1-s)^\alpha(\theta\chi s)^{1-\alpha}>\delta.
+```
 
-$$
+Indeed, $`Y/K`$ approaches the ratio in (A6) from above or equals it when $`L_H=0`$. Investment must come from realized output.
+
+**Robustness to complementarity.** For $`0<a<1`$, $`\rho<1`$ and fixed $`L_H>0`$, consider
+
+```math
 L_E=[aL_H^\rho+(1-a)(\theta S_P)^\rho]^{1/\rho}.
-$$
+```
 
-As $S_P$ grows, the following limits distinguish essential tasks from substitutes.
+As $`S_P`$ grows, the following limits distinguish essential tasks from substitutes.
 
 | Substitution parameter | Large-deployment behavior |
 |---|---|
-| $0<\rho<1$ | $L_E/S_P$ tends to $(1-a)^{1/\rho}\theta$. |
-| $\rho=0$, continuous limit | $L_E=L_H^a(\theta S_P)^{1-a}$ grows sublinearly. |
-| $\rho<0$ | $L_E$ tends to $a^{1/\rho}L_H$, a finite ceiling. |
+| $`0<\rho<1`$ | $`L_E/S_P`$ tends to $`(1-a)^{1/\rho}\theta`$. |
+| $`\rho=0`$, continuous limit | $`L_E=L_H^a(\theta S_P)^{1-a}`$ grows sublinearly. |
+| $`\rho<0`$ | $`L_E`$ tends to $`a^{1/\rho}L_H`$, a finite ceiling. |
 
 An indispensable human task can therefore restore diminishing returns even if copies themselves scale linearly.
 
-**Replacement with compensation.** Before switching, profit is $V_H-w_H$. After switching it is $V_S-w_S-T$, where $T$ is compensation paid to the former worker. The switch is profitable iff $V_S-V_H>w_S+T-w_H$. Set $T=w_H+\Delta W$ to obtain
+**Replacement with compensation.** Before switching, profit is $`V_H-w_H`$. After switching it is $`V_S-w_S-T`$, where $`T`$ is compensation paid to the former worker. The switch is profitable iff $`V_S-V_H>w_S+T-w_H`$. Set $`T=w_H+\Delta W`$ to obtain
 
-$$
-V_S-V_H>w_S+\Delta W.\tag{A9}
-$$
+<a id="eq-A9"></a>
+
+**(A9)**
+
+```math
+V_S-V_H>w_S+\Delta W.
+```
 
 The inequality establishes feasibility. It does not establish a claim to payment or an aggregate employment effect.
 
@@ -615,79 +779,103 @@ The inequality establishes feasibility. It does not establish a claim to payment
 
 ### A4. Research feedback and the growth threshold
 
-**When technological progress accelerates.** Equation (15) gives $g_A=\eta Q_R^\lambda A^{\phi-1}$. Log differentiation for $g_A>0$ yields
+**When technological progress accelerates.** Equation (15) gives $`g_A=\eta Q_R^\lambda A^{\phi-1}`$. Log differentiation for $`g_A>0`$ yields
 
-$$
-\dot g_A>0\quad\Longleftrightarrow\quad g_\eta+\lambda g_{Q_R}>(1-\phi)g_A.\tag{A10}
-$$
+<a id="eq-A10"></a>
 
-For fixed $\eta$, $Q_R=Q_0e^{rt}$, $r>0$ and $\phi<1$, integration gives
+**(A10)**
 
-$$
+```math
+\dot g_A>0\quad\Longleftrightarrow\quad g_\eta+\lambda g_{Q_R}>(1-\phi)g_A.
+```
+
+For fixed $`\eta`$, $`Q_R=Q_0e^{rt}`$, $`r>0`$ and $`\phi<1`$, integration gives
+
+```math
 A(t)^{1-\phi}=A_0^{1-\phi}+\frac{(1-\phi)\eta Q_0^\lambda}{\lambda r}(e^{\lambda rt}-1).
-$$
+```
 
 It follows that
 
-$$
-\lim_{t\to\infty}g_A=\frac{\lambda r}{1-\phi}.\tag{A11}
-$$
+<a id="eq-A11"></a>
+
+**(A11)**
+
+```math
+\lim_{t\to\infty}g_A=\frac{\lambda r}{1-\phi}.
+```
 
 Exponential research growth alone need not produce an ever-rising rate of technological progress.
 
-**Coupled production and research.** In (17) take $\delta=0$, $\beta=\alpha+\kappa(1-\alpha)$, $\gamma=1-\alpha$, $0<\alpha,\lambda<1$, $0<\kappa\leq1$, $\phi_P<1$, $\lambda+\phi_R<1$ and $r>0$. Initial stocks, investment, conversion coefficients and $C$ are positive. The exponents $\phi_P,\phi_R$ need not be positive. Assume full utilization, fixed shares, no binding resource ceiling and no explicit lag. We use the power law in (12) as the exact reduced technology in this exercise.
+**Coupled production and research.** In (17) take $`\delta=0`$, $`\beta=\alpha+\kappa(1-\alpha)`$, $`\gamma=1-\alpha`$, $`0<\alpha,\lambda<1`$, $`0<\kappa\leq1`$, $`\phi_P<1`$, $`\lambda+\phi_R<1`$ and $`r>0`$. Initial stocks, investment, conversion coefficients and $`C`$ are positive. The exponents $`\phi_P,\phi_R`$ need not be positive. Assume full utilization, fixed shares, no binding resource ceiling and no explicit lag. We use the power law in (12) as the exact reduced technology in this exercise.
 
 Divide the two capability equations, cancel the common input and integrate:
 
-$$
-\frac{q_P^{1-\phi_P}-q_{P0}^{1-\phi_P}}{1-\phi_P}=\frac{d_P}{d_R}\frac{q_R^{1-\phi_R}-q_{R0}^{1-\phi_R}}{1-\phi_R}.\tag{A12}
-$$
+<a id="eq-A12"></a>
 
-Write $\zeta=(1-\phi_R)/(1-\phi_P)$, $m=\gamma\zeta$ and $p_R=1-\lambda-\phi_R>0$. For large $q_R$, $q_P\sim C_1q_R^\zeta$ with $C_1>0$. Along a positive solution, capital and both capabilities increase. On an infinite time interval $K$ cannot stay bounded because its derivative is bounded below by its strictly positive initial value. If a finite escape occurs, bounded $K$ would keep $q_R^{p_R}$ and hence $q_P$ bounded. Conversely, bounded $q_R$ would bound $q_P$ and preclude finite escape of $K$ since $\beta\leq1$. Thus the large-state comparison applies at the upper end of the trajectory.
+**(A12)**
 
-For positive constants $C_j$,
+```math
+\frac{q_P^{1-\phi_P}-q_{P0}^{1-\phi_P}}{1-\phi_P}=\frac{d_P}{d_R}\frac{q_R^{1-\phi_R}-q_{R0}^{1-\phi_R}}{1-\phi_R}.
+```
 
-$$
+Write $`\zeta=(1-\phi_R)/(1-\phi_P)`$, $`m=\gamma\zeta`$ and $`p_R=1-\lambda-\phi_R>0`$. For large $`q_R`$, $`q_P\sim C_1q_R^\zeta`$ with $`C_1>0`$. Along a positive solution, capital and both capabilities increase. On an infinite time interval $`K`$ cannot stay bounded because its derivative is bounded below by its strictly positive initial value. If a finite escape occurs, bounded $`K`$ would keep $`q_R^{p_R}`$ and hence $`q_P`$ bounded. Conversely, bounded $`q_R`$ would bound $`q_P`$ and preclude finite escape of $`K`$ since $`\beta\leq1`$. Thus the large-state comparison applies at the upper end of the trajectory.
+
+For positive constants $`C_j`$,
+
+```math
 \dot K\sim C_2K^\beta q_R^m,\qquad\dot q_R=d_RK^rq_R^{1-p_R}.
-$$
+```
 
-Divide along the trajectory and integrate the positive asymptotic equivalents. Since $1+r-\beta>0$ and $p_R+m>0$, the integrals diverge and the initial constants drop out:
+Divide along the trajectory and integrate the positive asymptotic equivalents. Since $`1+r-\beta>0`$ and $`p_R+m>0`$, the integrals diverge and the initial constants drop out:
 
-$$
+```math
 q_R\sim C_3 K^{(1+r-\beta)/(p_R+m)}.
-$$
+```
 
-Substituting into the capital equation gives $\dot K\sim C_4K^\nu$, where
+Substituting into the capital equation gives $`\dot K\sim C_4K^\nu`$, where
 
-$$
-\nu-1=\frac{mr-(1-\beta)p_R}{p_R+m}.\tag{A13}
-$$
+<a id="eq-A13"></a>
 
-The numerator is $(1-\alpha)[\zeta r-(1-\kappa)p_R]$. The positive factor cancels in the sign test, giving (18). It need not cancel under another production technology.
+**(A13)**
+
+```math
+\nu-1=\frac{mr-(1-\beta)p_R}{p_R+m}.
+```
+
+The numerator is $`(1-\alpha)[\zeta r-(1-\kappa)p_R]`$. The positive factor cancels in the sign test, giving (18). It need not cancel under another production technology.
 
 | Regime | Implication of the reduced model |
 |---|---|
-| $\nu<1$ | $K$ grows asymptotically as a power of time. |
-| $\nu=1$ | $g_K$ tends to a positive constant. |
-| $\nu>1$ | The growth rate becomes unbounded and the model has finite-time escape. |
+| $`\nu<1`$ | $`K`$ grows asymptotically as a power of time. |
+| $`\nu=1`$ | $`g_K`$ tends to a positive constant. |
+| $`\nu>1`$ | The growth rate becomes unbounded and the model has finite-time escape. |
 
-In the third case, for sufficiently large $K$, $\dot K\geq cK^\nu$ for a constant $c>0$. The integral of $1/(cK^\nu)$ from that point to infinity is finite. This locates a breakdown of unconstrained extrapolation.
+In the third case, for sufficiently large $`K`$, $`\dot K\geq cK^\nu`$ for a constant $`c>0`$. The integral of $`1/(cK^\nu)`$ from that point to infinity is finite. This locates a breakdown of unconstrained extrapolation.
 
-**Critical deployment elasticity.** If $r=\kappa\lambda$ and $\phi_P=\phi_R=\phi$, (18) reduces to $\kappa\lambda>(1-\kappa)(1-\lambda-\phi)$. Thus
+**Critical deployment elasticity.** If $`r=\kappa\lambda`$ and $`\phi_P=\phi_R=\phi`$, (18) reduces to $`\kappa\lambda>(1-\kappa)(1-\lambda-\phi)`$. Thus
 
-$$
-\kappa_c=\frac{1-\lambda-\phi}{1-\phi}.\tag{A14}
-$$
+<a id="eq-A14"></a>
 
-**Numerical check against an exact solution.** Set $\alpha=0.4$, $\lambda=0.5$, $\phi=0.25$, $K_0=q_{P0}=q_{R0}=1$, $iC=1$ and $\delta=0$. Then $\kappa_c=1/3$. Write $p=1-\lambda-\phi$ and $\xi=(1+r-\beta)/(p+\gamma)$. Set $d_P=d_R=\xi$. Direct substitution verifies $q_P=q_R=K^\xi$ and $\dot K=K^\nu$, with $\nu=\beta+\gamma\xi$. Hence, before any singularity,
+**(A14)**
 
-$$
-K(t)=\begin{cases}[1+(1-\nu)t]^{1/(1-\nu)},&\nu\ne1,\\ e^t,&\nu=1.\end{cases}\tag{A15}
-$$
+```math
+\kappa_c=\frac{1-\lambda-\phi}{1-\phi}.
+```
 
-Fourth-order Runge–Kutta integration to normalized time $t=2$ with step $0.001$ gives:
+**Numerical check against an exact solution.** Set $`\alpha=0.4`$, $`\lambda=0.5`$, $`\phi=0.25`$, $`K_0=q_{P0}=q_{R0}=1`$, $`iC=1`$ and $`\delta=0`$. Then $`\kappa_c=1/3`$. Write $`p=1-\lambda-\phi`$ and $`\xi=(1+r-\beta)/(p+\gamma)`$. Set $`d_P=d_R=\xi`$. Direct substitution verifies $`q_P=q_R=K^\xi`$ and $`\dot K=K^\nu`$, with $`\nu=\beta+\gamma\xi`$. Hence, before any singularity,
 
-| $\kappa$ | $\xi$ | $\nu$ | Exact $K(2)$, rounded | Numerical $K(2)$ |
+<a id="eq-A15"></a>
+
+**(A15)**
+
+```math
+K(t)=\begin{cases}[1+(1-\nu)t]^{1/(1-\nu)},&\nu\ne1,\\ e^t,&\nu=1.\end{cases}
+```
+
+Fourth-order Runge–Kutta integration to normalized time $`t=2`$ with step $`0.001`$ gives:
+
+| $`\kappa`$ | $`\xi`$ | $`\nu`$ | Exact $`K(2)`$, rounded | Numerical $`K(2)`$ |
 |---:|---:|---:|---:|---:|
 | 0.25 | 0.676471 | 0.955882 | 6.798039 | 6.798039 |
 | 1/3 | 0.666667 | 1.000000 | 7.389056 | 7.389056 |
@@ -695,19 +883,27 @@ Fourth-order Runge–Kutta integration to normalized time $t=2$ with step $0.001
 
 The conversion coefficients vary across rows to construct exact benchmarks. These are checks on the equations, not estimates of the causal effect of deployment elasticity.
 
-**Equal initial growth, different acceleration.** Set each initial state to one and $iC=d_P=1$, with $\delta=0$. Vary only $d_R$. Then $g_Y(0)=\beta+\gamma$, $\dot g_K(0)=\beta-1+\gamma$ and $\dot g_{q_P}(0)=r+\lambda d_R+\phi_P-1$. Consequently,
+**Equal initial growth, different acceleration.** Set each initial state to one and $`iC=d_P=1`$, with $`\delta=0`$. Vary only $`d_R`$. Then $`g_Y(0)=\beta+\gamma`$, $`\dot g_K(0)=\beta-1+\gamma`$ and $`\dot g_{q_P}(0)=r+\lambda d_R+\phi_P-1`$. Consequently,
 
-$$
-\Delta\dot g_Y(0)=\gamma\lambda\Delta d_R.\tag{A16}
-$$
+<a id="eq-A16"></a>
 
-For a common $Y_0$, Taylor expansion gives $(Y_2(t)-Y_1(t))/Y_0=\gamma\lambda\Delta d_R\,t^2/2+O(t^3)$. This is a local result. It does not determine the entire long-run path.
+**(A16)**
 
-**Serial research time.** Suppose each step on a serial path improves capability by at most a fraction $\epsilon_{\max}$, takes at least $\tau_{\min}>0$ and delivers its gain at completion. After time $t$ there have been at most $\lfloor t/\tau_{\min}\rfloor$ such steps. Taking logs gives
+```math
+\Delta\dot g_Y(0)=\gamma\lambda\Delta d_R.
+```
 
-$$
-\limsup_{t\to\infty}\frac1t\ln\frac{q(t)}{q_0}\leq\frac{\ln(1+\epsilon_{\max})}{\tau_{\min}}.\tag{A17}
-$$
+For a common $`Y_0`$, Taylor expansion gives $`(Y_2(t)-Y_1(t))/Y_0=\gamma\lambda\Delta d_R\,t^2/2+O(t^3)`$. This is a local result. It does not determine the entire long-run path.
+
+**Serial research time.** Suppose each step on a serial path improves capability by at most a fraction $`\epsilon_{\max}`$, takes at least $`\tau_{\min}>0`$ and delivers its gain at completion. After time $`t`$ there have been at most $`\lfloor t/\tau_{\min}\rfloor`$ such steps. Taking logs gives
+
+<a id="eq-A17"></a>
+
+**(A17)**
+
+```math
+\limsup_{t\to\infty}\frac1t\ln\frac{q(t)}{q_0}\leq\frac{\ln(1+\epsilon_{\max})}{\tau_{\min}}.
+```
 
 A fixed time floor and bounded gains rule out unbounded long-run average growth along that path. Parallel research, new architectures and changes in the bounds require separate analysis.
 
@@ -715,35 +911,51 @@ A fixed time floor and bounded gains rule out unbounded long-run average growth 
 
 ### A5. Demand, utilization and accumulation
 
-**Saturation in a fixed basket.** Let per-person demand at income $y$ be $d_j(y)=\bar d_j(1-e^{-k_jy})$, with $k_j>0$. It tends to $\bar d_j$. At fixed reference prices, population, product set and quality,
+**Saturation in a fixed basket.** Let per-person demand at income $`y`$ be $`d_j(y)=\bar d_j(1-e^{-k_jy})`$, with $`k_j>0`$. It tends to $`\bar d_j`$. At fixed reference prices, population, product set and quality,
 
-$$
-C_H\leq N_H\sum_{j=1}^J p_j^0\bar d_j.\tag{A18}
-$$
+<a id="eq-A18"></a>
+
+**(A18)**
+
+```math
+C_H\leq N_H\sum_{j=1}^J p_j^0\bar d_j.
+```
 
 The bound on this basket says nothing about an upper limit on all human needs.
 
-**New uses.** With $J$ product categories in effective demand and reference-value demand per person per category $\bar d$, write $D_H=N_HJ\bar d$. When demand binds,
+**New uses.** With $`J`$ product categories in effective demand and reference-value demand per person per category $`\bar d`$, write $`D_H=N_HJ\bar d`$. When demand binds,
 
-$$
-g_u=g_{N_H}+g_J+g_{\bar d}-g_P.\tag{A19}
-$$
+<a id="eq-A19"></a>
+
+**(A19)**
+
+```math
+g_u=g_{N_H}+g_J+g_{\bar d}-g_P.
+```
 
 Prespecify the classification and quality adjustment. Relabeling a service does not create a new use.
 
-**Capital productivity.** If realized output is $Y=uCK^\beta q^\gamma$, with fixed $C$ and the exponents from A4,
+**Capital productivity.** If realized output is $`Y=uCK^\beta q^\gamma`$, with fixed $`C`$ and the exponents from A4,
 
-$$
-g_{Y/K}=g_u+(1-\alpha)[g_q-(1-\kappa)g_K].\tag{A20}
-$$
+<a id="eq-A20"></a>
 
-For $\alpha=0.4$, $\kappa=0.7$, $g_K=10\%$ and $g_q=8\%$, constant utilization gives 3% growth in output per unit of capital. A 5% proportional decline in utilization turns this into a 2% decline. The result concerns average realized productivity, distinct from the marginal return in A3.
+**(A20)**
 
-**A bound on accumulation.** Suppose *all* realized output available to support sectoral investment satisfies $Y(t)\leq\bar D$ and $\dot K=iY-\delta K$, $\delta>0$. Multiplication by $e^{\delta t}$ and integration yield $K(t)\leq K_0e^{-\delta t}+i\bar D(1-e^{-\delta t})/\delta$. Thus
+```math
+g_{Y/K}=g_u+(1-\alpha)[g_q-(1-\kappa)g_K].
+```
 
-$$
-\limsup_{t\to\infty}K(t)\leq\frac{i\bar D}{\delta}.\tag{A21}
-$$
+For $`\alpha=0.4`$, $`\kappa=0.7`$, $`g_K=10\%`$ and $`g_q=8\%`$, constant utilization gives 3% growth in output per unit of capital. A 5% proportional decline in utilization turns this into a 2% decline. The result concerns average realized productivity, distinct from the marginal return in A3.
+
+**A bound on accumulation.** Suppose *all* realized output available to support sectoral investment satisfies $`Y(t)\leq\bar D`$ and $`\dot K=iY-\delta K`$, $`\delta>0`$. Multiplication by $`e^{\delta t}`$ and integration yield $`K(t)\leq K_0e^{-\delta t}+i\bar D(1-e^{-\delta t})/\delta`$. Thus
+
+<a id="eq-A21"></a>
+
+**(A21)**
+
+```math
+\limsup_{t\to\infty}K(t)\leq\frac{i\bar D}{\delta}.
+```
 
 A bound on human consumption alone cannot impose this ceiling on investment goods, public purchases or exports.
 
@@ -751,99 +963,139 @@ A bound on human consumption alone cannot impose this ceiling on investment good
 
 ### A6. Institutions, distribution and the reach of prosperity
 
-**Political influence.** Let $\omega$ denote the effective decision weight of a specified majority. Allocate new net resources $D>0$ between that group and a smaller group of sizes $N_M,N_E$. Under the illustrative objective
+**Political influence.** Let $`\omega`$ denote the effective decision weight of a specified majority. Allocate new net resources $`D>0`$ between that group and a smaller group of sizes $`N_M,N_E`$. Under the illustrative objective
 
-$$
+```math
 U(x)=\omega\ln(xD/N_M)+(1-\omega)\ln((1-x)D/N_E),
-$$
+```
 
-the derivative $\omega/x-(1-\omega)/(1-x)$ vanishes at the unique maximum
+the derivative $`\omega/x-(1-\omega)/(1-x)`$ vanishes at the unique maximum
 
-$$
-x^*=\omega.\tag{A22}
-$$
+<a id="eq-A22"></a>
 
-More generally, maximize $\omega u_M(xD)+(1-\omega)u_E((1-x)D)$. With positive first derivatives, negative second derivatives and an interior solution, implicit differentiation gives
+**(A22)**
 
-$$
-\frac{dx^*}{d\omega}=-\frac{u_M'+u_E'}{D[\omega u_M''+(1-\omega)u_E'']}>0.\tag{A23}
-$$
+```math
+x^*=\omega.
+```
+
+More generally, maximize $`\omega u_M(xD)+(1-\omega)u_E((1-x)D)`$. With positive first derivatives, negative second derivatives and an interior solution, implicit differentiation gives
+
+<a id="eq-A23"></a>
+
+**(A23)**
+
+```math
+\frac{dx^*}{d\omega}=-\frac{u_M'+u_E'}{D[\omega u_M''+(1-\omega)u_E'']}>0.
+```
 
 The weights must be estimated from independent institutional evidence. Inferring them from the observed allocation and then using them to explain it would be circular.
 
-**Time to affordability.** Solve $W_0+(x/n)d_0e^{gt}\geq P$ with $g>0$, $d_0>0$ and $0<x\leq1$. Truncating at zero gives (22). For common parameters and two strictly positive waiting times,
+**Time to affordability.** Solve $`W_0+(x/n)d_0e^{gt}\geq P`$ with $`g>0`$, $`d_0>0`$ and $`0<x\leq1`$. Truncating at zero gives (22). For common parameters and two strictly positive waiting times,
 
-$$
-T_B-T_A=\frac1g\ln(x_A/x_B).\tag{A24}
-$$
+<a id="eq-A24"></a>
 
-If growth rates differ, put $C=n(P-W_0)/d_0$. With both dates positive,
+**(A24)**
 
-$$
-T_B<T_A\quad\Longleftrightarrow\quad\frac{g_B}{g_A}>\frac{\ln(C/x_B)}{\ln(C/x_A)}.\tag{A25}
-$$
+```math
+T_B-T_A=\frac1g\ln(x_A/x_B).
+```
+
+If growth rates differ, put $`C=n(P-W_0)/d_0`$. With both dates positive,
+
+<a id="eq-A25"></a>
+
+**(A25)**
+
+```math
+T_B<T_A\quad\Longleftrightarrow\quad\frac{g_B}{g_A}>\frac{\ln(C/x_B)}{\ln(C/x_A)}.
+```
 
 Faster growth can offset a smaller share. Test group heterogeneity with individual budgets, service quality and actual use. Do not infer whole-country SPP dates from this calculation.
 
-**Coverage.** For group $G$ and service $j$, let $M_{G,j}$ be the fraction actually receiving a service that meets a prespecified standard. With nonnegative weights summing to one, set $M_G=\sum_j w_jM_{G,j}$. A majority of population share $n$ and a minority of share $1-n$ give
+**Coverage.** For group $`G`$ and service $`j`$, let $`M_{G,j}`$ be the fraction actually receiving a service that meets a prespecified standard. With nonnegative weights summing to one, set $`M_G=\sum_j w_jM_{G,j}`$. A majority of population share $`n`$ and a minority of share $`1-n`$ give
 
-$$
-\bar M=nM_M+(1-n)M_E\leq nM_M+(1-n).\tag{A26}
-$$
+<a id="eq-A26"></a>
+
+**(A26)**
+
+```math
+\bar M=nM_M+(1-n)M_E\leq nM_M+(1-n).
+```
 
 If 90% of the population has coverage of 20% and the remainder has full coverage, the average is 28%. The index measures reach. IEH’s definition also requires attention to the diversity of needs, change over time and wider transformation.
 
-**Market scale and feedback.** With profit $\Pi=(p-c)N_D-F$ and $p>c$, nonnegative profit is equivalent to (25). For a local illustration let $s,m$ be changes relative to a baseline in innovative capability and market size. Suppose $\dot s=-as+bm$ and $\dot m=cxs-dm$, with positive coefficients. The dominant eigenvalue is $[-(a+d)+\sqrt{(a-d)^2+4bcx}]/2$, so
+**Market scale and feedback.** With profit $`\Pi=(p-c)N_D-F`$ and $`p>c`$, nonnegative profit is equivalent to (25). For a local illustration let $`s,m`$ be changes relative to a baseline in innovative capability and market size. Suppose $`\dot s=-as+bm`$ and $`\dot m=cxs-dm`$, with positive coefficients. The dominant eigenvalue is $`[-(a+d)+\sqrt{(a-d)^2+4bcx}]/2`$, so
 
-$$
-\lambda_+>0\quad\Longleftrightarrow\quad bcx>ad.\tag{A27}
-$$
+<a id="eq-A27"></a>
 
-At $a=d=0.1$ and $b=c=0.2$, $x_c=0.25$. This is a local feedback threshold for these coefficients, not a national distribution target.
+**(A27)**
 
-**Investment versus consumption.** Write $I(x)=(s_E-\Delta s\,x)D$ and $C(x)=(c_E+\Delta c\,x)D$, with positive differences and feasible expenditure shares. Here the majority consumes more and invests less at the margin. For the innovation indicator $G=\Lambda I^\mu C^\nu$ with positive inputs and exponents,
+```math
+\lambda_+>0\quad\Longleftrightarrow\quad bcx>ad.
+```
 
-$$
-\frac{G'(x)}{G(x)}=\frac{\nu\Delta c}{c_E+\Delta c\,x}-\frac{\mu\Delta s}{s_E-\Delta s\,x}.\tag{A28}
-$$
+At $`a=d=0.1`$ and $`b=c=0.2`$, $`x_c=0.25`$. This is a local feedback threshold for these coefficients, not a national distribution target.
+
+**Investment versus consumption.** Write $`I(x)=(s_E-\Delta s\,x)D`$ and $`C(x)=(c_E+\Delta c\,x)D`$, with positive differences and feasible expenditure shares. Here the majority consumes more and invests less at the margin. For the innovation indicator $`G=\Lambda I^\mu C^\nu`$ with positive inputs and exponents,
+
+<a id="eq-A28"></a>
+
+**(A28)**
+
+```math
+\frac{G'(x)}{G(x)}=\frac{\nu\Delta c}{c_E+\Delta c\,x}-\frac{\mu\Delta s}{s_E-\Delta s\,x}.
+```
 
 A larger majority share promotes innovation in this model only when the first term exceeds the second. The indicator is not an additional component of GDP.
 
-**Political change.** Let $Z$ denote an increment in available resources, with fraction $w$ strengthening independent participation and the rest available to incumbents. Suppose $g_E=e_0+awZ$ and $g_C=c_0+b(1-w)Z$, with $a,b>0$. For fixed $w$, $g_R=e_0-c_0+[aw-b(1-w)]Z$. Hence
+**Political change.** Let $`Z`$ denote an increment in available resources, with fraction $`w`$ strengthening independent participation and the rest available to incumbents. Suppose $`g_E=e_0+awZ`$ and $`g_C=c_0+b(1-w)Z`$, with $`a,b>0`$. For fixed $`w`$, $`g_R=e_0-c_0+[aw-b(1-w)]Z`$. Hence
 
-$$
-\frac{\partial g_R}{\partial Z}>0\quad\Longleftrightarrow\quad w>\frac b{a+b}.\tag{A29}
-$$
+<a id="eq-A29"></a>
 
-For $a=0.12$ and $b=0.08$, the threshold is 0.40.
+**(A29)**
 
-| $w$ | Change in relative growth per unit of additional resources |
+```math
+\frac{\partial g_R}{\partial Z}>0\quad\Longleftrightarrow\quad w>\frac b{a+b}.
+```
+
+For $`a=0.12`$ and $`b=0.08`$, the threshold is 0.40.
+
+| $`w`$ | Change in relative growth per unit of additional resources |
 |---:|---:|
 | 25% | −0.03 |
 | 40% | 0.00 |
 | 75% | 0.07 |
 
-The allocation $w$ concerns political capacity and need not equal the consumption share $x$. The model assumes two channels and says how their effects compare. It cannot tell us whether reform takes place.
+The allocation $`w`$ concerns political capacity and need not equal the consumption share $`x`$. The model assumes two channels and says how their effects compare. It cannot tell us whether reform takes place.
 
 <a id="a7"></a>
 
 ### A7. Information Existence Right and material reproduction
 
-**Resources for continuity.** For a specific indispensable historical record, suppose the constant hazard of irreversible loss is $h(z)=h_{\min}+h_0e^{-az}$, with $h_{\min}\geq0$ and $h_0,a>0$. A protection budget $z$ must satisfy $e^{-h(z)T}\geq P_*$ for horizon $T>0$ and $0<P_*<1$. If $-\ln(P_*)/T>h_{\min}$, solving gives
+**Resources for continuity.** For a specific indispensable historical record, suppose the constant hazard of irreversible loss is $`h(z)=h_{\min}+h_0e^{-az}`$, with $`h_{\min}\geq0`$ and $`h_0,a>0`$. A protection budget $`z`$ must satisfy $`e^{-h(z)T}\geq P_*`$ for horizon $`T>0`$ and $`0<P_*<1`$. If $`-\ln(P_*)/T>h_{\min}`$, solving gives
 
-$$
-z_{\min}=\max\left\{0,\frac1a\ln\frac{h_0}{-\ln(P_*)/T-h_{\min}}\right\}.\tag{A30}
-$$
+<a id="eq-A30"></a>
 
-For $h_{\min}=0$ and a positive required investment, $\partial z_{\min}/\partial T=1/(aT)$. If $h_{\min}>0$, the supremum of feasible horizons is
+**(A30)**
 
-$$
-T_{\max}=\frac{-\ln P_*}{h_{\min}}.\tag{A31}
-$$
+```math
+z_{\min}=\max\left\{0,\frac1a\ln\frac{h_0}{-\ln(P_*)/T-h_{\min}}\right\}.
+```
+
+For $`h_{\min}=0`$ and a positive required investment, $`\partial z_{\min}/\partial T=1/(aT)`$. If $`h_{\min}>0`$, the supremum of feasible horizons is
+
+<a id="eq-A31"></a>
+
+**(A31)**
+
+```math
+T_{\max}=\frac{-\ln P_*}{h_{\min}}.
+```
 
 No finite investment reaches that boundary under the assumed hazard. Improved methods may lower resource requirements. Preserving a record is a proxy for a specified task. It cannot establish that the original individual’s Information Continuity persists.
 
-**Reproduction after maintenance.** Take $0<\eta\leq1$, $\eta m+\delta>0$ and a feasible operating budget. For $\beta=1$, (27) gives $K_S(t)=K_{S0}\exp([\eta(A_S-m)-\delta]t)$, proving (28). With $\eta=0.5$, $m=0.12$ and $\delta=0.08$, the threshold is $A_S=0.28$.
+**Reproduction after maintenance.** Take $`0<\eta\leq1`$, $`\eta m+\delta>0`$ and a feasible operating budget. For $`\beta=1`$, (27) gives $`K_S(t)=K_{S0}\exp([\eta(A_S-m)-\delta]t)`$, proving (28). With $`\eta=0.5`$, $`m=0.12`$ and $`\delta=0.08`$, the threshold is $`A_S=0.28`$.
 
 | Output per unit of capital | Net growth |
 |---:|---:|
@@ -854,81 +1106,117 @@ No finite investment reaches that boundary under the assumed hazard. Improved me
 | 0.40 | 6% |
 | 0.60 | 16% |
 
-For $0<\beta<1$, the positive steady state is
+For $`0<\beta<1`$, the positive steady state is
 
-$$
-K_S^*=\left(\frac{\eta A_S}{\eta m+\delta}\right)^{1/(1-\beta)}.\tag{A32}
-$$
+<a id="eq-A32"></a>
 
-The derivative of the right-hand side of (27) there is $-(1-\beta)(\eta m+\delta)<0$. The equilibrium is locally stable. If the operating budget itself fails, a separate model of shutdown, support or contraction is required.
+**(A32)**
 
-**Several indispensable inputs.** Let $\mathbf K=(K_E,K_C,K_M,K_R)^\mathsf{T}$ denote energy assurance, computation and storage, fabrication and maintenance, and resource acquisition and logistics. In a fixed linear technology write $\mathbf K_{t+1}=B\mathbf K_t$. Here $B$ is a nonnegative transition matrix net of relevant inputs and losses. A configuration maintaining every component must satisfy
+```math
+K_S^*=\left(\frac{\eta A_S}{\eta m+\delta}\right)^{1/(1-\beta)}.
+```
 
-$$
-\mathbf K>0,\qquad B\mathbf K\geq\mathbf K.\tag{A33}
-$$
+The derivative of the right-hand side of (27) there is $`-(1-\beta)(\eta m+\delta)<0`$. The equilibrium is locally stable. If the operating budget itself fails, a separate model of shutdown, support or contraction is required.
 
-For irreducible $B$, the Perron–Frobenius theorem gives positive left and right eigenvectors at the spectral radius. Multiplying (A33) by the left eigenvector gives $\rho(B)\geq1$. The right eigenvector provides a balanced configuration if $\rho(B)=1$ and a growing one if $\rho(B)>1$. A reducible system requires checks on the indispensable blocks.
+**Several indispensable inputs.** Let $`\mathbf K=(K_E,K_C,K_M,K_R)^\mathsf{T}`$ denote energy assurance, computation and storage, fabrication and maintenance, and resource acquisition and logistics. In a fixed linear technology write $`\mathbf K_{t+1}=B\mathbf K_t`$. Here $`B`$ is a nonnegative transition matrix net of relevant inputs and losses. A configuration maintaining every component must satisfy
+
+<a id="eq-A33"></a>
+
+**(A33)**
+
+```math
+\mathbf K>0,\qquad B\mathbf K\geq\mathbf K.
+```
+
+For irreducible $`B`$, the Perron–Frobenius theorem gives positive left and right eigenvectors at the spectral radius. Multiplying (A33) by the left eigenvector gives $`\rho(B)\geq1`$. The right eigenvector provides a balanced configuration if $`\rho(B)=1`$ and a growing one if $`\rho(B)>1`$. A reducible system requires checks on the indispensable blocks.
 
 For two linked sectors, compare
 
-$$
+```math
 B=\begin{pmatrix}0.7&0.4\\0.3&0.7\end{pmatrix},\qquad B'=\begin{pmatrix}0.7&0.4\\0.1&0.7\end{pmatrix}.
-$$
+```
 
-The radii are $0.7+\sqrt{0.12}\approx1.046410$ and $0.7+\sqrt{0.04}=0.9$. A deterioration in one link can reverse the result. Independently secured supplies may include trade. Buying an input, by itself, establishes neither IER nor ASI.
+The radii are $`0.7+\sqrt{0.12}\approx1.046410`$ and $`0.7+\sqrt{0.04}=0.9`$. A deterioration in one link can reverse the result. Independently secured supplies may include trade. Buying an input, by itself, establishes neither IER nor ASI.
 
 <a id="a8"></a>
 
 ### A8. Cooperation, distribution and the duration of prosperity
 
-**Interdependence.** Let $H,S$ measure activity primarily serving humans and silicon-based life respectively. For $\dot H=aH+bS$ and $\dot S=cH+dS$ with $b,c\geq0$, the dominant eigenvalue is
+**Interdependence.** Let $`H,S`$ measure activity primarily serving humans and silicon-based life respectively. For $`\dot H=aH+bS`$ and $`\dot S=cH+dS`$ with $`b,c\geq0`$, the dominant eigenvalue is
 
-$$
-\lambda_+=\frac{a+d+\sqrt{(a-d)^2+4bc}}2.\tag{A34}
-$$
+<a id="eq-A34"></a>
 
-If $a,d<0$, a positive growth direction exists iff $bc>ad$. Complementarity can sustain joint growth even when each isolated activity would contract. This is a local cooperative model. Rivalry over scarce inputs can change the signs.
+**(A34)**
 
-**Resources reaching the majority.** Log differentiation of $y_M=x_M\omega_HY_T/N_M$ gives
+```math
+\lambda_+=\frac{a+d+\sqrt{(a-d)^2+4bc}}2.
+```
 
-$$
-g_{y_M}=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}.\tag{A35}
-$$
+If $`a,d<0`$, a positive growth direction exists iff $`bc>ad`$. Complementarity can sustain joint growth even when each isolated activity would contract. This is a local cooperative model. Rivalry over scarce inputs can change the signs.
+
+**Resources reaching the majority.** Log differentiation of $`y_M=x_M\omega_HY_T/N_M`$ gives
+
+<a id="eq-A35"></a>
+
+**(A35)**
+
+```math
+g_{y_M}=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}.
+```
 
 This is an accounting identity. It does not identify the causes of changing shares.
 
-**The gains from cooperation.** Consider a weighted extension of Nash’s bargaining framework [15]. Assume transferable resources, linear utilities, $0<\theta<1$ and $Y>H_0+S_0$. Maximize $(H-H_0)^\theta(Y-H-S_0)^{1-\theta}$ over $H_0<H<Y-S_0$. The logarithm is strictly concave and its first-order condition is $\theta/(H-H_0)=(1-\theta)/(Y-H-S_0)$. Therefore
+**The gains from cooperation.** Consider a weighted extension of Nash’s bargaining framework [15]. Assume transferable resources, linear utilities, $`0<\theta<1`$ and $`Y>H_0+S_0`$. Maximize $`(H-H_0)^\theta(Y-H-S_0)^{1-\theta}`$ over $`H_0<H<Y-S_0`$. The logarithm is strictly concave and its first-order condition is $`\theta/(H-H_0)=(1-\theta)/(Y-H-S_0)`$. Therefore
 
-$$
-H=H_0+\theta(Y-H_0-S_0).\tag{A36}
-$$
+<a id="eq-A36"></a>
+
+**(A36)**
+
+```math
+H=H_0+\theta(Y-H_0-S_0).
+```
 
 At zero surplus the only individually rational allocation is the pair of outside options. For negative surplus there is no such agreement. With fixed weight and positive surplus,
 
-$$
-\dot H=(1-\theta)\dot H_0+\theta(\dot Y-\dot S_0).\tag{A37}
-$$
+<a id="eq-A37"></a>
 
-When $\dot H_0=0$,
+**(A37)**
 
-$$
-\dot H<0\quad\Longleftrightarrow\quad\dot S_0>\dot Y.\tag{A38}
-$$
+```math
+\dot H=(1-\theta)\dot H_0+\theta(\dot Y-\dot S_0).
+```
+
+When $`\dot H_0=0`$,
+
+<a id="eq-A38"></a>
+
+**(A38)**
+
+```math
+\dot H<0\quad\Longleftrightarrow\quad\dot S_0>\dot Y.
+```
 
 With a time-varying weight,
 
-$$
-\dot H=(1-\theta)\dot H_0+\theta(\dot Y-\dot S_0)+\dot\theta(Y-H_0-S_0).\tag{A39}
-$$
+<a id="eq-A39"></a>
+
+**(A39)**
+
+```math
+\dot H=(1-\theta)\dot H_0+\theta(\dot Y-\dot S_0)+\dot\theta(Y-H_0-S_0).
+```
 
 This is one testable mechanism under an explicit allocation rule. Independent production, joint surplus and enforceable access must be estimated separately. If resources cannot be transferred, objectives cannot be represented in this way or cooperation is infeasible, the model does not apply.
 
-**Duration above a fixed threshold.** For constant decline $g_{y_M}=-r<0$, an initial $y_0>y_*>0$ gives $y_M(t)=y_0e^{-rt}$. The time to reach $y_*$ is
+**Duration above a fixed threshold.** For constant decline $`g_{y_M}=-r<0`$, an initial $`y_0>y_*>0`$ gives $`y_M(t)=y_0e^{-rt}`$. The time to reach $`y_*`$ is
 
-$$
-T=\frac1r\ln\frac{y_0}{y_*}.\tag{A40}
-$$
+<a id="eq-A40"></a>
+
+**(A40)**
+
+```math
+T=\frac1r\ln\frac{y_0}{y_*}.
+```
 
 | Annual continuous rate of decline | Years to reach a threshold equal to half the initial level |
 |---:|---:|
@@ -938,7 +1226,7 @@ $$
 | 5% | 13.86 |
 | 10% | 6.93 |
 
-If the threshold changes with prices, quality or new ways of meeting needs, use the relative growth rate $g_{y_M}-g_{y_*}$ and check whether the cumulative change closes the initial log gap. A fixed basket cannot date the end of an SPP.
+If the threshold changes with prices, quality or new ways of meeting needs, use the relative growth rate $`g_{y_M}-g_{y_*}`$ and check whether the cumulative change closes the initial log gap. A fixed basket cannot date the end of an SPP.
 
 <a id="a9"></a>
 

@@ -34,7 +34,7 @@
     "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
   },
   "citation": [
-    "CITATION.cff",
+    "citations/IEH-F01.cff",
     "citation.bib"
   ],
   "anchor_rule": "Append # and the section identifier to the language-specific document path. Claim IDs are local to IEH-F01.",

@@ -1,6 +1,7 @@
 """Validate the bilingual series, citation records and local links. No network or third-party packages."""
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+import hashlib
 import json
 import re
 
@@ -47,7 +48,7 @@ def check_pair():
         for ref in rec["sources"].values():
             require(ref[lang] in doc + read(ROOT / "README.md"), ref[lang])
     require(pair[0] == pair[1], "language mismatch")
-    for name in ("citations/IEH-F01.cff", "citation.bib"):
+    for name in rec["citation"]:
         data = read(ROOT / name).replace("\n", " ")
         require(rec["title"]["EN"] in data and rec["version"] in data, name)
     print("F01: 2 texts, 20 anchors each, 29 identical math blocks, 19 equations, 9 tables, 11 claims.")
@@ -82,9 +83,12 @@ def check_series():
         for field in ("id", "title", "version", "documents", "keywords"):
             require(entry[field] == paper[field], field)
         require((ROOT / entry["verification"]).is_file(), key)
+        require(paper["citation"] == [entry["cff"], "citation.bib"], key + " citation paths")
         cff = read(ROOT / entry["cff"])
         require(entry["title"]["EN"] in cff and entry["version"] in cff, key)
         require(bib.count("{" + entry["bibtex_key"] + ",") == 1, key)
+        require(entry["cff"] in home and entry["bibtex_key"] in home, key + " citation links")
+        require(catalog["repository"] + "/blob/main/" + entry["documents"]["EN"] in home, key)
         anchors = []
         for lang, path in entry["documents"].items():
             doc = read(ROOT / path)
@@ -103,14 +107,60 @@ def check_series():
     print("Catalog and citations:", sorted(seen))
 
 
+# Rebuild the exact approved UTF-8, LF source from its GitHub presentation.
+# These digests belong to IEH-F02 v0.1 at a6abbc6. Only an editorial revision
+# should establish new baselines. Never derive them from the file under test.
+APPROVED_F02 = {
+    "ZH": "dc3c3906cc4be5294121c3942802b563a032323c43738b5ebec558d956405b62",
+    "EN": "3b942ae38877669679e73bfde4b89b12f1212ad7fc640877fa170436e0f46377",
+}
+F02_MATH = re.compile(
+    r'(?:(?:^<a id="eq-(?P<anchor>A?\d+)"></a>\n\n'
+    r'\*\*\((?P<tag>A?\d+)\)\*\*\n\n)?'
+    r'^```math\n(?P<block>.+?)\n```$)'
+    r'|\$`(?P<inline>[^`$\n]+)`\$', re.M | re.S
+)
+
+
+def check_math_layout(doc, lang):
+    """Check syntax and exact recovery. Browser layout needs a separate test."""
+    tags, blocks, inline = [], [], []
+    expected = [str(i) for i in range(1, 33)] + ["A" + str(i) for i in range(1, 41)]
+
+    def restore(m):
+        if m["inline"] is not None:
+            inline.append(m["inline"])
+            return "$" + m["inline"] + "$"
+        body = m["block"]
+        require("`" not in body and "$" not in body and r"\tag" not in body,
+                f"{lang} nested delimiter or internal tag in block {len(blocks) + 1}")
+        blocks.append(body)
+        if m["tag"]:
+            require(m["anchor"] == m["tag"], f"{lang} anchor {m['anchor']}")
+            tags.append(m["tag"])
+            body += r"\tag{" + m["tag"] + "}"
+        return "$$\n" + body + "\n$$"
+
+    restored = F02_MATH.sub(restore, doc)
+    require(tags == expected, lang + " equation numbers or anchor layout")
+    require(len(blocks) == 80 and len(inline) == 331, lang + " GitHub math delimiters")
+    require(doc.count("```math\n") == 80 and doc.count("$") == 662,
+            lang + " unexpected math delimiter")
+    digest = hashlib.sha256(restored.encode("utf-8")).hexdigest()
+    require(digest == APPROVED_F02[lang], lang + " differs from approved F02 v0.1")
+    print(f"{lang}: 331 inline, 80 fenced, 72 external labels. Approved source recovered.")
+    return restored
+
+
+
+
 def check_f02():
     rec = json.loads(read(ROOT / "machine-readable/IEH-F02.json"))
     require(rec["version"] == "v0.1" and len(rec["claims"]) == 25, "F02 version/count")
-    expected = [str(i) for i in range(1, 33)] + ["A" + str(i) for i in range(1, 41)]
     signatures = []
     for lang, path in rec["documents"].items():
         doc = read(ROOT / path)
-        require(re.findall(r"\\tag\{(A?\d+)\}", doc) == expected, "F02 equations")
+        doc = check_math_layout(doc, lang)
         require(doc.count("2026–2035") == 1 and doc.count("\n> ") == 4, "quotes/window")
         require(len(re.findall(r"^## \d+\.", doc, re.M)) == 10, "sections")
         require(len(re.findall(r"^### A\d\.", doc, re.M)) == 9, "appendices")
