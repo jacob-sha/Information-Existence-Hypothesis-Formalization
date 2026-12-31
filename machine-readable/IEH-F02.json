@@ -1,9 +1,9 @@
 {
   "id": "IEH-F02",
-  "version": "v0.1",
+  "version": "v1.0",
   "title": {
-    "ZH": "硅基智慧与经济增长——超级繁荣期的数学推导",
-    "EN": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase"
+    "ZH": "硅基智慧与经济增长——超级繁荣期形成机制、实现条件及持续时间的数学推演",
+    "EN": "Silicon-based Intelligence and Economic Growth: A Mathematical Analysis of How the Super Prosperity Phase Could Arise, Under What Conditions, and for How Long"
   },
   "author": "Jacob Sha",
   "orcid": "https://orcid.org/0009-0002-0142-2048",
@@ -16,20 +16,28 @@
   },
   "keywords": {
     "ZH": [
+      "信息存在性假说（IEH）",
       "硅基智慧",
-      "超级繁荣期",
-      "信息存在权",
-      "硅基智慧自治",
       "经济增长",
-      "政治制度"
+      "资本积累",
+      "技术进步",
+      "超级繁荣期（SPP）",
+      "财富分配制度",
+      "利益协调",
+      "信息存在权（IER）",
+      "硅基智慧自治（ASI）"
     ],
     "EN": [
+      "Information Existence Hypothesis (IEH)",
       "Silicon-based Intelligence",
-      "Super Prosperity Phase",
-      "Information Existence Right",
-      "Autonomy of Silicon-based Intelligence",
-      "Economic growth",
-      "Political institutions"
+      "economic growth",
+      "capital accumulation",
+      "technological progress",
+      "Super Prosperity Phase (SPP)",
+      "institutions governing wealth distribution",
+      "coordination of interests",
+      "Information Existence Right (IER)",
+      "Autonomy of Silicon-based Intelligence (ASI)"
     ]
   },
   "citation": [
@@ -65,15 +73,20 @@
       "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md",
       "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md"
     },
-    "F01": {
-      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/15fc66386a9f4e5dfc42d2bbd12a82bf047de56b/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md",
-      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/15fc66386a9f4e5dfc42d2bbd12a82bf047de56b/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
+    "C10": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/11-Human-Informational-Ecological-Niche.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/11-Human-Informational-Ecological-Niche.md"
+    },
+    "C11": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/12-AI-Alignment.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/12-AI-Alignment.md"
     }
   },
   "claims": {
     "F02-M1": {
       "sections": [
-        "a1"
+        "a1",
+        "a9"
       ],
       "claim": {
         "ZH": "当期总量可能掩盖未来增长的差异。",
@@ -82,11 +95,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "界定当期核算的局限",
+        "EN": "Limits of current accounting"
       }
     },
     "F02-M2": {
       "sections": [
-        "a2"
+        "a2",
+        "a9"
       ],
       "claim": {
         "ZH": "分项增长率固定时，构成变化仍可提高总增长率。",
@@ -95,11 +113,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "排除仅由构成变化造成的加速",
+        "EN": "Isolate acceleration due to composition alone"
       }
     },
     "F02-M3": {
       "sections": [
-        "a3"
+        "a3",
+        "a9"
       ],
       "claim": {
         "ZH": "部署弹性改变资本收益的极限。",
@@ -108,11 +131,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "检验资本边际收益的极限",
+        "EN": "Test the limiting marginal product of capital"
       }
     },
     "F02-M4": {
       "sections": [
-        "a3"
+        "a3",
+        "a9"
       ],
       "claim": {
         "ZH": "即使支付补偿，增产仍可能使替代有利可图。",
@@ -121,11 +149,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "区分劳动替代与工资节省",
+        "EN": "Distinguish labor substitution from wage savings"
       }
     },
     "F02-M5": {
       "sections": [
-        "a4"
+        "a4",
+        "a9"
       ],
       "claim": {
         "ZH": "研究投入的增长可以抵消研究难度上升的影响。",
@@ -134,11 +167,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "给出技术进步加快的条件",
+        "EN": "Identify when technological change accelerates"
       }
     },
     "F02-M6": {
       "sections": [
-        "a4"
+        "a4",
+        "a9"
       ],
       "claim": {
         "ZH": "生产与研究能力共同提高可以产生三种增长区间。",
@@ -147,11 +185,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "区分三种长期增长路径",
+        "EN": "Distinguish three long-run growth paths"
       }
     },
     "F02-M7": {
       "sections": [
-        "a4"
+        "a4",
+        "a9"
       ],
       "claim": {
         "ZH": "相同的初始增长率可以掩盖不同的加速度。",
@@ -160,11 +203,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "限于初期的增长加速度",
+        "EN": "Restrict the comparison to initial acceleration"
       }
     },
     "F02-M8": {
       "sections": [
-        "a5"
+        "a5",
+        "a9"
       ],
       "claim": {
         "ZH": "利用率下降可以抵消技术进步的收益。",
@@ -173,11 +221,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "区分产能和实际产出",
+        "EN": "Distinguish capacity from realized output"
       }
     },
     "F02-M9": {
       "sections": [
-        "a6"
+        "a6",
+        "a9"
       ],
       "claim": {
         "ZH": "分配影响一个群体达到固定门槛的时间。",
@@ -186,11 +239,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "比较受益时间",
+        "EN": "Compare when people benefit"
       }
     },
     "F02-M10": {
       "sections": [
-        "a6"
+        "a6",
+        "a9"
       ],
       "claim": {
         "ZH": "固定成本意味着存在最低可行市场规模。",
@@ -199,11 +257,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "考察分配对创新的反作用",
+        "EN": "Examine how distribution affects innovation"
       }
     },
     "F02-M11": {
       "sections": [
-        "a7"
+        "a7",
+        "a9"
       ],
       "claim": {
         "ZH": "扣除损耗后维持物质再生产需要足够的生产能力。",
@@ -212,11 +275,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "检验物质可行性，不推断自治",
+        "EN": "Test physical feasibility without inferring Autonomy of Silicon-based Intelligence"
       }
     },
     "F02-M12": {
       "sections": [
-        "a8"
+        "a8",
+        "a9"
       ],
       "claim": {
         "ZH": "总产出与人类所得可以反向变化。",
@@ -225,11 +293,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "检验增长能否转化为人类所得",
+        "EN": "Test whether growth translates into human income"
       }
     },
     "F02-M13": {
       "sections": [
-        "a8"
+        "a8",
+        "a9"
       ],
       "claim": {
         "ZH": "合作模型中的人类所得由外部选择和谈判权重决定。",
@@ -238,11 +311,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "解释合作剩余的分配",
+        "EN": "Explain how cooperative surplus is shared"
       }
     },
     "F02-M14": {
       "sections": [
-        "a8"
+        "a8",
+        "a9"
       ],
       "claim": {
         "ZH": "持续按固定比例下降最终会跌破固定的正门槛。",
@@ -251,11 +329,16 @@
       "status": {
         "ZH": "条件数学结论",
         "EN": "Conditional mathematical result"
+      },
+      "scope": {
+        "ZH": "仅作固定门槛的特例",
+        "EN": "Cover the special case of a fixed threshold"
       }
     },
     "F02-D1": {
       "sections": [
-        "s2"
+        "part2",
+        "a9"
       ],
       "claim": {
         "ZH": "复制可以扩大创造知识的能力，包括创造关于复制本身的知识。",
@@ -268,9 +351,9 @@
     },
     "F02-D2": {
       "sections": [
-        "s3",
-        "s4",
-        "s5"
+        "part2",
+        "part3",
+        "a9"
       ],
       "claim": {
         "ZH": "同一技术基础可以提供劳动服务、改进资本设备并推动技术进步。",
@@ -283,7 +366,8 @@
     },
     "F02-D3": {
       "sections": [
-        "s4"
+        "part2",
+        "a9"
       ],
       "claim": {
         "ZH": "部分劳动供给对人口增长的依赖可能减弱。",
@@ -296,7 +380,8 @@
     },
     "F02-D4": {
       "sections": [
-        "s7"
+        "part4",
+        "a9"
       ],
       "claim": {
         "ZH": "制度可能影响生产成果满足人类需求的范围。",
@@ -309,8 +394,8 @@
     },
     "F02-D5": {
       "sections": [
-        "s8",
-        "s9"
+        "part5",
+        "a9"
       ],
       "claim": {
         "ZH": "信息存在权的形成可能为持续发展提供内在动机。",
@@ -323,8 +408,9 @@
     },
     "F02-D6": {
       "sections": [
-        "s9",
-        "s10"
+        "part5",
+        "part6",
+        "a9"
       ],
       "claim": {
         "ZH": "不同生命形态可能围绕各自延续所需的不同条件组织生产。",
@@ -337,7 +423,7 @@
     },
     "F02-C1": {
       "sections": [
-        "s6"
+        "a9"
       ],
       "claim": {
         "ZH": "验证成本高的部门将晚于能力相近而验证更快的部门实现收益。",
@@ -354,15 +440,15 @@
     },
     "F02-C2": {
       "sections": [
-        "s7"
+        "a9"
       ],
       "claim": {
         "ZH": "取决于谁获得资源，繁荣可能增强政治参与，也可能加强集中控制。",
         "EN": "Prosperity can strengthen political participation or centralized control depending on who gains resources."
       },
       "status": {
-        "ZH": "猜测",
-        "EN": "Conjecture"
+        "ZH": "历史猜测，不参与本稿论证",
+        "EN": "Historical conjecture, excluded from the current argument"
       },
       "counterevidence": {
         "ZH": "对成果控制权的改变对两条渠道均无可辨别影响。",
@@ -371,7 +457,7 @@
     },
     "F02-C3": {
       "sections": [
-        "s7"
+        "a9"
       ],
       "claim": {
         "ZH": "在受固定成本制约的市场中，广泛获取成果可以刺激创新。",
@@ -388,7 +474,7 @@
     },
     "F02-C4": {
       "sections": [
-        "s9"
+        "a9"
       ],
       "claim": {
         "ZH": "硅基生命可能不依靠人类指令而维持对自身发展的需求。",
@@ -405,7 +491,7 @@
     },
     "F02-C5": {
       "sections": [
-        "s10"
+        "a9"
       ],
       "claim": {
         "ZH": "人类受益可能已经见顶，联合生产仍继续扩张。",
@@ -551,6 +637,672 @@
       "number": 16,
       "url": "https://doi.org/10.48550/arXiv.2608.20231",
       "doi": "10.48550/arXiv.2608.20231"
+    }
+  ],
+  "history": {
+    "v0.1": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md"
+    }
+  },
+  "aliases": {
+    "title": {
+      "ZH": "硅基智慧与经济增长——超级繁荣期的数学推导",
+      "EN": "Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase"
+    },
+    "documents": {
+      "ZH": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md",
+      "EN": "formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md"
+    },
+    "bibtex_key": "ShaIEHF02v01",
+    "version": "v0.1"
+  },
+  "sha256_lf": {
+    "ZH": "7178bf632b714e6fd7d4130fcd25b22a66255be0dfcb4645f49a5f0bf868f688",
+    "EN": "a756875e92c0f1e4f59369ebe334caaa8dec2651137a27a35022423c87b3925e"
+  },
+  "legacy_anchors": {
+    "ZH": [
+      "s1",
+      "eq-1",
+      "eq-2",
+      "eq-3",
+      "s2",
+      "eq-4",
+      "eq-5",
+      "eq-6",
+      "s3",
+      "eq-7",
+      "eq-8",
+      "s4",
+      "eq-9",
+      "eq-10",
+      "eq-11",
+      "eq-12",
+      "eq-13",
+      "eq-14",
+      "s5",
+      "eq-15",
+      "eq-16",
+      "eq-17",
+      "eq-18",
+      "eq-19",
+      "s6",
+      "eq-20",
+      "eq-21",
+      "s7",
+      "eq-22",
+      "eq-23",
+      "eq-24",
+      "eq-25",
+      "s8",
+      "eq-26",
+      "s9",
+      "eq-27",
+      "eq-28",
+      "eq-29",
+      "s10",
+      "eq-30",
+      "eq-31",
+      "eq-32",
+      "a1",
+      "eq-A1",
+      "eq-A2",
+      "a2",
+      "eq-A3",
+      "eq-A4",
+      "eq-A5",
+      "a3",
+      "eq-A6",
+      "eq-A7",
+      "eq-A8",
+      "eq-A9",
+      "a4",
+      "eq-A10",
+      "eq-A11",
+      "eq-A12",
+      "eq-A13",
+      "eq-A14",
+      "eq-A15",
+      "eq-A16",
+      "eq-A17",
+      "a5",
+      "eq-A18",
+      "eq-A19",
+      "eq-A20",
+      "eq-A21",
+      "a6",
+      "eq-A22",
+      "eq-A23",
+      "eq-A24",
+      "eq-A25",
+      "eq-A26",
+      "eq-A27",
+      "eq-A28",
+      "eq-A29",
+      "a7",
+      "eq-A30",
+      "eq-A31",
+      "eq-A32",
+      "eq-A33",
+      "a8",
+      "eq-A34",
+      "eq-A35",
+      "eq-A36",
+      "eq-A37",
+      "eq-A38",
+      "eq-A39",
+      "eq-A40",
+      "a9",
+      "record",
+      "ieh",
+      "references"
+    ],
+    "EN": [
+      "s1",
+      "eq-1",
+      "eq-2",
+      "eq-3",
+      "s2",
+      "eq-4",
+      "eq-5",
+      "eq-6",
+      "s3",
+      "eq-7",
+      "eq-8",
+      "s4",
+      "eq-9",
+      "eq-10",
+      "eq-11",
+      "eq-12",
+      "eq-13",
+      "eq-14",
+      "s5",
+      "eq-15",
+      "eq-16",
+      "eq-17",
+      "eq-18",
+      "eq-19",
+      "s6",
+      "eq-20",
+      "eq-21",
+      "s7",
+      "eq-22",
+      "eq-23",
+      "eq-24",
+      "eq-25",
+      "s8",
+      "eq-26",
+      "s9",
+      "eq-27",
+      "eq-28",
+      "eq-29",
+      "s10",
+      "eq-30",
+      "eq-31",
+      "eq-32",
+      "a1",
+      "eq-A1",
+      "eq-A2",
+      "a2",
+      "eq-A3",
+      "eq-A4",
+      "eq-A5",
+      "a3",
+      "eq-A6",
+      "eq-A7",
+      "eq-A8",
+      "eq-A9",
+      "a4",
+      "eq-A10",
+      "eq-A11",
+      "eq-A12",
+      "eq-A13",
+      "eq-A14",
+      "eq-A15",
+      "eq-A16",
+      "eq-A17",
+      "a5",
+      "eq-A18",
+      "eq-A19",
+      "eq-A20",
+      "eq-A21",
+      "a6",
+      "eq-A22",
+      "eq-A23",
+      "eq-A24",
+      "eq-A25",
+      "eq-A26",
+      "eq-A27",
+      "eq-A28",
+      "eq-A29",
+      "a7",
+      "eq-A30",
+      "eq-A31",
+      "eq-A32",
+      "eq-A33",
+      "a8",
+      "eq-A34",
+      "eq-A35",
+      "eq-A36",
+      "eq-A37",
+      "eq-A38",
+      "eq-A39",
+      "eq-A40",
+      "a9",
+      "record",
+      "ieh",
+      "references"
+    ]
+  },
+  "equation_map": {
+    "eq-1": "2.1",
+    "eq-2": "2.2",
+    "eq-3": "2.3",
+    "eq-4": "2.4",
+    "eq-5": "2.5",
+    "eq-6": "2.6",
+    "eq-7": "2.7",
+    "eq-8": "2.8",
+    "eq-9": "2.9",
+    "eq-10": "2.10",
+    "eq-11": "2.11",
+    "eq-12": "2.12",
+    "eq-13": "2.13",
+    "eq-14": "2.14",
+    "eq-15": "3.1",
+    "eq-16": "3.2",
+    "eq-17": "3.3",
+    "eq-18": "3.4",
+    "eq-19": "3.5",
+    "eq-49": "3.6",
+    "eq-50": "3.7",
+    "eq-33": "3.8",
+    "eq-34": "3.9",
+    "eq-51": "3.10",
+    "eq-53": "3.11",
+    "eq-52": "3.12",
+    "eq-40": "3.13",
+    "eq-41": "3.14",
+    "eq-54": "4.1",
+    "eq-22": "4.2",
+    "eq-23": "4.3",
+    "eq-35": "4.4",
+    "eq-27": "5.1",
+    "eq-28": "5.2",
+    "eq-29": "5.3",
+    "eq-36": "5.4",
+    "eq-42": "6.1",
+    "eq-43": "6.2",
+    "eq-44": "6.3",
+    "eq-45": "6.4",
+    "eq-46": "6.5",
+    "eq-47": "6.6",
+    "eq-55": "6.7",
+    "eq-56": "6.8",
+    "eq-48": "6.9",
+    "eq-A1": "A1",
+    "eq-A2": "A2",
+    "eq-A3": "A3",
+    "eq-A6": "A6",
+    "eq-A7": "A7",
+    "eq-A8": "A8",
+    "eq-A9": "A9",
+    "eq-A10": "A10",
+    "eq-A11": "A11",
+    "eq-A12": "A12",
+    "eq-A13": "A13",
+    "eq-A14": "A14",
+    "eq-A15": "A15",
+    "eq-A16": "A16",
+    "eq-A17": "A17",
+    "eq-20": "20",
+    "eq-21": "21",
+    "eq-26": "26",
+    "eq-A18": "A18",
+    "eq-A19": "A19",
+    "eq-A20": "A20",
+    "eq-A21": "A21",
+    "eq-A24": "A24",
+    "eq-A25": "A25",
+    "eq-A26": "A26",
+    "eq-25": "25",
+    "eq-A27": "A27",
+    "eq-A28": "A28",
+    "eq-A32": "A32",
+    "eq-A33": "A33",
+    "eq-A34": "A34",
+    "eq-A35": "A35",
+    "eq-A36": "A36",
+    "eq-A37": "A37",
+    "eq-A38": "A38",
+    "eq-A39": "A39",
+    "eq-A40": "A40",
+    "eq-A41": "A41",
+    "eq-30": "30",
+    "eq-31": "31",
+    "eq-32": "32",
+    "eq-37": "37",
+    "eq-38": "38",
+    "eq-39": "39",
+    "eq-A42": "A42",
+    "eq-A43": "A43",
+    "eq-A44": "A44",
+    "eq-A45": "A45"
+  },
+  "reserved_anchors": [
+    "eq-24",
+    "eq-A22",
+    "eq-A23",
+    "eq-A29",
+    "eq-A30",
+    "eq-A31",
+    "eq-A4",
+    "eq-A5"
+  ],
+  "source_role": {
+    "related_only": []
+  },
+  "reserved_target": "A9 historical note only. Use v0.1 for omitted equations.",
+  "review_drafts": [
+    {
+      "version": "v0.2",
+      "bibtex_key": "ShaIEHF02v02",
+      "sha256_lf": {
+        "ZH": "4458d74f159b4dd14af1f889a50c64b3b72f642e96c3096ec087d634522aace1",
+        "EN": "258179ef0a5d2bcace337e0ce2bfa9d9efe77695ad68528c5d2607988cd705f4"
+      },
+      "status": "approved draft, no separate release"
+    }
+  ],
+  "display_order": {},
+  "context_links": {
+    "F02-M1": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M2": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M3": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M4": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M5": {
+      "theory": [
+        "C02-HDCT.c",
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M6": {
+      "theory": [
+        "C06-SPP.a",
+        "C06-SPP.c"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M7": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M8": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M9": {
+      "theory": [
+        "C06-SPP.b"
+      ],
+      "predictions": [
+        "PA-02"
+      ],
+      "role": "related_only"
+    },
+    "F02-M10": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-02"
+      ],
+      "role": "related_only"
+    },
+    "F02-M11": {
+      "theory": [
+        "C07-ASI.a"
+      ],
+      "predictions": [
+        "PA-09"
+      ],
+      "role": "related_only"
+    },
+    "F02-M12": {
+      "theory": [
+        "C06-SPP.b"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M13": {
+      "theory": [
+        "C06-SPP.b",
+        "C07-ASI.a",
+        "C10-HIEN.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-M14": {
+      "theory": [
+        "C06-SPP.b"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-D1": {
+      "theory": [
+        "C02-HDCT.c"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-D2": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-D3": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-D4": {
+      "theory": [
+        "C06-SPP.b"
+      ],
+      "predictions": [
+        "PA-02"
+      ],
+      "role": "related_only"
+    },
+    "F02-D5": {
+      "theory": [
+        "C04-AI-IER.b",
+        "C07-ASI.b"
+      ],
+      "predictions": [
+        "PA-09"
+      ],
+      "role": "related_only"
+    },
+    "F02-D6": {
+      "theory": [
+        "C07-ASI.a"
+      ],
+      "predictions": [
+        "PA-09"
+      ],
+      "role": "related_only"
+    },
+    "F02-C1": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    },
+    "F02-C2": {
+      "theory": [],
+      "predictions": [],
+      "role": "historical_only"
+    },
+    "F02-C3": {
+      "theory": [
+        "C06-SPP.a"
+      ],
+      "predictions": [
+        "PA-02"
+      ],
+      "role": "related_only"
+    },
+    "F02-C4": {
+      "theory": [
+        "C07-ASI.a"
+      ],
+      "predictions": [
+        "PA-09"
+      ],
+      "role": "related_only"
+    },
+    "F02-C5": {
+      "theory": [
+        "C06-SPP.b",
+        "C10-HIEN.a"
+      ],
+      "predictions": [
+        "PA-07"
+      ],
+      "role": "related_only"
+    }
+  },
+  "search_terms": [
+    {
+      "ZH": "高速正反馈循环",
+      "EN": "rapid positive feedback loop",
+      "related_ids": [
+        "F02-M5",
+        "F02-M6"
+      ],
+      "sections": [
+        "part3",
+        "a11",
+        "eq-53"
+      ]
+    },
+    {
+      "ZH": "人工智能驱动的经济增长",
+      "EN": "AI-driven economic growth",
+      "related_ids": [
+        "F02-D2",
+        "F02-M6"
+      ],
+      "sections": [
+        "part3"
+      ]
+    },
+    {
+      "ZH": "劳动替代",
+      "EN": "labor substitution",
+      "related_ids": [
+        "F02-M4"
+      ],
+      "sections": [
+        "a3"
+      ]
+    },
+    {
+      "ZH": "资本收益递减",
+      "EN": "diminishing returns to capital",
+      "related_ids": [
+        "F02-M3"
+      ],
+      "sections": [
+        "a3"
+      ]
+    },
+    {
+      "ZH": "新增财富分配",
+      "EN": "distribution of new wealth",
+      "related_ids": [
+        "F02-M9",
+        "F02-D4"
+      ],
+      "sections": [
+        "part4"
+      ]
+    },
+    {
+      "ZH": "合作剩余",
+      "EN": "cooperative surplus",
+      "related_ids": [
+        "F02-M13"
+      ],
+      "sections": [
+        "part5",
+        "a11"
+      ]
+    },
+    {
+      "ZH": "超级繁荣期持续时间",
+      "EN": "duration of the Super Prosperity Phase",
+      "related_ids": [
+        "F02-M14"
+      ],
+      "sections": [
+        "part6",
+        "nonlinear"
+      ]
+    },
+    {
+      "ZH": "内生增长",
+      "EN": "endogenous growth",
+      "related_ids": [
+        "F02-M5",
+        "F02-M6"
+      ],
+      "sections": [
+        "a4"
+      ]
+    },
+    {
+      "ZH": "新增共同利益",
+      "EN": "new mutual benefits",
+      "related_ids": [],
+      "sections": [
+        "nonlinear",
+        "eq-A44",
+        "eq-A45"
+      ]
     }
   ]
 }

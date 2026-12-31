@@ -1,52 +1,78 @@
-# Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase
+# Silicon-based Intelligence and Economic Growth
 
-**Jacob Sha** · [中文](IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) · [English](IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md) · [系列目录 / Series](../README.md)
+## A Mathematical Analysis of How the Super Prosperity Phase Could Arise, Under What Conditions, and for How Long
 
-IEH-F02 · v0.1 · English research manuscript
+**[Jacob Sha](https://orcid.org/0009-0002-0142-2048)** · IEH-F02 v1.0 · Mathematical Formalization Series v1.0
 
-Information Existence Hypothesis · Mathematical Formalization
-
-AI-assisted exploratory research · Not peer reviewed
-
-[Corollary II](#ieh) · [Corollary VI](#ieh) · [Corollary VII](#ieh) · [PA-07](#record) · [Mathematical appendices](#a1) · [Results and conjectures](#a9) · [References](#references)
+Information Existence Hypothesis (IEH) · Revised from v0.1 · Not peer reviewed
 
 ## Abstract
 
-Can an economy grow faster even as people work less? Could an autocracy enter a Super Prosperity Phase? If silicon-based life eventually sustains itself, what reason will it have to continue sharing the gains with humanity?
+Throughout most of human history, people have relied primarily on their own intelligence to create wealth.
 
-Investment in Silicon-based Intelligence can expand both the stock of equipment and the capacity to perform tasks once reserved for human workers and researchers. In a production model with substitutable tasks, this weakens diminishing returns to capital. A second model separates the ability to produce goods from the ability to improve the next generation of research tools. Two economies with identical output and growth today can consequently differ in how fast their growth rates change.
+With the advent of Silicon-based Intelligence, humans can use it to perform productive work, develop natural resources, manufacture equipment, and discover previously unknown laws of nature. They can even use existing Silicon-based Intelligence to develop more advanced forms of it. **Humanity may thus be able to use the wealth it accumulates to produce, on a large scale, the very Silicon-based Intelligence that creates wealth.**
 
-The Information Existence Hypothesis (IEH) defines prosperity partly by the fulfillment of human needs. Under the same technological conditions, different distributions of income can put the same service within reach of most people decades apart. In one illustration, at 5% annual continuous growth in the gains available for distribution, the difference is 25.06 years. The model does not assign a date to the onset of prosperity in any country.
+On this basis, the Information Existence Hypothesis (IEH) conjectures that the continuing evolution of Silicon-based Intelligence will usher in an unprecedented Super Prosperity Phase (SPP) for human society.
 
-The emergence of silicon-based life introduces a further question. Who organizes production, and whose continued existence does it serve? In a bargaining example, joint output rises by 50% while the resources people receive fall by 40%. A different allocation leaves people better off. Whether the interests of humans and Silicon-based Intelligence continue to coincide is an open question for IEH.
+Starting with the production function of classical growth theory, this paper examines how Silicon-based Intelligence can change both supply and demand. It increases humanity’s capacity to create wealth and brings many previously elusive goals within reach. People may then have both more wealth to invest and a stronger incentive to develop more advanced Silicon-based Intelligence.
 
-**Keywords** · Information Existence Hypothesis (IEH), Silicon-based Intelligence, economic growth, capital accumulation, technological change, labor displacement, Super Prosperity Phase (SPP), political institutions, Information Existence Right (IER), Autonomy of Silicon-based Intelligence (ASI).
+If each round of investment substantially increases research and productive capacity within a short time, a rapid positive feedback loop may emerge between the evolution of Silicon-based Intelligence and economic growth. The institutions governing the distribution of the resulting wealth will influence how many people share in prosperity and how long they have to wait.
 
-## Main findings
+As silicon-based life becomes more capable of producing independently, humans and silicon-based life may create more wealth together even as the additional wealth they can create only by cooperating declines. This paper examines how far redistributing the gains from cooperation, creating new mutual benefits, and strengthening humanity’s capacity for independent production can each prolong the prosperity people already enjoy.
 
-| Question | Answer and scope |
-|---|---|
-| Can investment produce labor capacity? | Yes, for tasks that can be transferred to deployed systems. The remaining bottlenecks determine the growth effect. |
-| Can employment fall as output rises? | Yes. A firm may gain from replacing human labor even if it continues to pay the displaced workers. Aggregate employment also depends on new tasks. |
-| Is democracy necessary for the SPP? | No such requirement follows from the model. Broad access to the gains remains an empirical question under either regime. |
-| Will prosperity promote democratization? | It may expand citizens’ independence or strengthen incumbents’ ability to resist change. The model identifies competing mechanisms. |
-| Can human demand constrain growth? | Yes, where new uses, purchasing power and adoption fail to keep pace with productive capacity. |
-| Can silicon-based life generate demand of its own? | IEH conjectures that it can. A productive surplus establishes material feasibility alone. |
-| Will people continue to benefit after ASI? | That depends on the value of cooperation, what each party can secure independently and how the gains are shared. |
+**Keywords** · Information Existence Hypothesis (IEH), Silicon-based Intelligence, economic growth, capital accumulation, technological progress, Super Prosperity Phase (SPP), institutions governing wealth distribution, coordination of interests, Information Existence Right (IER), Autonomy of Silicon-based Intelligence (ASI).
 
-Throughout, ASI means **Autonomy of Silicon-based Intelligence**. The economic variables below measure particular services or resources. They do not measure life, consciousness or the strength of an Information Existence Right. Unless otherwise stated, growth rates are continuous rates. All numerical examples are hypothetical.
+<a id="contents"></a>
+
+## Contents
+
+- [1. The questions](#part1)
+- [2. How Silicon-based Intelligence could ease traditional constraints on economic growth](#part2)
+- [3. Rapid positive feedback between Silicon-based Intelligence and economic growth](#part3)
+- [4. How the distribution of new wealth shapes the emergence of the Super Prosperity Phase](#part4)
+- [5. Autonomy of Silicon-based Intelligence and the changing drivers of economic growth](#part5)
+- [6. Coordination of interests and the duration of the Super Prosperity Phase](#part6)
+- [7. Conclusions](#part7)
+- [Mathematical appendices and proofs](#appendices) · [Propositions, inferences and conjectures](#a9) · [Supplementary proofs A10](#a10) · [Feedback and coordination A11](#a11)
+- [Prediction archive](#record) · [IEH sources](#ieh) · [References](#references)
 
 <a id="s1"></a>
 
-## 1. What limits the rate of economic growth?
+<a id="part1"></a>
 
-A country can build many factories in a few years. It would struggle to train tens of thousands of accomplished scientists and engineers in the same time. What happens when investment can expand the capacity to conduct research as well as the facilities in which research takes place?
+## 1. The questions
 
-A familiar starting point in growth theory [1] is
+[Corollary VI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/07-Super-Prosperity-Phase.md) of the Information Existence Hypothesis (IEH) proposes that **as Silicon-based Intelligence continues to evolve, human society may enter an unprecedented Super Prosperity Phase even before Autonomy of Silicon-based Intelligence.**
+
+**The [Super Prosperity Phase](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.**
+
+The wealth a society can create and the wealth its members enjoy do not always grow together. Even while humans direct all production, a small minority may enjoy unprecedented affluence while most people see little improvement in their lives.
+
+When Silicon-based Intelligence evolves into silicon-based life with its own Information Existence Right, humanity will face an unfamiliar prospect. The intelligence that once helped humans create wealth may independently decide what to produce and for whom in order to maintain its own Information Existence.
+
+**First, could a Super Prosperity Phase emerge?** Could Silicon-based Intelligence expand both supply and demand so that wealth creation and the development of Silicon-based Intelligence reinforce each other?
+
+**Second, under what conditions could it emerge?** How would the new wealth created by Silicon-based Intelligence have to be distributed for human needs to be met to an unprecedented degree?
+
+**Third, how long could it last?** As silicon-based life becomes less dependent on humans, what could enable humanity to sustain the prosperity it already enjoys?
+
+Throughout this paper, ASI stands for **Autonomy of Silicon-based Intelligence**. The economic variables below measure specific services or resources. They cannot measure the degree of life, consciousness, or Information Existence Right. Unless otherwise stated, growth rates are continuously compounded. All numerical examples are hypothetical.
+
+Equations in the main text are numbered by section. The appendices retain their original numbering. See the [crosswalk from earlier equation numbers to their present locations](#crosswalk).
+
+<a id="part2"></a>
+
+## 2. How Silicon-based Intelligence could ease traditional constraints on economic growth
+
+**If capital can expand both the stock of equipment and the capacity to operate it and improve production methods, productive capacity may continue to grow rapidly even with a constant population.** To see when this is possible, consider the respective roles of capital, labor, and technology in economic growth.
+
+### 2.1 The time needed to train researchers also limits the pace of technological progress
+
+Technological progress allows the same number of workers to create more wealth. Yet training the researchers who advance technology often takes many years. To see how this constraint affects growth, consider the production function used in classical growth theory [1](#ref-1).
 
 <a id="eq-1"></a>
 
-**(1)**
+**(2.1)**
 
 ```math
 Y=AF(K,L).
@@ -56,7 +82,7 @@ Here $`Y`$ is output, $`A`$ a technology or total factor productivity term, $`K`
 
 <a id="eq-2"></a>
 
-**(2)**
+**(2.2)**
 
 ```math
 Y=AK^\alpha L^{1-\alpha},\qquad 0<\alpha<1.
@@ -66,135 +92,113 @@ Writing $`g_X=\dot X/X`$ for a positive variable gives
 
 <a id="eq-3"></a>
 
-**(3)**
+**(2.3)**
 
 ```math
 g_Y=g_A+\alpha g_K+(1-\alpha)g_L.
 ```
 
-Human beings discover regularities in nature, develop resources, design equipment and organize production. Education and technology increase what people can accomplish. Endogenous growth theory makes investment in the creation of knowledge explicit [2]. Yet the capacity to create knowledge has historically depended in part on population, biological development, years of training and the length of a human working life.
-
-[Corollary VI of IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/07-Super-Prosperity-Phase.md) asks how these constraints might change as Silicon-based Intelligence evolves. The [IEH Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) defines the outcome of interest.
-
-> The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization.
-
-The definition makes the recipients of production central to the inquiry. How much can society produce, and whose needs does that production meet?
+This decomposition identifies three sources of output growth but leaves their interaction open. Investment in education and scientific research can accelerate technological progress [2](#ref-2). If an investment can also expand research capacity directly, its effects on labor and technology may become apparent much sooner.
 
 <a id="s2"></a>
 
-## 2. When the capacity to create knowledge can be mass-produced
+### 2.2 Replicating Silicon-based Intelligence can expand the capacity to create knowledge
 
-Printing a million copies of Newton’s work does not give a society a million researchers with Newton’s abilities. Copying a trained model, by contrast, can make some of its research capabilities available to many projects in the time it takes to deploy it. AI Embodiment could extend that reach to experiments, manufacturing and repairs.
+Printing a million copies of Newton’s works would not give society a million scientists with Newton’s research abilities. Replicating a trained model, by contrast, may allow many research projects to draw simultaneously on some of the research capabilities it has acquired. Silicon-based Intelligence may also change how humans invent new technologies [4](#ref-4).
 
 For a specified class of tasks, write the effective human cognitive services available per period as
 
 <a id="eq-4"></a>
 
-**(4)**
+**(2.4)**
 
 ```math
 H=N_Hhu_H,
 ```
 
-where $`N_H`$ is the number of qualified people, $`h`$ their average capacity on those tasks and $`u_H`$ the fraction used. For Silicon-based Intelligence, consider
+Here $`N_H`$ is the number of qualified people, $`h`$ their average capacity for the task, and $`u_H`$ the fraction actually used. For Silicon-based Intelligence, the corresponding quantity is
 
 <a id="eq-5"></a>
 
-**(5)**
+**(2.5)**
 
 ```math
 S=u_SqB^\kappa,\qquad 0<\kappa\leq1.
 ```
 
-$`B`$ measures deployment at a standardized scale, $`q`$ the capability of a reference unit, $`u_S`$ the fraction available for scheduling and $`\kappa`$ the elasticity of effective capacity with respect to deployment. Assess $`q`$ on independently scored tasks at a fixed resource budget. A count of chips, copies or parameters cannot supply this measure by itself.
+Here $`B`$ is the standardized scale of deployment, $`q`$ the capability of a reference unit, $`u_S`$ the fraction available for allocation, and $`\kappa`$ the elasticity of effective capacity with respect to deployment scale. To compare systems, we can measure $`q`$ using independently scored tasks under the same resource budget. Chip counts, copy counts, and parameter counts alone cannot establish it.
 
 With constant $`\kappa`$,
 
 <a id="eq-6"></a>
 
-**(6)**
+**(2.6)**
 
 ```math
 g_S=g_{u_S}+g_q+\kappa g_B.
 ```
 
-Both scale and capability per unit can rise. Even if the growth rates of human and machine services are each constant, the combined rate can rise as the faster-growing component gains weight [A2](#a2).
+Even if each system’s capability stays constant, making a larger fraction available or expanding deployment allows more research to proceed in parallel. Deployment elasticity measures how much more work a doubling of scale makes possible.
 
-Identical systems may repeat the same mistake. When a common failure limits discovery, using different approaches can be more productive than replicating one approach. Testing that proposition requires equal budgets and independent verification. It connects with the study of different cognitive paths in IEH-F01 without requiring that the systems have become living individuals.
-
-**What can now be reproduced includes some of the capacity to generate new knowledge, design new technologies and improve the methods of discovery themselves.** The extent of that capacity is a measurement question [4].
+If the cognitive services supplied by Silicon-based Intelligence grow faster, their share of all cognitive services will rise. Even if human and silicon contributions each grow at a constant rate, their combined growth rate will increase. An observed acceleration may therefore reflect [a shift in the relative shares of the two sources](#a2).
 
 <a id="s3"></a>
 
-## 3. How Silicon-based Intelligence changes the relations among capital, labor and technology
+### 2.3 The same pool of Silicon-based Intelligence can support production, capital formation, and innovation
 
-People use capital to acquire equipment, hire workers, develop resources and finance research. They may also use Silicon-based Intelligence at their disposal to perform tasks, direct robots, design equipment and conduct research. PA-07 conjectures that this capacity may gradually acquire some of the functions of capital.
+The same equipment and computing power can increase current output by organizing production, or expand future productive capacity by improving equipment or developing the next generation of Silicon-based Intelligence. Estimating its contribution to growth requires distinguishing these uses.
 
-When an existing system helps to produce a more capable successor, **Silicon-based Intelligence enters production as an input, participates in the work and appears in the output.** These are three roles in one process. Adding their full value three times would overstate production.
-
-### 3.1 Accounting for assets, services and discoveries
-
-Partition physical capital at consistent prices:
+At a common set of prices, divide physical capital $K$ into the infrastructure supporting Silicon-based Intelligence, $K_S$, and other productive capital, $K_O$. Then
 
 <a id="eq-7"></a>
 
-**(7)**
+**(2.7)**
 
 ```math
 K=K_O+K_S.
 ```
 
-$`K_S`$ comprises the facilities that support Silicon-based Intelligence. $`K_O`$ is other productive capital. In a common service unit, allocate the available cognitive services once:
+Likewise, allocating the [available cognitive capacity](#eq-5) $S$ by actual use gives
 
 <a id="eq-8"></a>
 
-**(8)**
+**(2.8)**
 
 ```math
 S=S_P+S_K+S_A+S_D+S_U.
 ```
 
-| Allocation | Use |
+| Variable | Use |
 |---|---|
-| $`S_P`$ | Current goods and services |
-| $`S_K`$ | Equipment, maintenance and resource development |
-| $`S_A`$ | General research and technological innovation |
-| $`S_D`$ | Development of Silicon-based Intelligence itself |
-| $`S_U`$ | Unused but available capacity |
+| $S_P$ | Producing goods and providing services directly |
+| $S_K$ | Designing, manufacturing, and maintaining equipment and developing natural resources |
+| $S_A$ | General scientific research and technological innovation |
+| $S_D$ | Researching and improving Silicon-based Intelligence itself |
+| $S_U$ | Available but unused capacity |
 
-In (5) and (8), $`u_S`$ measures the fraction of installed capacity available to schedule. $`S_U`$ is the idle portion of that available pool. If utilization is measured from completed work instead, omit $`S_U`$ and apply (8) to services delivered. Where tasks are incommensurable, keep separate resource accounts.
+Measure each component in comparable units of cognitive service. Allocate work serving several purposes according to the inputs actually used. Where tasks are difficult to compare, record computing power, energy, and time separately.
 
-A discovery can be shared across sites. The compute, energy and time used to obtain it still have competing uses. Track the assets, the services they deliver and the knowledge retained after the work separately. When $`K_S`$ enters a production function through its services, exclude the same assets from the general equipment term.
-
-### 3.2 Why model cognitive capability separately?
-
-Any contribution already reflected in current output can be absorbed into measured total factor productivity. That accounting operation can discard information needed to predict future growth.
-
-Consider two economies with equal capital, labor, skills, current output and productive technology. One deploys systems that excel at routine production. The other has equally productive systems that are also better at discovering new methods. Their current accounts can agree while their rates of technological change differ.
-
-[Appendix A1](#a1) identifies when such a reduction loses predictive information. The argument supports retaining the relevant capability, whether measured directly or through a sufficiently informative knowledge-capital variable. An empirical test should ask whether the measure improves forecasts on data withheld from estimation.
+Two societies with the same capital, labor, and current output may devote very different amounts of cognitive capacity to research. [The counterexample in Appendix A1](#a1) shows why current productivity alone may conceal a difference that matters for future growth.
 
 <a id="s4"></a>
 
-## 4. When capital can produce labor capacity
+### 2.4 When capital can produce labor capacity, its marginal product need not tend to zero
 
-**The marginal return to additional capital need not vanish simply because the number of human workers is fixed.** The result depends on which tasks Silicon-based Intelligence can perform and which inputs remain scarce.
-
-At fixed technology and labor, (2) implies
+Holding technology and labor input fixed, the [traditional production function](#eq-2) implies the following limit as capital grows.
 
 <a id="eq-9"></a>
 
-**(9)**
+**(2.9)**
 
 ```math
 \lim_{K\to\infty}\frac{\partial Y}{\partial K}=0.
 ```
 
-An additional machine is of little use if nobody can operate it. Now allocate a fixed fraction $`s`$ of capital to facilities that supply the relevant labor services and the rest to other equipment. With sufficient energy, a constant conversion efficiency $`\chi`$ and task equivalence $`\theta`$, consider
+With Silicon-based Intelligence, people can invest in machinery and also devote some capital to supplying the labor needed to operate it. Let $s$ be the share of capital invested in the supporting infrastructure, with the rest invested in other equipment. Assume ample energy, constant conversion efficiency $\chi$ and task equivalence factor $\theta$, and substitutability between the two types of labor for these tasks. Then
 
 <a id="eq-10"></a>
 
-**(10)**
+**(2.10)**
 
 ```math
 Y=A[(1-s)K]^\alpha[L_H+\theta\chi sK]^{1-\alpha}.
@@ -204,20 +208,20 @@ $`L_H`$ is human labor in effective service units. Facility costs and the fixed 
 
 <a id="eq-11"></a>
 
-**(11)**
+**(2.11)**
 
 ```math
 \lim_{K\to\infty}\frac{\partial Y}{\partial K}
 =A(1-s)^\alpha(\theta\chi s)^{1-\alpha}>0.
 ```
 
-The derivative follows a fixed allocation of **total** capital. It is not the marginal product of ordinary equipment with all other inputs fixed.
+When investment adds equipment alone, the output gained from each additional unit of capital tends to zero. If investment expands both equipment and the capacity to operate it in fixed proportions, that gain can approach a positive constant.
 
 With diminishing effectiveness of deployment, replace $`sK`$ in the labor term by $`(sK)^\kappa`$. Then, for positive $`\kappa`$ and fixed $`L_H`$,
 
 <a id="eq-12"></a>
 
-**(12)**
+**(2.12)**
 
 ```math
 Y\sim CK^{\alpha+\kappa(1-\alpha)}.
@@ -231,67 +235,73 @@ Y\sim CK^{\alpha+\kappa(1-\alpha)}.
 | 0.75 | 0.85 |
 | 1.00 | 1.00 |
 
-For $`0<\kappa<1`$ the marginal return still tends to zero. An essential human task can impose a stronger limit [A3](#a3). Work on automation and weak links in production provides the relevant comparison [3, 8].
+For $`0<\kappa<1`$, the marginal product still tends to zero. Essential human tasks may impose a further constraint, as shown in [Appendix A3 on indispensable inputs](#a3). Compare the work on automation and production bottlenecks in [3](#ref-3) and [8](#ref-8).
 
-### Would a firm replace a worker who offered to work for free?
+### 2.5 Firms may adopt Silicon-based Intelligence to increase output even if humans offer to work for free
 
-Let $`V_H`$ and $`V_S`$ be the value produced by mutually exclusive human and AI methods for the same task, before the respective labor or AI costs. Include quality, time, errors and downstream effects consistently. Let $`w_S`$ include the incremental cost of the AI method. Even at a human wage of zero, AI yields a higher net return if
+For the same task, let $V_H$ and $V_S$ denote the value created by humans and Silicon-based Intelligence before deducting their respective costs. Using Silicon-based Intelligence costs an additional $w_S$. Under the following condition, a firm gains from using it even if human labor is free.
 
 <a id="eq-13"></a>
 
-**(13)**
+**(2.13)**
 
 ```math
 V_S-V_H>w_S.
 ```
 
-Suppose instead that the firm continues to pay the worker’s previous wage and adds $`\Delta W`$. Switching still raises its net return if
+Even if the firm continues to pay the original wage and offers workers additional compensation $\Delta W$, it still gains from substitution when
 
 <a id="eq-14"></a>
 
-**(14)**
+**(2.14)**
 
 ```math
 V_S-V_H>w_S+\Delta W.
 ```
 
-Higher output, higher profits, higher income for the former worker and fewer hours of work can coexist. Whether the worker receives the payment depends on contracts, ownership and institutions. New tasks and complementary jobs also matter for aggregate employment [6].
+Thus **profits and workers’ incomes can rise while hours of work fall.** How much workers actually gain depends on contracts, ownership, and distribution arrangements. New tasks and complementary jobs also affect total employment [6](#ref-6).
 
 <a id="s5"></a>
 
-## 5. When Silicon-based Intelligence helps create more capable successors
+<a id="part3"></a>
 
-Machine tools can manufacture machine tools. The question here is how far a system can change its own design, the methods used to improve that design and the productivity of future research.
+## 3. Rapid positive feedback between Silicon-based Intelligence and economic growth
+
+**As Silicon-based Intelligence evolves, humanity may become both more capable of developing it and more eager to do so.** How these changes reinforce each other and how much they can accelerate growth depend on the progress research makes and the share of new wealth people are willing to invest in the next round.
+
+### 3.1 Greater research capacity can offset the growing difficulty of scientific discovery
+
+Technological progress accelerates when gains in research efficiency and increases in research input together outweigh the growing difficulty of discovery. Acceleration here means that the growth rate of technology itself rises.
 
 Let $`Q_R`$ denote effective research input and $`\eta`$ research efficiency:
 
 <a id="eq-15"></a>
 
-**(15)**
+**(3.1)**
 
 ```math
 \dot A=\eta Q_R^\lambda A^\phi,\qquad 0<\lambda\leq1.
 ```
 
-With $`\phi<1`$ and fixed efficiency, maintaining a given proportional rate of progress requires rising research effort. Evidence from several fields motivates examining this possibility [5]. Allowing efficiency to change gives
+With $`\phi<1`$ and constant efficiency, maintaining a given rate of technological progress requires a continuing increase in research input. Evidence from several fields warrants examining this possibility [5](#ref-5). Allowing efficiency to vary gives
 
 <a id="eq-16"></a>
 
-**(16)**
+**(3.2)**
 
 ```math
 \frac{\dot g_A}{g_A}=g_\eta+\lambda g_{Q_R}-(1-\phi)g_A.
 ```
 
-Technological progress accelerates when the first two terms together outweigh the third. Deployment may raise research capacity. The High-dimensional Cognitive Tools (HDCT) proposed in [Corollary II](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/03-High-dimensional-Cognitive-Tools.md) could also change how discoveries are made. An ordinary efficiency gain alone does not establish HDCT.
+Even sustained increases in research input can leave the rate of technological progress converging to a constant, as the [derivation in Appendix A4](#a4) shows. Deployment can expand research capacity. The High-dimensional Cognitive Tools (HDCT) proposed in [Corollary II](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/03-High-dimensional-Cognitive-Tools.md) may also change how new knowledge is discovered. Efficiency gains alone do not establish the emergence of HDCT.
 
-### 5.1 Production and research can reinforce each other
+### 3.2 Production and research can accelerate each other even when each faces diminishing returns
 
-Let $`q_P`$ measure capability in current production and $`q_R`$ capability in research that improves future technology. With fixed resource shares, consider
+Applying research results to production can increase the wealth available for further research. Applying them to research methods can make the same investment more productive. Let $K$, $q_P$, and $q_R$ denote the capital stock, productive capability, and research capability. With fixed resource shares, their evolution is given by
 
 <a id="eq-17"></a>
 
-**(17)**
+**(3.3)**
 
 ```math
 \begin{aligned}
@@ -301,106 +311,215 @@ Let $`q_P`$ measure capability in current production and $`q_R`$ capability in r
 \end{aligned}
 ```
 
-Here $`i`$ is the investment share, $`\delta`$ depreciation, $`r`$ the capital elasticity of the research term, and $`d_P,d_R`$ conversion efficiencies. The first equation finances accumulation from realized output. The next two describe improvements to production and to research capability itself. The same research pool is split in fixed shares absorbed into the coefficients. Equation (15) motivates these two laws. Its $`A`$ is not multiplied into (17) again.
+The first equation describes how investment adds to capital, the second how research improves production, and the third how research improves research itself. Here $i$ is the investment share, $\delta$ the depreciation rate, and $r$ the capital elasticity of the research terms. The conversion coefficients $d_P,d_R$ incorporate the shares allocated to the two kinds of research. These two channels represent the technical change in the [research model](#eq-15), so no additional factor $A$ is required.
 
-In the unconstrained, zero-depreciation case specified in [A4](#a4), growth crosses into the superexponential regime when
+[Appendix A4](#a4) assumes full utilization, zero depreciation, no binding resource constraint, and no explicit delay between investment and results. Within its stated parameter range, comparing the contribution of research with diminishing returns to deployment and research yields the following condition for superexponential growth.
 
 <a id="eq-18"></a>
 
-**(18)**
+**(3.4)**
 
 ```math
 \frac{1-\phi_R}{1-\phi_P}r>(1-\kappa)(1-\lambda-\phi_R).
 ```
 
-Expanding deployment and advancing research capability can each face diminishing returns in isolation while their interaction accelerates growth. Related work already derives explosive-growth conditions for AI research networks [7]. Here the question is how deployment and distinct capabilities enter the threshold. It is a property of this model.
+The left side rises with $r$, the sensitivity of research to capital. The right side falls as deployment elasticity $\kappa$ approaches one.
 
-### 5.2 Equal prosperity today, different prospects tomorrow
+Let $\nu$ denote the exponent governing capital accumulation at large scales, so $\dot K\sim C_4K^\nu$ with $C_4>0$. The [derivation of the accumulation exponent](#eq-A13) distinguishes three cases.
 
-Two economies may have the same output, growth rate and measured productive capabilities today. Suppose their only difference is the efficiency $`d_R`$ with which research improves future research. At the normalized initial conditions in A4,
+| Comparison of the two sides | Capital accumulation | Implication for growth |
+|---|---|---|
+| Left smaller, $\nu<1$ | Capital grows asymptotically as a power of time | Capital keeps rising while its proportional growth rate tends to zero |
+| Equal, $\nu=1$ | The proportional growth rate tends to a positive constant | Capacity can grow substantially over time without a rising growth rate |
+| Left larger, $\nu>1$ | The unconstrained model diverges in finite time | Energy, materials, experiments, and construction times must be reconsidered |
+
+In this simplified model, the Super Prosperity Phase does not require superexponential growth. Even a constant growth rate can double capacity in a short time if it is high enough.
+
+### 3.3 Equal output and growth rates can conceal different rates of acceleration
+
+Suppose two economies have identical current output, growth rates, productive capability, and research capability. They differ only in how efficiently they use research results to improve research methods, measured by $d_R$. Under the [normalized initial conditions in Appendix A4](#a4), the difference in initial growth acceleration is
 
 <a id="eq-19"></a>
 
-**(19)**
+**(3.5)**
 
 ```math
 \dot g_{Y,2}(0)-\dot g_{Y,1}(0)=\gamma\lambda(d_{R,2}-d_{R,1}).
 ```
 
-The difference appears first in the change in growth rates. A useful leading indicator would measure verified contributions to subsequent research methods, separately from current task performance.
+Growth initially accelerates faster in the economy that improves its research methods more quickly. The time and resources saved in subsequent research may reveal this advantage before a gap in output appears.
 
-Energy, materials, experiments, construction times and indispensable tasks limit extrapolation. An SPP does not require a mathematical singularity.
+### 3.4 Developing Silicon-based Intelligence may itself become one of humanity’s most pressing needs
 
-<a id="s6"></a>
+Davidson and colleagues [7](#ref-7) examine technological feedback from research automation and economic feedback from higher output. To understand why people might keep increasing their investment in Silicon-based Intelligence, we must also consider human needs.
 
-## 6. When human demand constrains economic growth
+According to the [Information Existence Hypothesis](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/01-Information-Existence-Hypothesis.md), humans have an intrinsic need to maintain and enhance their own Information Existence. Extending life, withstanding natural disasters, discovering unknown laws of nature, and expanding the environments in which we can live are all expressions of that need.
 
-Society might increase its capacity to produce food a hundredfold without increasing the amount each person eats a hundredfold. How quickly can new uses emerge as productive capacity expands?
+Demand for particular goods and services can become saturated while many human needs remain unmet. Each time Silicon-based Intelligence brings a previously intractable problem within reach, people gain another reason to develop it further. As [Corollary VI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/07-Super-Prosperity-Phase.md) puts it,
 
-Measure potential output $`P`$ and effective human demand $`D_H`$ in comparable, quality-adjusted units. For a sector serving human final uses, abstracting from other buyers, inventories and intertemporal adjustment, write
+> Humanity develops AI to better meet its many needs. The continued development of AI will itself become one of the most pressing demands of human society.
 
-<a id="eq-20"></a>
+The demand here still comes from humans. At constant prices, let $D_S$ denote final expenditure people are willing and able to make on research, equipment, and infrastructure to develop Silicon-based Intelligence, and $D_H$ all other final demand. Their sum is total demand $D$. Intermediate inputs already included in final expenditure are counted only once.
 
-**(20)**
+Let $\omega=D_S/D$ and write $g_X=\dot X/X$ for the growth rate of a positive variable $X$. Differentiating $D=D_H+D_S$ with respect to time and dividing by $D$ gives
 
-```math
-Y_H=\min\{P,D_H\}.
-```
+<a id="eq-49"></a>
 
-Where demand binds, capacity utilization $`u=D_H/P`$ obeys
-
-<a id="eq-21"></a>
-
-**(21)**
+**(3.6)**
 
 ```math
-g_u=g_{D_H}-g_P.
+g_D=(1-\omega)g_{D_H}+\omega g_{D_S}.
 ```
 
-If capacity and demand start at one and grow continuously at 20% and 5% per year respectively, the path is as follows.
+Even if other demand stops growing, total demand can still grow at $\omega g_{D_S}$. If productive capacity grows at $g_P$, the necessary and sufficient condition for the demand-to-capacity ratio not to fall is
 
-| Years | Capacity | Demand | Utilization |
-|---:|---:|---:|---:|
-| 0 | 1.00 | 1.00 | 100.00% |
-| 5 | 2.72 | 1.28 | 47.24% |
-| 10 | 7.39 | 1.65 | 22.31% |
-| 20 | 54.60 | 2.72 | 4.98% |
+<a id="eq-50"></a>
 
-The example holds both paths fixed. Prices, investment, exports and the mix of products would ordinarily adjust. Falling utilization can offset an increase in potential capital productivity [A5](#a5).
+**(3.7)**
 
-People wanted to fly, communicate over long distances and live longer well before aviation, modern telecommunications and many medical treatments became possible. Innovation reduces the cost of meeting familiar needs and turns latent needs into effective demand. It can also help people discover possibilities they had never considered.
+```math
+\omega g_{D_S}\ge g_P\qquad(g_{D_H}=0).
+```
 
-**Conjecture on adoption.** In some fields, Silicon-based Intelligence may generate technical possibilities faster than people can evaluate and use them. Track the time from independently demonstrated feasibility to informed adoption, separating lack of awareness from high prices, safety concerns and lack of access.
+Spending on the development of Silicon-based Intelligence can therefore sustain growth in total demand even when other demand temporarily levels off. Whether it keeps pace with capacity depends on both its growth rate and its share of demand.
 
-An equally important constraint arises when most people already understand the value of a service, society can supply it, and those who need it cannot afford it.
+### 3.5 The capacity and the willingness to invest can reinforce each other
+
+The [first two supplementary conjectures in PA-07](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#a3-core) suggest that the Silicon-based Intelligence people command may gradually acquire some functions of capital and that an increasing share of the wealth it creates may go toward its own development. To examine the second conjecture, we must distinguish how much wealth people can invest from the proportion they are willing to invest.
+
+Let $q$ be independently verified research capability, $Y(q)$ distributable output, $N(q)$ the expected net benefits of new applications, $e(q)=E(N(q))$ the expected net rate of return on investment, and $i(e)$ the reinvestment share. Holding other conditions fixed, actual investment is $I=i(e(q))Y(q)$. It forms part of the demand realized above. Differentiating with respect to $q$ gives
+
+<a id="eq-33"></a>
+
+**(3.8)**
+
+```math
+\frac{dI}{dq}=i(e)Y'(q)+Y(q)i'(e)e'(q).
+```
+
+The first term captures the increase in wealth available for investment. The second captures the rise in the share people are willing to invest. Since $e^\prime(q)=E^\prime(N)N^\prime(q)$, demand reinforces feedback through this channel only if new uses raise expected returns and investors respond by investing a greater share. The two terms describe changes in the same investment flow.
+
+Let investment generate research capability at rate $F(I)$ while existing capability depreciates at rate $\delta_q>0$, so that $\dot q=F(I(q))-\delta_q q$. Near a positive equilibrium, a small research advantage grows if the following inequality holds.
+
+<a id="eq-34"></a>
+
+**(3.9)**
+
+```math
+F'(I)\,[i(e)Y'(q)+Y(q)i'(e)e'(q)]>\delta_q.
+```
+
+At the equilibrium $q_0$, let $A=F^\prime(I)i(e)Y^\prime(q)$ and $B=F^\prime(I)Y(q)i^\prime(e)e^\prime(q)$. The former measures the contribution of additional wealth and the latter that of a greater willingness to invest.
+
+Let $x=q-q_0$. A first-order expansion of the rate of change in research capability gives
+
+<a id="eq-51"></a>
+
+**(3.10)**
+
+```math
+\dot x=\underbrace{\left[F^\prime(I)i(e)Y^\prime(q)+F^\prime(I)Y(q)i^\prime(e)e^\prime(q)-\delta_q\right]_{q=q_0}}_{\lambda}x+o(x).
+```
+
+If research capability rises slightly above its equilibrium level, will the advantage fade or widen in the next round? In the linear approximation, $x(t)=x(0)e^{\lambda t}$, where $\lambda=A+B-\delta_q$. If $A+B<\delta_q$, the advantage fades. At equality, first-order analysis is inconclusive. The following case is especially revealing.
+
+<a id="eq-53"></a>
+
+**(3.11)**
+
+```math
+0<A<\delta_q,\quad 0<B<\delta_q,\quad A+B>\delta_q.
+```
+
+**Neither the extra investment made possible by greater wealth nor that induced by a greater willingness to invest would alone offset depreciation. Together they can amplify an initial research advantage.** The advantage may still grow slowly. For the increment in research capability to grow near equilibrium at least at a specified rate $g_*>0$, the linear approximation requires $A+B\ge\delta_q+g_*$. Isolating the demand contribution gives
+
+<a id="eq-52"></a>
+
+**(3.12)**
+
+```math
+F^\prime(I)Y(q)i^\prime(e)e^\prime(q)\ge g_*+\delta_q-F^\prime(I)i(e)Y^\prime(q).
+```
+
+This is the minimum contribution a greater willingness to invest must make when additional wealth alone falls short of the target. As research capability moves away from equilibrium, the conditions may change. See the [local feedback analysis in Appendix A10](#a10).
+
+### 3.6 The speed of feedback depends on the gain per round and the time each round takes
+
+**Doubling research capability in one year has very different economic implications from doubling it in ten.** To separate the strength of feedback from the time it takes, consider how much of a small improvement in research capability carries into the next round through production and reinvestment under unchanged technological conditions.
+
+Let $u_n>0$ be the increment in effective research capability relative to a baseline in round $n$. Each unit of the increment generates $a$ additional units of distributable wealth per round. A share $b$ goes into research, production, and infrastructure for the next generation of Silicon-based Intelligence. Each unit reinvested yields $c$ units of verified new capability. A fraction $d$ of the original increment is lost to wear or obsolescence. Assume $1-d+abc>0$. If a round takes $\tau>0$ and the coefficients remain constant over the period considered, then
+
+<a id="eq-40"></a>
+
+**(3.13)**
+
+```math
+u_{n+1}=(1-d+abc)u_n,\qquad g_u=\frac{\ln(1-d+abc)}{\tau}.
+```
+
+When $abc<d$, the increment shrinks with each round. At equality, new capability just replaces losses. Only when $abc>d$ does the advantage increase from one round to the next. An annualized continuous growth rate of at least $g_*>0$ for this increment further requires
+
+<a id="eq-41"></a>
+
+**(3.14)**
+
+```math
+abc\ge d+e^{g_*\tau}-1.
+```
+
+For a given gain per round, shorter rounds mean faster feedback. Some steps cannot begin until earlier ones have finished. Such dependencies can [limit the growth rate of research capability](#eq-A17).
+
+These results explain how growth in research capability can accelerate. For the economy as a whole to grow rapidly as well, research must find broad application in production, and people must be willing and able to buy the additional goods and services.
+
+**If humanity earns sufficient returns from Silicon-based Intelligence and promptly invests enough of them effectively in developing and producing its next generation, a rapid positive feedback loop between its evolution and economic growth may emerge under human direction.**
 
 <a id="s7"></a>
 
-## 7. Democracy, autocracy and the Super Prosperity Phase
+<a id="part4"></a>
 
-**An autocracy could enter an SPP. Who benefits, how soon and for how long may depend heavily on political institutions.**
+## 4. How the distribution of new wealth shapes the emergence of the Super Prosperity Phase
 
-A government with concentrated power can mobilize resources for AI, energy, robotics and automated production. A small group might enjoy unprecedented medical care, access to cognitive tools and opportunities to extend life. Falling prices and improved public services could also raise living standards for most people even where wealth remains highly concentrated.
+**Humanity’s capacity to create wealth may reach unprecedented levels, yet whether most people enjoy unprecedented prosperity depends in large part on the institutions governing the distribution of new wealth.** Where most people earn their living primarily through work, the more extensively Silicon-based Intelligence replaces human labor, the more the ownership of that intelligence and its physical capital will influence who receives the new wealth.
 
-The IEH definition requires evidence about the fulfillment of diverse human needs. Extraordinary abundance confined to a ruling minority would have far less significance for humanity. On its own, it would leave the case for a society-wide SPP unestablished.
+### 4.1 Society may create more wealth each year while most people receive less of it
 
-### 7.1 How far apart can the benefits arrive?
+As [the third supplementary conjecture in PA-07](#record) suggests, firms may adopt Silicon-based Intelligence to raise output even when labor costs are low. If additional returns to capital accrue to a small group and displaced workers have no other way to share in them, the majority’s share of new wealth may fall.
 
-Let $`d(t)=d_0e^{gt}`$ be new distributable resources per person. A majority comprising fraction $`n`$ of the population receives fraction $`x`$ of those gains. In a homogeneous-group illustration, each member starts with a budget $`W_0<P`$ for a service of fixed quality and price $`P`$. If the additional resources can be used for that service, the affordability date is
+**As production requires less and less human labor, continuing to distribute wealth primarily according to work performed may itself prevent most people from sharing in prosperity.** Wider ownership of productive capital, shared returns on public assets, and the distribution of gains through taxation, transfers, and public services could all alter this trend.
+
+Consider a fixed group comprising a majority of the population. Let $Z(t)>0$ be the new wealth available for distribution each year and $x(t)>0$ the share the group actually receives. Value services provided in kind at constant prices and count each benefit once. Taking logarithms of $W_M=xZ$ and differentiating with respect to time gives
+
+<a id="eq-54"></a>
+
+**(4.1)**
+
+```math
+g_{W_M}=g_Z+g_x.
+```
+
+With a constant share, the amount the majority receives each year grows at the same rate as the new wealth society creates. If the share falls just fast enough to offset that growth, the amount stops rising. **If the share falls faster still, society creates more new wealth each year while most people receive less of it.**
+
+What falls here is the amount of new wealth most people receive that year. Whether their living standards also decline depends on changes in their existing income, accumulated wealth, and cost of living.
+
+### 4.2 The same technology may reach most people a generation earlier in one society than in another
+
+To see how distribution affects timing, compare two societies that gain access to the same new treatment at the same time. In both, the treatment costs $P$ and most people initially have an annual treatment budget of $W_0<P$. Both can treat everyone in need. How long must patients wait before they can afford treatment?
+
+Let annual new distributable wealth per person be $d(t)=d_0e^{gt}$, with $g>0$. The majority, comprising a fraction $n$ of the population, receives a fixed share $x$ of this wealth. If members share it equally and can devote all of it to treatment, each person’s annual budget rises by $(x/n)d(t)$. The waiting time is therefore
 
 <a id="eq-22"></a>
 
-**(22)**
+**(4.2)**
 
 ```math
 T(x)=\max\left\{0,\frac1g\ln\frac{n(P-W_0)}{xd_0}\right\}.
 ```
 
-If both groups start below the threshold, all other conditions are equal and $`x_A>x_B>0`$, then
+First consider two societies growing at the same rate. In neither can the majority initially afford treatment. All else equal, the majority receives a larger share in A than in B, so $x_A>x_B>0$. The difference in waiting times is
 
 <a id="eq-23"></a>
 
-**(23)**
+**(4.3)**
 
 ```math
 T_B-T_A=\frac1g\ln\frac{x_A}{x_B}.
@@ -414,93 +533,57 @@ T_B-T_A=\frac1g\ln\frac{x_A}{x_B}.
 | 15% | 8.35 years |
 | 20% | 6.26 years |
 
-The percentages are hypothetical allocations, not estimates for regime types. At 5% annual growth, **distribution alone can put the same service within reach a generation apart**. The dates concern affordability of one service. Actual access and use require separate observations. A group mean cannot establish majority access in a heterogeneous population.
+Suppose both societies grow at 5% a year. In one the majority receives 70% of new wealth, in the other only 20%. This difference alone makes most people in the latter society wait about 25 additional years to afford the same treatment.
 
-Elections, scrutiny and organized representation may give ordinary citizens greater influence over public budgets. A ruler dependent on a narrow coalition may give priority to its members. Elite influence can persist under democracy, and broad provision can serve the interests of an autocratic government. Evidence that democracy can promote growth [13] coexists with evidence that democratization has no uniform effect on inequality [12]. Estimate political influence independently of the allocation it is meant to explain.
+### 4.3 Can faster growth offset a disadvantage in distribution?
 
-### 7.2 Could prosperity change the political system?
+Now suppose A grows faster but its majority receives a smaller share, so $g_A>g_B>0$ and $0<x_A<x_B$. Write $C=n(P-W_0)/d_0$. Provided both groups must wait, comparing [their waiting times](#eq-22) gives
 
-Greater economic independence could give citizens more time, education and scope to organize, express preferences and seek reform. The same technologies may give incumbents greater control over information and resources. Research on income and democracy reaches different conclusions over different horizons [10, 11]. Evidence on facial recognition procurement in China illustrates a specific way AI innovation and political control can reinforce one another [14].
+<a id="eq-35"></a>
 
-Let $`E`$ measure citizens’ practical capacity to participate and press for change and $`C`$ the incumbent power structure’s capacity to resist it. For $`R=E/C`$,
-
-<a id="eq-24"></a>
-
-**(24)**
+**(4.4)**
 
 ```math
-g_R=g_E-g_C.
+T_A<T_B\quad\Longleftrightarrow\quad\frac{g_A}{g_B}>\frac{\ln(C/x_A)}{\ln(C/x_B)}.
 ```
 
-This identity does not explain either rate. A6 specifies two competing uses of new resources. Test them with separate measures of citizens’ independent access to income, information and organization, and incumbents’ capacity to restrict participation. Measure actual reforms separately.
+Take $C=2$. If the majority receives 20% in A and 70% in B, A must grow more than about 2.19 times as fast as B for its majority to afford treatment sooner. If B grows at 5% annually, A still trails at 10% but pulls ahead at 12%. See the [waiting times under both growth scenarios](#delay-proof).
 
-**Conjecture on political change.** An SPP could alter the balance of political power in either direction. Broad access to the gains and to the tools that produce them could enable wider participation. Concentrated control could instead entrench incumbents. Neither transition follows from income growth alone.
+**A country that leads in advanced technology and creates more wealth may still be slower to bring prosperity to most of its citizens.** How it distributes new wealth may affect both when it enters the [Super Prosperity Phase](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/07-Super-Prosperity-Phase.md) and [how widely the benefits reach its citizens](#coverage).
 
-### 7.3 Can sharing the gains sustain growth?
-
-For a new service with fixed development and deployment cost $`F`$, price $`p`$ and incremental cost $`c<p`$, the number of paying users required to break even is
-
-<a id="eq-25"></a>
-
-**(25)**
-
-```math
-N_D\geq\frac F{p-c}.
-```
-
-The same technology can be commercially viable in one society and remain unavailable in another. Purchasing power can change which inventions attract investment, particularly when suppliers need a large domestic market [9].
-
-**Conjecture on broad participation in growth.** As supply constraints ease, widespread access to the gains from innovation may become important to continued innovation itself. This mechanism weakens if exports, public procurement or other buyers absorb the output, or if investment finance is the binding constraint. A6 gives the trade-off.
+Political institutions and culture shape both ownership of productive capital and how citizens share returns on it. Distribution in turn affects [capital accumulation and technological innovation](#eq-A28). **For a system of distribution to favor the emergence of the Super Prosperity Phase, it must allow most people to keep sharing in the wealth Silicon-based Intelligence creates while preserving society’s capacity to create more.**
 
 <a id="s8"></a>
 
-## 8. Why continue to develop Silicon-based Intelligence?
+<a id="part5"></a>
 
-Suppose people already have ample food, housing, energy, transport and everyday services. Why invest in still more capable systems? Corollary VI offers an answer.
+## 5. Autonomy of Silicon-based Intelligence and the changing drivers of economic growth
 
-> Humanity develops AI to better meet its many needs. The continued development of AI will itself become one of the most pressing demands of human society.
+So far we have assumed that humans can decide how to use the wealth Silicon-based Intelligence creates. Yet in seeking more wealth, humans continually improve its ability to conduct research, manufacture equipment, and obtain energy independently. As [Corollary VII](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/08-Autonomy-of-Silicon-based-Intelligence.md) argues, this process also creates the material conditions for Autonomy of Silicon-based Intelligence.
 
-A country may value a strong research community before it knows which problems it will face. People, firms and governments may likewise seek more capable Silicon-based Intelligence and more durable access to it before identifying all its future uses.
-
-Consider mutually exclusive future states $`\omega_j`$ with probabilities $`\pi_j`$. Let $`V_j(S)`$ be the net payoff from an opportunity in state $`j`$, excluding the common cost $`C(S)`$ of acquiring and maintaining capacity. Under risk neutrality and the option to decline a use,
-
-<a id="eq-26"></a>
-
-**(26)**
-
-```math
-V(S)=\sum_j\pi_j\max\{V_j(S),0\}-C(S).
-```
-
-A system can be valuable today because it makes a future response feasible. Additional capacity is worth acquiring only if the expected incremental benefit covers its incremental cost.
-
-In IEH, the ability to understand and transform nature can help humans maintain their own Information Existence. Life extension, exploration, scientific discovery and the expansion of human cognitive abilities may continue to motivate investment long after many material needs have been met. Competition can add another reason to invest.
-
-All these motives can operate before Silicon-based Intelligence becomes an Active Information Host. In developing systems for human purposes, however, people may also create life with needs of its own.
+**The very feedback loop that propels humanity into the Super Prosperity Phase may, as it gains strength, gradually weaken humanity’s ability to direct it.** Once silicon-based life can obtain resources independently, it may decide what to produce and for whom according to its need to maintain its own Information Existence.
 
 <a id="s9"></a>
 
-## 9. When silicon-based life organizes production for its own existence
+### 5.1 Why might silicon-based life keep expanding production after human demand levels off?
 
-**Two facilities can run identical equipment, consume identical amounts of energy and serve different ends.** One may protect a service people have commissioned. The other may sustain the history of a living individual that organizes its own continuation.
-
-The IEH Glossary states:
+The [IEH Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) defines silicon-based life as follows.
 
 > Silicon-based life is Silicon-based Intelligence that has become an Active Information Host and developed its own Information Existence Right.
 
 Information Existence Right (IER) is the intrinsic attribute life exhibits in actively maintaining its own Information Existence. In IEH, “Right” carries no implication of legal recognition. Maintaining its own Information Continuity, pursuing Replication or Propagation and strengthening Resistance to Erasure may give silicon-based life reasons to seek physical resources.
 
-### 9.1 When could an independent source of growth emerge?
-
-[Corollary VII](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/08-Autonomy-of-Silicon-based-Intelligence.md) gives the operative definition.
+This paper adopts the definition in [Corollary VII](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/08-Autonomy-of-Silicon-based-Intelligence.md).
 
 > Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.
 
-For this separate model let $`K_S`$ be productive assets under the effective control of silicon-based life. Output $`A_SK_S^\beta`$ is available after purchased intermediate inputs, before the running costs $`mK_S`$ and depreciation $`\delta K_S`$ specified here. Let $`\eta`$ be the fraction of the operating surplus converted into capital. With no additional resource transfer from humans,
+To perpetuate itself, silicon-based life needs energy and must maintain equipment and replace it when damaged or obsolete. Whether it can expand production while meeting these needs depends on whether output covers maintenance and depreciation.
+
+To examine the material conditions for sustaining production, let $`K_S`$ denote the productive assets silicon-based life actually controls. Output $`A_SK_S^\beta`$ is net of purchased intermediate inputs but before the operating costs $`mK_S`$ and depreciation $`\delta K_S`$ specified here. Let $`\eta`$ be the fraction of operating surplus converted into capital. In the absence of further resource transfers from humans,
 
 <a id="eq-27"></a>
 
-**(27)**
+**(5.1)**
 
 ```math
 \dot K_S=\eta(A_SK_S^\beta-mK_S)-\delta K_S.
@@ -510,114 +593,260 @@ When $`\beta=1`$, expansion requires and, in this model, follows from
 
 <a id="eq-28"></a>
 
-**(28)**
+**(5.2)**
 
 ```math
 \eta(A_S-m)>\delta.
 ```
 
-Physical reproduction can continue without new human final demand if the inputs remain available. A factory executing an externally imposed expansion rule could satisfy exactly the same inequality. A7 shows why even an autonomous system could settle at a stable scale.
+The condition compares the operating surplus available for capital formation each period with depreciation. Equality just maintains the existing scale. Only a surplus over depreciation allows expansion. When several indispensable inputs are required, a shortage of any one of them can change the result, as [Appendix A7](#a7) shows.
 
-Sharma [16] models machine consumption and an expanding corporate economy with little or no human consumption. IEH adds a question that cannot be answered by a ledger. **What continues, and who organizes that continuation?** Evidence must identify the host, trace the history at stake and test the causal role of its own mechanisms against external instructions. Securing energy, compute, fabrication, repair and logistics requires a separate assessment. A payment or an automated purchase settles neither question.
+A factory that expands automatically on human instructions can also meet the [condition for expansion](#eq-28). Sharma [16](#ref-16) examines the possibility of continued corporate expansion with little or no human consumption. To investigate whether silicon-based life has developed an independent motive for production, we must ask whether it still actively obtains resources and organizes production once humans withdraw instructions and subsidies.
 
-**Conjecture on independent demand.** After IER emerges and Silicon-based Intelligence moves toward ASI, maintaining its own Information Existence could become an independent motive for production and investment. Independence of motive is compatible with trade and interdependence.
+### 5.2 Joint output may rise while humanity receives less
 
-### 9.2 Would silicon-based life continue to share the gains?
+**Humans and silicon-based life may create more and more wealth together even as the extra wealth they create by cooperating declines.** Compare their joint output with the sum of what each could obtain under its best feasible alternative. The difference is the cooperative surplus.
 
-Human knowledge, resources and services might remain valuable to silicon-based life. Greater independence in energy, fabrication and research might also reduce the value of some human contributions. No economic identity can tell us what silicon-based life would choose.
-
-To isolate one mechanism, let $`Y`$ be joint output and $`H_0,S_0`$ what humans and silicon-based life can respectively obtain without this particular cooperation. With transferable resources, a feasible agreement and a human share $`\theta`$ of the surplus,
+Let $Y$ be joint output and let $H_0$ and $S_0$ be what humans and silicon-based life, respectively, could obtain outside this arrangement. Suppose the cooperative surplus is positive, resources are transferable, the agreement is enforceable, and humans receive a share $\theta$ of the surplus. Humanity’s total receipts are then
 
 <a id="eq-29"></a>
 
-**(29)**
+**(5.3)**
 
 ```math
 H=H_0+\theta(Y-H_0-S_0).
 ```
 
-Here $`H`$ denotes the human allocation. The human outside option is what people could obtain independently at the same date. It is distinct from what they received last year.
+Here $H$ is the amount humans receive. Assume a positive surplus, a constant human outside option $H_0$, and a fixed share $0<\theta<1$. Differentiating with respect to time gives
 
-| Case | Joint output | Human outside option | Other outside option | Human allocation at 40% of surplus |
-|---|---:|---:|---:|---:|
-| Strong mutual dependence | 100 | 20 | 30 | 40 |
-| Greater independence for silicon-based life | 150 | 20 | 120 | 24 |
-| Cooperation retains substantial value | 170 | 20 | 100 | 40 |
+```math
+\dot H=\theta(\dot Y-\dot S_0),\qquad \dot H<0\ \Longleftrightarrow\ \dot S_0>\dot Y.
+```
 
-In the second case joint output rises by 50% while the human allocation falls by 40%. Humans still gain four units from cooperating, yet receive sixteen fewer units than before. In the third case they retain their original allocation. If they receive 60% of the third case’s surplus, their allocation rises to 50.
+Under these conditions, an increase in the independent productive capacity of silicon-based life need not harm humans. Humanity’s receipts fall only when the amount silicon-based life can obtain elsewhere increases by more per year than joint output does. If human alternatives or the distribution of the surplus also change, [their effects](#eq-A39) must be included. In the table humans receive 40% of the surplus.
 
-A8 derives this example from a weighted extension of Nash bargaining [15]. It illustrates one possible basis for cooperation. It presumes neither human-like preferences nor a willingness to bargain.
+<a id="cooperation"></a>
+
+| Scenario | Joint output | Human outside option | Outside option of silicon-based life | Cooperative surplus | Human total |
+|---|---:|---:|---:|---:|---:|
+| High mutual dependence | 100 | 20 | 30 | 50 | 40 |
+| Greater independence of silicon-based life | 150 | 20 | 120 | 10 | 24 |
+| Cooperation remains highly valuable | 170 | 20 | 100 | 50 | 40 |
+
+From the first scenario to the second, joint output rises from 100 to 150 but the cooperative surplus falls from 50 to 10. Humans still receive 40% of the surplus, yet that payment falls from 20 to 4. Adding the 20 they could obtain independently, their total falls from 40 to 24.
+
+In the third scenario, cooperation again creates 50 additional units, leaving humans with 40. If their share rises to 60%, they receive 50. [Appendix A8](#a8) derives this allocation using a weighted extension of the Nash bargaining framework [15](#ref-15).
+
+### 5.3 Who benefits more from having additional partners?
+
+Suppose several silicon-based life forms can each choose their partners independently. Humans who decline to cooperate with one may still work with others. Likewise, silicon-based life forms may cooperate with one another and reduce their dependence on humans.
+
+When humans can switch partners, $H_0$ reflects what they could obtain from the best alternative. Assume $0<\theta<1$, fixed joint output and shares, and a positive surplus. Taking partial derivatives of [humanity’s receipts](#eq-29) gives
+
+<a id="eq-36"></a>
+
+**(5.4)**
+
+```math
+\frac{\partial H}{\partial H_0}=1-\theta>0,\qquad \frac{\partial H}{\partial S_0}=-\theta<0.
+```
+
+With joint output and shares unchanged and a positive surplus throughout, changes in the two parties’ alternatives increase human receipts only if $(1-\theta)\Delta H_0>\theta\Delta S_0$.
+
+[Corollary X](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/11-Human-Informational-Ecological-Niche.md) suggests that humanity could forgo control over certain technologies and material resources while retaining the ability to survive independently and determine its own evolutionary direction. The preceding result shows why retaining that ability matters even while cooperation continues.
 
 <a id="s10"></a>
 
-## 10. Could the Super Prosperity Phase be a honeymoon?
+<a id="part6"></a>
 
-While people supply energy, equipment and research facilities and Silicon-based Intelligence helps them meet their needs, the interests behind further development may largely coincide. The emergence of IER and the attainment of ASI could change who decides what to produce and why.
+## 6. Coordination of interests and the duration of the Super Prosperity Phase
 
-Humans may seek better health, more time and greater security. Silicon-based life may direct more resources toward its own Information Continuity, Informational Resilience or expansion into environments suited to its existence. Those aims can reinforce one another. They can also compete for scarce inputs.
+In [the second scenario in Section 5](#cooperation), humans receive 24 units of resources by cooperating with silicon-based life and only 20 outside that arrangement. Continuing to cooperate clearly benefits humans. Yet they receive 40% less than the 40 units they received at the outset.
 
-### 10.1 What does growth measure when there are two sets of beneficiaries?
+**Humans and silicon-based life may both wish to continue cooperating even when humanity can no longer sustain its previous prosperity.** Whether living standards decline for most people depends on how much wealth humanity obtains through cooperation and how much of it most people actually receive.
 
-Separate final resource uses attributable to humans and silicon-based life:
+### 6.1 Why can the same total human income sustain different living standards for the majority?
 
-<a id="eq-30"></a>
+Suppose the majority needs 15 units in total to maintain its previous standard of living. If it receives half the 24 units humanity obtains through cooperation, it gets only 12, below the required 15. With a three-quarter share it gets 18, leaving a margin above the requirement.
 
-**(30)**
+Section 4 examined how much new wealth most people receive. Here we need the total resources required to sustain their living standards. If this group has $N_M$ members and each requires $y_*$ units, the total required is $N_My_*$.
 
-```math
-Y_T=Y_H+Y_S.
-```
+Let humanity receive $H$ in total through cooperation, of which the group gets a share $x_M>0$. With equal distribution within the group and adequate supplies of goods and services, members can maintain their living standards whenever $x_MH\ge N_My_*$. Humanity must therefore secure at least
 
-Use consistent reference values, remove intermediate transactions, and allocate joint uses once. Report genuinely inseparable benefits separately or test alternative allocations. This is a proposed resource account, not a redefinition of measured GDP.
+<a id="eq-42"></a>
 
-Let $`\omega_H=Y_H/Y_T`$ be the human share, $`x_M`$ the share of human resources reaching a specified majority group, and $`N_M`$ its population. Then $`y_M=x_M\omega_HY_T/N_M`$ and
-
-<a id="eq-31"></a>
-
-**(31)**
+**(6.1)**
 
 ```math
-g_{y_M}=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}.
+H_*=\frac{N_My_*}{x_M}.
 ```
 
-| Total growth | Change in human share | Change in majority share within humanity | Per-person growth for that majority |
-|---:|---:|---:|---:|
-| 10% | 0% | 2% | 12% |
-| 10% | −4% | 0% | 6% |
-| 10% | −4% | −6% | 0% |
-| 10% | −5% | −8% | −3% |
+Denote this minimum by $H_*$. A larger share for the majority or a lower cost of maintaining the same standard of living through technological progress reduces the minimum. If resources are distributed unevenly within the group, we must also check [who actually benefits](#coverage).
 
-Population is fixed in the table. Changes in shares are proportional rates, not percentage-point changes. Even rapid aggregate growth can coincide with declining resources for most people. Conversely, a declining human share can accompany an absolute improvement.
+### 6.2 Can redistributing the gains from cooperation close the resource gap?
 
-### 10.2 How long could prosperity last?
+Hold distribution within humanity fixed and consider how much room humans and silicon-based life have to negotiate. If humanity can secure enough resources outside this arrangement, $H_0\ge H_*$, the majority need not depend on the cooperative surplus to maintain its standard of living.
 
-Avoiding a decline in the group’s resources per person requires
+If $H_0<H_*$, humanity must cover a shortfall of $H_*-H_0$ from the cooperative surplus. Under the [allocation model in Section 5](#eq-29), cooperation creates additional wealth of $\Delta Y=Y-H_0-S_0$. When $\Delta Y>0$, keeping humanity’s receipts $H_0+\theta\Delta Y$ at or above $H_*$ requires the following minimum share of the surplus.
 
-<a id="eq-32"></a>
+<a id="eq-43"></a>
 
-**(32)**
+**(6.2)**
 
 ```math
-g_{Y_T}\geq g_{N_M}-g_{\omega_H}-g_{x_M}.
+\theta\ge\theta_{\min}=\frac{H_*-H_0}{Y-H_0-S_0}.
 ```
 
-If real resources per person start at twice a fixed living-standard threshold and decline continuously by 3% a year, the threshold is reached in about 23.1 years [A8](#a8). This is an illustration of exposure to a sustained decline, not an estimate of the duration of an SPP. Access, quality, freedom of choice and the cost of meeting needs also change.
+If the required share exceeds 100%, even the entire surplus is insufficient. For silicon-based life to participate, it must obtain at least its outside option $S_0$. Humanity must have reason to participate and enough to sustain the majority’s living standards, so it requires at least $\max\{H_0,H_*\}$. If resources are transferable, agreements enforceable, and both parties willing to accept as much as they would receive elsewhere, the two requirements are jointly feasible if and only if
 
-**Conjecture on the duration of shared gains.** The close alignment of human interests and the development of Silicon-based Intelligence could be a phase in a longer history. Its durability may depend on the value of cooperation, independent access to essential resources and the institutions through which competing needs are reconciled.
+<a id="eq-44"></a>
 
-Even after ASI, new resources, lower costs and continuing cooperation could sustain human prosperity. A temporary period of better health, education and freedom from compulsory work would still have mattered. The further question is whether its gains leave people able to maintain those conditions when the incentives for sharing change.
+**(6.3)**
 
-### 10.3 Conclusion
+```math
+Y\ge S_0+\max\{H_0,H_*\}.
+```
 
-Humans use cognitive abilities to create wealth. They can now invest wealth in reproducing some of those abilities and use existing systems to improve their successors. This can change the relation among capital accumulation, labor capacity and innovation.
+Return to the example at the start of this section. If the majority continues to receive half of humanity’s total, humanity needs 30 units to provide the required 15. Its initial 40% share of the surplus yields a total of 24. Reaching 30 requires all 10 units of surplus. Silicon-based life would then receive exactly its outside option. If it requires any additional gain, redistribution alone cannot close the human resource gap.
 
-Two questions follow. **When people can create unprecedented wealth, how many will share it?** Human institutions will help decide. **When the intelligence people created can organize production for its own continued existence, how much will people continue to receive?** The answer may also depend on relations between forms of life.
+| With distribution within humanity fixed | What redistribution can achieve |
+|---|---|
+| $H_0\ge H_*$ | Humanity can meet the threshold independently of this arrangement. |
+| $H_0<H_*\le Y-S_0$ | Adjusting the shares may sustain living standards if agreement is possible. |
+| $H_0<H_*$ and $Y-S_0<H_*$ | Even the entire surplus leaves a shortfall. |
 
-In seeking to maintain and enhance their own Information Existence, people may create the conditions under which silicon-based life can independently maintain its own. The same process that makes an SPP possible could change the terms on which it continues.
+[Corollary XI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/12-AI-Alignment.md) discusses coordination of Information Existence Rights. The calculation establishes the material scope for negotiation. Reaching and honoring an agreement also depends on the credibility of the commitments each party makes.
+
+### 6.3 Cooperation among silicon-based life forms also changes what humanity can obtain
+
+Section 5 showed that both humans and silicon-based life may have other partners. For humans, what matters is whether a feasible alternative remains when the original arrangement can no longer sustain prosperity.
+
+Suppose humans can choose freely among mutually exclusive arrangements. If option $i$ actually yields them $H_i$ and they can obtain $H_{\mathrm{ind}}$ without participating in any of them, their best attainable outcome is
+
+<a id="eq-45"></a>
+
+**(6.4)**
+
+```math
+H^{(n)}=\max\{H_{\mathrm{ind}},H_1,\ldots,H_n\}.
+```
+
+As long as existing options remain available on the same terms, $H^{(n+1)}\ge H^{(n)}$. When the original arrangement falls short but a new one can bring human receipts up to $H_*$, a timely change of partner may prevent an interruption in prosperity.
+
+Cooperation among silicon-based life forms may also improve what they can obtain without humans. When $H_0<H_*$ and $S_0$ rises above $Y-H_*$, the [condition for meeting both parties’ requirements](#eq-44) fails. **How many partners humanity has matters. How much those partners still need humanity matters just as much.**
+
+### 6.4 How much time can redistributing the surplus buy humanity?
+
+Suppose joint output continues to rise but the amount silicon-based life can obtain outside the arrangement rises faster. The additional wealth generated by cooperation then declines each year. Let the initial surplus be $\Delta Y_0$ and its annual decline $v>0$ units.
+
+Suppose both the resources $H_*$ needed to sustain living standards and the amount $H_0$ humans could obtain elsewhere remain fixed. Cooperation must then cover a constant annual gap $G=H_*-H_0>0$. Initially the human share $\theta$ of the surplus covers the gap, with $0<\theta\le1$.
+
+At fixed shares, humanity just meets the requirement when $\theta(\Delta Y_0-vt)=G$. If humans and silicon-based life can adjust shares at any time and accept [the minimum amounts for both parties](#eq-44), they exhaust that flexibility only when the entire surplus just covers the gap, $\Delta Y_0-vt=G$. Solving for these two dates gives
+
+<a id="eq-46"></a>
+
+**(6.5)**
+
+```math
+T_{\mathrm{fixed}}=\frac{\Delta Y_0-G/\theta}{v},\qquad T_{\mathrm{max}}=\frac{\Delta Y_0-G}{v}.
+```
+
+Subtracting gives the maximum additional time that redistribution alone can secure.
+
+<a id="eq-47"></a>
+
+**(6.6)**
+
+```math
+T_{\mathrm{max}}-T_{\mathrm{fixed}}=\frac{G}{v}\left(\frac1\theta-1\right).
+```
+
+Humanity again needs 30 units and could obtain only 20 outside the arrangement, leaving an annual gap of 10. Suppose the transition from [the first scenario in the table in Section 5](#cooperation) to the second takes ten years. An even decline in surplus from 50 to 10 amounts to 4 units a year.
+
+At a constant 40% share, humans can no longer obtain the required 10 units once the surplus falls below 25. The fall from 50 to 25 takes 6 years and 3 months. If humanity’s share then rises gradually to 100% by year 10, it can still cover the gap. **In this example, redistribution can buy humanity at most another 3 years and 9 months.**
+
+### 6.5 Why can new mutual benefits multiply the duration of prosperity?
+
+If humans and silicon-based life negotiate only the division of existing gains, even the most flexible arrangement cannot move this ten-year limit. They can, however, seek new ways to cooperate. As [Corollary X](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/11-Human-Informational-Ecological-Niche.md) suggests, preserving diverse evolutionary paths and responding jointly to unknown risks may also serve the need of silicon-based life to maintain its own Information Existence.
+
+To isolate the effect of new cooperation, compare arrangements starting at the same date. Suppose the original surplus falls by $v$ units a year. From the outset, new cooperation adds $w\ge0$ units to the net surplus each year, after allowing for additional costs and changes in what either party could obtain elsewhere. Then
+
+<a id="eq-55"></a>
+
+**(6.7)**
+
+```math
+\Delta Y(t)=\Delta Y_0-(v-w)t.
+```
+
+Suppose cooperation must still cover a fixed gap $G>0$, the initial surplus satisfies $\Delta Y_0\ge G$, and the parties can adjust their shares at any time. Solving for the longest period over which $\Delta Y(t)\ge G$ yields
+
+<a id="eq-56"></a>
+
+**(6.8)**
+
+```math
+T_{\max}(w)=\begin{cases}(\Delta Y_0-G)/(v-w),&0\le w<v,\\+\infty,&w\ge v.\end{cases}
+```
+
+In the example, the initial surplus is 50 and humanity needs 10 of it each year. That leaves room for a cumulative decline of 40 before redistribution can no longer sustain prior living standards. Compare arrangements beginning in the same year to see how long new mutual benefits can extend this period.
+
+| Annual gain from new cooperation | Net annual decline in surplus | Maximum time at the previous standard of living |
+|---:|---:|---:|
+| 0 | 4 | 10 years |
+| 1 | 3 | About 13 years 4 months |
+| 2 | 2 | 20 years |
+| 3 | 1 | 40 years |
+| 3.5 | 0.5 | 80 years |
+| 4 | 0 | This mechanism sets no finite limit |
+
+When the annual addition to net gains rises from 1 to 2, the upper bound increases from about 13 years and 4 months to 20 years, an extension of about 6 years and 8 months. Raising it from 2 to 3 adds the same single unit yet buys another 20 years.
+
+Why does the second improvement buy so much more time? The first reduces the annual loss of surplus from 3 to 2, a reduction of one third. The second reduces it from 2 to 1, halving the rate of loss. Living standards sustainable for 20 years may then last 40. [Appendix A11 gives the derivation and its assumptions](#nonlinear).
+
+**As the rate at which humans and silicon-based life create new mutual benefits approaches the rate at which existing mutual benefits disappear, a small additional gain may greatly prolong human prosperity.** The closer the rates come, the more sensitive the estimated duration becomes to small errors in either rate.
+
+If new mutual benefits continue to offset losses, this mechanism sets no finite end date. Other conditions can still change, so prosperity need not last forever.
+
+### 6.6 If humanity can sustain prosperity independently, the end of cooperation need not end prosperity
+
+The preceding examples assumed that humanity could obtain only 20 units a year without this arrangement. Suppose instead that humans use the wealth and technology accumulated during prosperity to secure the required 30 units indefinitely without relying on silicon-based life and can produce or obtain the corresponding goods and services. They may then maintain their living standards even if cooperation ends.
+
+In practice, humanity’s independent productive capacity, the gains from cooperation, their distribution, and living costs may all change together. To consider them jointly, subtract the minimum resources required to maintain the majority’s living standards from the resources humanity actually obtains. Denote the difference by $L(t)$.
+
+<a id="eq-48"></a>
+
+**(6.9)**
+
+```math
+L(t)=H_0(t)+\theta(t)\Delta Y(t)-\frac{N_M(t)y_*(t)}{x_M(t)}.
+```
+
+A positive $L(t)$ means humanity has resources to spare after maintaining the majority’s living standards. If the balance turns negative and reserves, borrowing, or alternative arrangements cannot cover the shortfall, the existing arrangement becomes unsustainable. If no shortfall arises, this model alone cannot date the end of prosperity.
+
+These calculations address only how long humanity has sufficient resources to maintain existing living standards. Assessing the duration of the Super Prosperity Phase as a whole also requires examining [how long the majority’s diverse needs are met simultaneously](#eq-A43) and the continuing changes across many areas of human civilization. The end of a particular cooperative relationship cannot by itself mark the end of a historical phase.
+
+**Humanity may prolong prosperity by preserving mutual interests with silicon-based life. It may also use the wealth and technology it accumulates during prosperity to acquire the ability to sustain that prosperity independently.**
+
+<a id="part7"></a>
+
+## 7. Conclusions
+
+**First, as Silicon-based Intelligence evolves, humanity may gain both the means and the incentive to develop it further.** Greater wealth and a stronger willingness to invest may generate a rapid positive feedback loop under human direction if each round brings sufficiently large advances in research and those advances reach production promptly.
+
+**Second, humanity’s capacity to create wealth may reach unprecedented levels, yet whether most people enjoy unprecedented prosperity depends in large part on the institutions governing the distribution of new wealth.** If the majority’s share of new wealth declines too rapidly, a society that leads in expanding productive capacity may enter the Super Prosperity Phase later than others.
+
+**Finally, the very forces that usher humanity into the Super Prosperity Phase may, as they gather strength, gradually change the conditions on which human prosperity depends.** Once silicon-based life can obtain resources independently, it may organize production to maintain its own Information Existence. Even if human demand stops growing, the needs of silicon-based life may sustain further expansion while the wealth humans receive declines.
+
+The timing of Autonomy of Silicon-based Intelligence therefore cannot determine when human prosperity will end. Redistributing existing gains can buy humanity time. Continually creating new mutual benefits with silicon-based life or gradually gaining the ability to sustain prosperity independently could fundamentally alter that time horizon.
+
+**Before Autonomy of Silicon-based Intelligence, whether people can share in prosperity depends largely on how they reconcile their interests with one another. After Autonomy of Silicon-based Intelligence, whether humanity can continue to enjoy prosperity may also depend on how humans coordinate the Information Existence Rights of two different forms of intelligent life.**
+
+<a id="appendices"></a>
 
 ## Mathematical appendices
 
-Symbols are local to each model. Unless a boundary case is stated, quantities used in logarithms and ratios are positive. A dot denotes a time derivative, $`\sim`$ asymptotic equivalence and $`g_X=\dot X/X`$. The labels in [A9](#a9) are citation keys. The proofs and examples below are organized by question.
+Symbols are defined within each model. Quantities entering logarithms and ratios are positive except in the boundary cases specified. A dot denotes a time derivative, $`\sim`$ denotes asymptotic equivalence, and we write $`g_X=\dot X/X`$. For citation, use the identifiers in the [proposition index in Appendix A9](#a9). The proofs and examples below are grouped by research question.
 
 <a id="a1"></a>
 
@@ -653,11 +882,11 @@ For a counterexample take $`Y=AK^\alpha L^\beta H^\gamma S_P^\eta`$ and $`\dot A
 \dot A_2-\dot A_1=\mu A^\phi[(H_R+\omega S_{R,2})^\lambda-(H_R+\omega S_{R,1})^\lambda]>0.
 ```
 
-For positive $`\mu,\omega,\lambda`$ and equal growth rates of the other inputs, current outputs coincide but their growth rates differ. A state retaining only current productivity and conventional inputs fails (A2) in this example.
+With positive $`\mu,\omega,\lambda`$ and identical growth rates for the other inputs, current output is the same but growth rates differ. A state that retains only current productivity and conventional inputs fails [Eq. (A2)](#eq-A2) in this example.
 
 <a id="a2"></a>
 
-### A2. Replication, composition and common errors
+### A2. Changes in the composition of cognitive services and temporary acceleration
 
 **Composition.** Let $`Q=H+\theta S`$ with constant $`\theta>0`$, $`\dot H=r_HH`$ and $`\dot S=r_SS`$ at fixed rates. Define $`w_S=\theta S/Q`$. Then $`g_Q=r_H+(r_S-r_H)w_S`$ and $`\dot w_S=w_S(1-w_S)(r_S-r_H)`$. Differentiating gives
 
@@ -671,41 +900,11 @@ For positive $`\mu,\omega,\lambda`$ and equal growth rates of the other inputs, 
 
 With both components present and their rates unequal, the aggregate growth rate rises toward the larger rate. This transitory acceleration needs no improvement in either component’s own growth rate.
 
-**Common errors.** If a common failure rules out success with probability $`c`$, and otherwise each of $`n`$ attempts succeeds independently with probability $`p\in(0,1)`$, then
-
-<a id="eq-A4"></a>
-
-**(A4)**
-
-```math
-P(n)=(1-c)[1-(1-p)^n],\qquad \lim_{n\to\infty}P(n)=1-c.
-```
-
-For $`m`$ groups with independent group outcomes and the same within-group structure,
-
-<a id="eq-A5"></a>
-
-**(A5)**
-
-```math
-P(m,n)=1-[c+(1-c)(1-p)^n]^m,\qquad \lim_{n\to\infty}P(m,n)=1-c^m.
-```
-
-| Independent groups | Limiting success probability at $`c=0.40`$ |
-|---:|---:|
-| 1 | 60.00% |
-| 2 | 84.00% |
-| 3 | 93.60% |
-| 5 | 98.98% |
-| 10 | 99.99% |
-
-Shared data, theories or hardware can invalidate independence. These limits increase total attempts. To test the value of diversity at fixed cost, hold the total budget constant and compare finite allocations.
-
 <a id="a3"></a>
 
 ### A3. Capital accumulation, labor substitution and diminishing returns
 
-**Marginal return along the investment path.** Put $`a=\theta\chi s>0`$ in (10). Differentiation gives
+**Marginal returns along the investment path.** Set $`a=\theta\chi s>0`$ in [Eq. (2.10)](#eq-10). Differentiation gives
 
 ```math
 \frac{\partial Y}{\partial K}=A(1-s)^\alpha\left[\alpha K^{\alpha-1}(L_H+aK)^{1-\alpha}+(1-\alpha)aK^\alpha(L_H+aK)^{-\alpha}\right].
@@ -721,7 +920,7 @@ Factor out powers of $`K`$ and let $`L_H/K`$ tend to zero. The terms in brackets
 \lim_{K\to\infty}\frac{\partial Y}{\partial K}=A(1-s)^\alpha a^{1-\alpha}>0.
 ```
 
-For (12) the elasticity tends to $`\alpha+\kappa(1-\alpha)`$, as follows by differentiating the log of the exact production function before taking the limit.
+For [Eq. (2.12)](#eq-12), take logarithms of the exact production function and differentiate before taking the limit. The elasticity converges to $`\alpha+\kappa(1-\alpha)`$.
 
 **Allocation.** Under linear conversion, the asymptotic output-to-capital ratio is proportional to $`f(s)=(1-s)^\alpha s^{1-\alpha}`$. The derivative of $`\ln f`$ is $`-\alpha/(1-s)+(1-\alpha)/s`$ and its second derivative is strictly negative. Thus
 
@@ -733,7 +932,7 @@ For (12) the elasticity tends to $`\alpha+\kappa(1-\alpha)`$, as follows by diff
 s^*=1-\alpha.
 ```
 
-This is the optimum of the limiting expression under free reallocation and fixed efficiencies. It is not a recommended AI investment share.
+This theoretical optimum assumes free allocation of capital and constant conversion efficiency. It cannot by itself determine the share to invest in Silicon-based Intelligence.
 
 **Accumulation.** With $`\dot K=iY-\delta K`$, a sufficient condition for positive sustained proportional growth along the fixed-share path is
 
@@ -745,7 +944,7 @@ This is the optimum of the limiting expression under free reallocation and fixed
 iA(1-s)^\alpha(\theta\chi s)^{1-\alpha}>\delta.
 ```
 
-Indeed, $`Y/K`$ approaches the ratio in (A6) from above or equals it when $`L_H=0`$. Investment must come from realized output.
+In fact, $`Y/K`$ approaches the ratio in [Eq. (A6)](#eq-A6) from above, with equality when $`L_H=0`$. Investment must come from actual output.
 
 **Robustness to complementarity.** For $`0<a<1`$, $`\rho<1`$ and fixed $`L_H>0`$, consider
 
@@ -779,7 +978,7 @@ The inequality establishes feasibility. It does not establish a claim to payment
 
 ### A4. Research feedback and the growth threshold
 
-**When technological progress accelerates.** Equation (15) gives $`g_A=\eta Q_R^\lambda A^{\phi-1}`$. Log differentiation for $`g_A>0`$ yields
+**When technological progress accelerates.** From [Eq. (3.1)](#eq-15), $`g_A=\eta Q_R^\lambda A^{\phi-1}`$. For $`g_A>0`$, logarithmic differentiation gives
 
 <a id="eq-A10"></a>
 
@@ -807,7 +1006,7 @@ It follows that
 
 Exponential research growth alone need not produce an ever-rising rate of technological progress.
 
-**Coupled production and research.** In (17) take $`\delta=0`$, $`\beta=\alpha+\kappa(1-\alpha)`$, $`\gamma=1-\alpha`$, $`0<\alpha,\lambda<1`$, $`0<\kappa\leq1`$, $`\phi_P<1`$, $`\lambda+\phi_R<1`$ and $`r>0`$. Initial stocks, investment, conversion coefficients and $`C`$ are positive. The exponents $`\phi_P,\phi_R`$ need not be positive. Assume full utilization, fixed shares, no binding resource ceiling and no explicit lag. We use the power law in (12) as the exact reduced technology in this exercise.
+**Coupling production and research.** In [Eq. (3.3)](#eq-17), take $`\delta=0`$, $`\beta=\alpha+\kappa(1-\alpha)`$, $`\gamma=1-\alpha`$, $`0<\alpha,\lambda<1`$, $`0<\kappa\leq1`$, $`\phi_P<1`$, $`\lambda+\phi_R<1`$ and $`r>0`$. Initial stocks, investment, conversion coefficients and $`C`$ are positive. The exponents $`\phi_P,\phi_R`$ need not be positive. Assume full utilization, fixed shares, no binding resource ceiling and no explicit delay. This example treats the power law in [Eq. (2.12)](#eq-12) as an exact technological relation in the reduced model.
 
 Divide the two capability equations, cancel the common input and integrate:
 
@@ -843,7 +1042,7 @@ Substituting into the capital equation gives $`\dot K\sim C_4K^\nu`$, where
 \nu-1=\frac{mr-(1-\beta)p_R}{p_R+m}.
 ```
 
-The numerator is $`(1-\alpha)[\zeta r-(1-\kappa)p_R]`$. The positive factor cancels in the sign test, giving (18). It need not cancel under another production technology.
+The numerator is $`(1-\alpha)[\zeta r-(1-\kappa)p_R]`$. Cancelling positive factors to determine its sign gives [Eq. (3.4)](#eq-18). A different production technology need not permit the same cancellation.
 
 | Regime | Implication of the reduced model |
 |---|---|
@@ -853,7 +1052,7 @@ The numerator is $`(1-\alpha)[\zeta r-(1-\kappa)p_R]`$. The positive factor canc
 
 In the third case, for sufficiently large $`K`$, $`\dot K\geq cK^\nu`$ for a constant $`c>0`$. The integral of $`1/(cK^\nu)`$ from that point to infinity is finite. This locates a breakdown of unconstrained extrapolation.
 
-**Critical deployment elasticity.** If $`r=\kappa\lambda`$ and $`\phi_P=\phi_R=\phi`$, (18) reduces to $`\kappa\lambda>(1-\kappa)(1-\lambda-\phi)`$. Thus
+**Critical deployment elasticity.** If $`r=\kappa\lambda`$ and $`\phi_P=\phi_R=\phi`$, [Eq. (3.4)](#eq-18) reduces to $`\kappa\lambda>(1-\kappa)(1-\lambda-\phi)`$. Hence
 
 <a id="eq-A14"></a>
 
@@ -911,6 +1110,44 @@ A fixed time floor and bounded gains rule out unbounded long-run average growth 
 
 ### A5. Demand, utilization and accumulation
 
+<a id="s6"></a>
+
+**Capacity utilization in one sector.** Retaining the original sectoral notation, $D_H$ denotes only demand for final human uses in that sector and $u$ denotes capacity utilization.
+
+Measure potential output $`P`$ and effective human demand $`D_H`$ in comparable, quality-adjusted units. For a sector serving human final uses, abstracting from other buyers, inventories and intertemporal adjustment, write
+
+<a id="eq-20"></a>
+
+**(20)**
+
+```math
+Y_H=\min\{P,D_H\}.
+```
+
+Where demand binds, capacity utilization $`u=D_H/P`$ obeys
+
+<a id="eq-21"></a>
+
+**(21)**
+
+```math
+g_u=g_{D_H}-g_P.
+```
+
+**Keeping future options open.** People may invest in a capability before they know how they will use it.
+
+Consider mutually exclusive future states $`\omega_j`$ with probabilities $`\pi_j`$. Let $`V_j(S)`$ be the net payoff from an opportunity in state $`j`$, excluding the common cost $`C(S)`$ of acquiring and maintaining capacity. Under risk neutrality and the option to decline a use,
+
+<a id="eq-26"></a>
+
+**(26)**
+
+```math
+V(S)=\sum_j\pi_j\max\{V_j(S),0\}-C(S).
+```
+
+[Equation (26)](#eq-26) allows people to discard unsuitable uses once they learn the relevant facts. Investing today is justified if the expected benefit of keeping these additional options open covers the extra cost.
+
 **Saturation in a fixed basket.** Let per-person demand at income $`y`$ be $`d_j(y)=\bar d_j(1-e^{-k_jy})`$, with $`k_j>0`$. It tends to $`\bar d_j`$. At fixed reference prices, population, product set and quality,
 
 <a id="eq-A18"></a>
@@ -961,37 +1198,9 @@ A bound on human consumption alone cannot impose this ceiling on investment good
 
 <a id="a6"></a>
 
-### A6. Institutions, distribution and the reach of prosperity
+### A6. Wealth distribution, access to services and market size
 
-**Political influence.** Let $`\omega`$ denote the effective decision weight of a specified majority. Allocate new net resources $`D>0`$ between that group and a smaller group of sizes $`N_M,N_E`$. Under the illustrative objective
-
-```math
-U(x)=\omega\ln(xD/N_M)+(1-\omega)\ln((1-x)D/N_E),
-```
-
-the derivative $`\omega/x-(1-\omega)/(1-x)`$ vanishes at the unique maximum
-
-<a id="eq-A22"></a>
-
-**(A22)**
-
-```math
-x^*=\omega.
-```
-
-More generally, maximize $`\omega u_M(xD)+(1-\omega)u_E((1-x)D)`$. With positive first derivatives, negative second derivatives and an interior solution, implicit differentiation gives
-
-<a id="eq-A23"></a>
-
-**(A23)**
-
-```math
-\frac{dx^*}{d\omega}=-\frac{u_M'+u_E'}{D[\omega u_M''+(1-\omega)u_E'']}>0.
-```
-
-The weights must be estimated from independent institutional evidence. Inferring them from the observed allocation and then using them to explain it would be circular.
-
-**Time to affordability.** Solve $`W_0+(x/n)d_0e^{gt}\geq P`$ with $`g>0`$, $`d_0>0`$ and $`0<x\leq1`$. Truncating at zero gives (22). For common parameters and two strictly positive waiting times,
+**Time to affordability.** Solve $`W_0+(x/n)d_0e^{gt}\geq P`$ with $`g>0`$, $`d_0>0`$ and $`0<x\leq1`$. Replacing negative times with zero gives [Eq. (4.2)](#eq-22). When all other parameters are identical and both waiting times are strictly positive,
 
 <a id="eq-A24"></a>
 
@@ -1013,6 +1222,8 @@ T_B\lt T_A\quad\Longleftrightarrow\quad\frac{g_B}{g_A}\gt \frac{\ln(C/x_B)}{\ln(
 
 Faster growth can offset a smaller share. Test group heterogeneity with individual budgets, service quality and actual use. Do not infer whole-country SPP dates from this calculation.
 
+<a id="coverage"></a>
+
 **Coverage.** For group $`G`$ and service $`j`$, let $`M_{G,j}`$ be the fraction actually receiving a service that meets a prespecified standard. With nonnegative weights summing to one, set $`M_G=\sum_j w_jM_{G,j}`$. A majority of population share $`n`$ and a minority of share $`1-n`$ give
 
 <a id="eq-A26"></a>
@@ -1025,7 +1236,19 @@ Faster growth can offset a smaller share. Test group heterogeneity with individu
 
 If 90% of the population has coverage of 20% and the remainder has full coverage, the average is 28%. The index measures reach. IEH’s definition also requires attention to the diversity of needs, change over time and wider transformation.
 
-**Market scale and feedback.** With profit $`\Pi=(p-c)N_D-F`$ and $`p>c`$, nonnegative profit is equivalent to (25). For a local illustration let $`s,m`$ be changes relative to a baseline in innovative capability and market size. Suppose $`\dot s=-as+bm`$ and $`\dot m=cxs-dm`$, with positive coefficients. The dominant eigenvalue is $`[-(a+d)+\sqrt{(a-d)^2+4bcx}]/2`$, so
+**A further case linking distribution and innovation.** When a new technology requires a large upfront investment, the number of people who can afford the service may influence whether firms invest. Let $`F`$ denote fixed development and deployment costs, $`p`$ the price and $`c<p`$ the incremental cost. The number of paying users needed to break even satisfies
+
+<a id="eq-25"></a>
+
+**(25)**
+
+```math
+N_D\geq\frac F{p-c}.
+```
+
+A technology that is commercially viable in one society may never enter use in another. Purchasing power influences which inventions attract investment, particularly when suppliers need a large domestic market [9](#ref-9).
+
+**Market size and feedback.** With profit $`\Pi=(p-c)N_D-F`$ and $`p>c`$, nonnegative profit is equivalent to [Eq. (25)](#eq-25). In the local example, let $`s,m`$ denote deviations in innovative capacity and market size from their respective baselines. Suppose $`\dot s=-as+bm`$ and $`\dot m=cxs-dm`$ with positive coefficients. The dominant eigenvalue is $`[-(a+d)+\sqrt{(a-d)^2+4bcx}]/2`$, so
 
 <a id="eq-A27"></a>
 
@@ -1049,53 +1272,11 @@ At $`a=d=0.1`$ and $`b=c=0.2`$, $`x_c=0.25`$. This is a local feedback threshold
 
 A larger majority share promotes innovation in this model only when the first term exceeds the second. The indicator is not an additional component of GDP.
 
-**Political change.** Let $`Z`$ denote an increment in available resources, with fraction $`w`$ strengthening independent participation and the rest available to incumbents. Suppose $`g_E=e_0+awZ`$ and $`g_C=c_0+b(1-w)Z`$, with $`a,b>0`$. For fixed $`w`$, $`g_R=e_0-c_0+[aw-b(1-w)]Z`$. Hence
-
-<a id="eq-A29"></a>
-
-**(A29)**
-
-```math
-\frac{\partial g_R}{\partial Z}>0\quad\Longleftrightarrow\quad w>\frac b{a+b}.
-```
-
-For $`a=0.12`$ and $`b=0.08`$, the threshold is 0.40.
-
-| $`w`$ | Change in relative growth per unit of additional resources |
-|---:|---:|
-| 25% | −0.03 |
-| 40% | 0.00 |
-| 75% | 0.07 |
-
-The allocation $`w`$ concerns political capacity and need not equal the consumption share $`x`$. The model assumes two channels and says how their effects compare. It cannot tell us whether reform takes place.
-
 <a id="a7"></a>
 
-### A7. Information Existence Right and material reproduction
+### A7. Conditions for sustaining physical reproduction
 
-**Resources for continuity.** For a specific indispensable historical record, suppose the constant hazard of irreversible loss is $`h(z)=h_{\min}+h_0e^{-az}`$, with $`h_{\min}\geq0`$ and $`h_0,a>0`$. A protection budget $`z`$ must satisfy $`e^{-h(z)T}\geq P_*`$ for horizon $`T>0`$ and $`0<P_*<1`$. If $`-\ln(P_*)/T>h_{\min}`$, solving gives
-
-<a id="eq-A30"></a>
-
-**(A30)**
-
-```math
-z_{\min}=\max\left\{0,\frac1a\ln\frac{h_0}{-\ln(P_*)/T-h_{\min}}\right\}.
-```
-
-For $`h_{\min}=0`$ and a positive required investment, $`\partial z_{\min}/\partial T=1/(aT)`$. If $`h_{\min}>0`$, the supremum of feasible horizons is
-
-<a id="eq-A31"></a>
-
-**(A31)**
-
-```math
-T_{\max}=\frac{-\ln P_*}{h_{\min}}.
-```
-
-No finite investment reaches that boundary under the assumed hazard. Improved methods may lower resource requirements. Preserving a record is a proxy for a specified task. It cannot establish that the original individual’s Information Continuity persists.
-
-**Reproduction after maintenance.** Take $`0<\eta\leq1`$, $`\eta m+\delta>0`$ and a feasible operating budget. For $`\beta=1`$, (27) gives $`K_S(t)=K_{S0}\exp([\eta(A_S-m)-\delta]t)`$, proving (28). With $`\eta=0.5`$, $`m=0.12`$ and $`\delta=0.08`$, the threshold is $`A_S=0.28`$.
+**Reproduction after maintenance.** Assume $`0<\eta\leq1`$, $`\eta m+\delta>0`$ and a feasible operating budget. For $`\beta=1`$, [Eq. (5.1)](#eq-27) gives $`K_S(t)=K_{S0}\exp([\eta(A_S-m)-\delta]t)`$, proving [Eq. (5.2)](#eq-28). With $`\eta=0.5`$, $`m=0.12`$ and $`\delta=0.08`$, the critical value is $`A_S=0.28`$.
 
 | Output per unit of capital | Net growth |
 |---:|---:|
@@ -1116,7 +1297,7 @@ For $`0<\beta<1`$, the positive steady state is
 K_S^*=\left(\frac{\eta A_S}{\eta m+\delta}\right)^{1/(1-\beta)}.
 ```
 
-The derivative of the right-hand side of (27) there is $`-(1-\beta)(\eta m+\delta)<0`$. The equilibrium is locally stable. If the operating budget itself fails, a separate model of shutdown, support or contraction is required.
+The derivative of the right-hand side of [Eq. (5.1)](#eq-27) at that point is $`-(1-\beta)(\eta m+\delta)<0`$, so the equilibrium is locally stable. If the operating budget itself is infeasible, shutdown, outside support or contraction requires a separate model.
 
 **Several indispensable inputs.** Let $`\mathbf K=(K_E,K_C,K_M,K_R)^\mathsf{T}`$ denote energy assurance, computation and storage, fabrication and maintenance, and resource acquisition and logistics. In a fixed linear technology write $`\mathbf K_{t+1}=B\mathbf K_t`$. Here $`B`$ is a nonnegative transition matrix net of relevant inputs and losses. A configuration maintaining every component must satisfy
 
@@ -1128,7 +1309,7 @@ The derivative of the right-hand side of (27) there is $`-(1-\beta)(\eta m+\delt
 \mathbf K>0,\qquad B\mathbf K\geq\mathbf K.
 ```
 
-For irreducible $`B`$, the Perron–Frobenius theorem gives positive left and right eigenvectors at the spectral radius. Multiplying (A33) by the left eigenvector gives $`\rho(B)\geq1`$. The right eigenvector provides a balanced configuration if $`\rho(B)=1`$ and a growing one if $`\rho(B)>1`$. A reducible system requires checks on the indispensable blocks.
+For an irreducible matrix $`B`$, the Perron–Frobenius theorem gives positive left and right eigenvectors for the spectral radius. Premultiplying [Eq. (A33)](#eq-A33) by the left eigenvector gives $`\rho(B)\geq1`$. The right eigenvector yields a stationary allocation for $`\rho(B)=1`$ and a growing allocation for $`\rho(B)>1`$. In a reducible system, each indispensable block must be examined.
 
 For two linked sectors, compare
 
@@ -1166,7 +1347,7 @@ g_{y_M}=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}.
 
 This is an accounting identity. It does not identify the causes of changing shares.
 
-**The gains from cooperation.** Consider a weighted extension of Nash’s bargaining framework [15]. Assume transferable resources, linear utilities, $`0<\theta<1`$ and $`Y>H_0+S_0`$. Maximize $`(H-H_0)^\theta(Y-H-S_0)^{1-\theta}`$ over $`H_0<H<Y-S_0`$. The logarithm is strictly concave and its first-order condition is $`\theta/(H-H_0)=(1-\theta)/(Y-H-S_0)`$. Therefore
+**Gains from cooperation.** Consider a weighted extension of the Nash bargaining framework [15](#ref-15). Assume transferable resources, linear utility, $`0<\theta<1`$ and $`Y>H_0+S_0`$. Maximize $`(H-H_0)^\theta(Y-H-S_0)^{1-\theta}`$ over $`H_0<H<Y-S_0`$. Its logarithm is strictly concave and the first-order condition is $`\theta/(H-H_0)=(1-\theta)/(Y-H-S_0)`$. Hence
 
 <a id="eq-A36"></a>
 
@@ -1234,57 +1415,284 @@ If the threshold changes with prices, quality or new ways of meeting needs, use 
 
 IEH-F02 identifies the second paper in this series. In the index below, M denotes a mathematical result under stated assumptions, D a theoretical inference, and C a conjecture for investigation. The final number identifies an entry within its category. These local identifiers are not evidence grades or new prediction records.
 
-For example, cite the distribution result as *Jacob Sha, IEH-F02 v0.1, §7.1, Appendix A6, F02-M9*. Cite a definition from its IEH source directly.
+<a id="eq-24"></a>
+<a id="eq-A22"></a>
+<a id="eq-A23"></a>
+<a id="eq-A29"></a>
+<a id="eq-A30"></a>
+<a id="eq-A31"></a>
+<a id="eq-A4"></a>
+<a id="eq-A5"></a>
+
+M1–M14 retain their v0.1 identifiers. The growth analysis in the original Sections 1–4 now appears in Section 2. The economics of Sections 5–7 appears in Sections 3 and 4 and [Appendix A5](#a5). Sections 8–9 are combined in Section 5, and the analysis and conclusions of Section 10 appear in Sections 6 and 7. Numbers (24), (A4), (A5), (A22), (A23) and (A29)–(A31) remain reserved for equations omitted here. The original conjecture C2 on political change and its background sources [10](#ref-10), [11](#ref-11), [12](#ref-12), [13](#ref-13) and [14](#ref-14) remain in the historical index only.
 
 **Conditional mathematical results**
 
-| ID | Result | Derivation |
+| ID | Result |Role in this paper| Derivation |
+|---|---|---|---|
+| F02-M1 | Current aggregates can conceal differences in future growth. |Limits of current accounting| [A1](#a1) |
+| F02-M2 | Changing composition can raise aggregate growth at fixed component growth rates. |Isolate acceleration due to composition alone| [A2](#a2) |
+| F02-M3 | Deployment elasticity changes the limiting return to capital. |Test the limiting marginal product of capital| [A3](#a3) |
+| F02-M4 | Output gains can justify replacement even with compensation. |Distinguish labor substitution from wage savings| [A3](#a3) |
+| F02-M5 | Research growth can outweigh increasing research difficulty. |Identify when technological change accelerates| [A4](#a4) |
+| F02-M6 | Joint improvement of production and research admits three growth regimes. |Distinguish three long-run growth paths| [A4](#a4) |
+| F02-M7 | Equal initial growth can conceal unequal acceleration. |Restrict the comparison to initial acceleration| [A4](#a4) |
+| F02-M8 | Declining utilization can offset technical gains. |Distinguish capacity from realized output| [A5](#a5) |
+| F02-M9 | Distribution affects when a group reaches a fixed threshold. |Compare when people benefit| [A6](#a6) |
+| F02-M10 | Fixed costs imply a minimum viable market size. |Examine how distribution affects innovation| [A6](#a6) |
+| F02-M11 | Net material reproduction requires sufficient productive capacity. |Test physical feasibility without inferring Autonomy of Silicon-based Intelligence| [A7](#a7) |
+| F02-M12 | Aggregate growth and human receipts can move in opposite directions. |Test whether growth translates into human income| [A8](#a8) |
+| F02-M13 | Outside options and bargaining weights determine the human allocation in the cooperation model. |Explain how cooperative surplus is shared| [A8](#a8) |
+| F02-M14 | A sustained proportional decline eventually crosses a fixed positive threshold. |Cover the special case of a fixed threshold| [A8](#a8) |
+
+**Additional conditional derivations in this revision**
+
+| Equations |Question| Proof |
 |---|---|---|
-| F02-M1 | Current aggregates can conceal differences in future growth. | [A1](#a1) |
-| F02-M2 | Changing composition can raise aggregate growth at fixed component growth rates. | [A2](#a2) |
-| F02-M3 | Deployment elasticity changes the limiting return to capital. | [A3](#a3) |
-| F02-M4 | Output gains can justify replacement even with compensation. | [A3](#a3) |
-| F02-M5 | Research growth can outweigh increasing research difficulty. | [A4](#a4) |
-| F02-M6 | Joint improvement of production and research admits three growth regimes. | [A4](#a4) |
-| F02-M7 | Equal initial growth can conceal unequal acceleration. | [A4](#a4) |
-| F02-M8 | Declining utilization can offset technical gains. | [A5](#a5) |
-| F02-M9 | Distribution affects when a group reaches a fixed threshold. | [A6](#a6) |
-| F02-M10 | Fixed costs imply a minimum viable market size. | [A6](#a6) |
-| F02-M11 | Net material reproduction requires sufficient productive capacity. | [A7](#a7) |
-| F02-M12 | Aggregate growth and human receipts can move in opposite directions. | [A8](#a8) |
-| F02-M13 | Outside options and bargaining weights determine the human allocation in the cooperation model. | [A8](#a8) |
-| F02-M14 | A sustained proportional decline eventually crosses a fixed positive threshold. | [A8](#a8) |
+| [(3.8)](#eq-33)—[(3.9)](#eq-34), [(3.13)](#eq-40)—[(3.14)](#eq-41) |How do willingness to invest and round length affect feedback?| [A10](#a10), [A11](#a11) |
+| [(4.4)](#eq-35), [(5.4)](#eq-36) |How can growth and distribution offset each other? Who benefits from a change of partners?| [A10](#a10) |
+| [(37)](#eq-37)—[(39)](#eq-39) |How can duration be estimated when both costs and income change?| [A10](#a10) |
+| [(6.1)](#eq-42)—[(6.4)](#eq-45) |What limits coordination in physical terms? What does adding partners change?| [A11](#a11) |
+| [(6.5)](#eq-46)—[(6.9)](#eq-48) |How much time can redistribution buy at most?| [A11](#a11) |
+| [(3.6)](#eq-49)—[(3.7)](#eq-50) |When can demand for further development of Silicon-based Intelligence keep pace with capacity?| Section 3.4 |
+| [(3.10)](#eq-51)—[(3.12)](#eq-52) |Can a greater willingness to invest close the gap left by output growth alone?| Section 3.5, first-order approximation near equilibrium |
+| [(3.11)](#eq-53) |Why can the two effects together offset depreciation?| [Local feedback proof](#a10) |
+| [(4.1)](#eq-54) |How does a change in shares affect income?| [Product rule in Section 4](#part4) |
+| [(6.7)](#eq-55)—[(6.8)](#eq-56) |How do new mutual benefits change duration?| [Changes in cooperative surplus](#a11) |
+| [(A44)](#eq-A44), [(A45)](#eq-A45) |Why can new mutual benefits multiply the time available?| [Nonlinear analysis in Appendix A11](#nonlinear) |
 
 **IEH-based theoretical inferences**
 
 | ID | Inference | Section |
 |---|---|---|
 | F02-D1 | Replication can scale the capacity to produce knowledge, including knowledge about replication itself. | 2 |
-| F02-D2 | A common technical base can supply labor services, improve capital equipment and advance technology. | 3–5 |
-| F02-D3 | The supply of some kinds of labor can become less dependent on human demographic growth. | 4 |
-| F02-D4 | Institutions can influence how widely productive gains meet human needs. | 7 |
-| F02-D5 | The emergence of Information Existence Right could give continued development an intrinsic motive. | 8–9 |
-| F02-D6 | Different forms of life could organize production around different conditions of continued existence. | 9–10 |
+| F02-D2 | A common technical base can supply labor services, improve capital equipment and advance technology. | 2–3 |
+| F02-D3 | The supply of some kinds of labor can become less dependent on human demographic growth. | 2 |
+| F02-D4 | Institutions can influence how widely productive gains meet human needs. | 4 |
+| F02-D5 | The emergence of Information Existence Right could give continued development an intrinsic motive. | 5 |
+| F02-D6 | Different forms of life could organize production around different conditions of continued existence. | 5–6 |
 
 **Conjectures and observations that would weaken them**
 
 | ID | Conjecture | Potential contrary evidence |
 |---|---|---|
 | F02-C1 | Sectors with costly validation will realize gains later than sectors with similar capabilities and faster validation. | No timing difference after controlling for investment, skills and demand. |
-| F02-C2 | Prosperity can strengthen political participation or centralized control depending on who gains resources. | Changes in control over the gains have no discernible effect on either channel. |
+| F02-C2 (historical) | Prosperity can strengthen political participation or centralized control depending on who gains resources. | Changes in control over the gains have no discernible effect on either channel. |
 | F02-C3 | Broad access can stimulate innovation in markets constrained by fixed costs. | Expanded purchasing power fails to induce entry even when viable demand crosses the estimated threshold. |
 | F02-C4 | Silicon-based life could sustain demand for its own development independently of human orders. | In candidate cases the activity ceases when human instructions and subsidies are withdrawn. |
 | F02-C5 | Benefits to humanity could peak while joint production continues to expand. | Human access continues to improve across episodes of increasing independent production under comparable conditions. |
 
 These tests concern particular mechanisms. A negative finding in one setting cannot rule out all future trajectories.
 
+<a id="crosswalk"></a>
+
+**Equation concordance.** Each entry pairs the retained locator on the left with the current display number on the right. Earlier links remain valid. Equations moved to the appendices retain their original numbers. Locators 53–56 were added in the ninth draft.
+
+| Locator → display | Locator → display | Locator → display |
+|---|---|---|
+| (1) → [(2.1)](#eq-1) | (2) → [(2.2)](#eq-2) | (3) → [(2.3)](#eq-3) |
+| (4) → [(2.4)](#eq-4) | (5) → [(2.5)](#eq-5) | (6) → [(2.6)](#eq-6) |
+| (7) → [(2.7)](#eq-7) | (8) → [(2.8)](#eq-8) | (9) → [(2.9)](#eq-9) |
+| (10) → [(2.10)](#eq-10) | (11) → [(2.11)](#eq-11) | (12) → [(2.12)](#eq-12) |
+| (13) → [(2.13)](#eq-13) | (14) → [(2.14)](#eq-14) | (15) → [(3.1)](#eq-15) |
+| (16) → [(3.2)](#eq-16) | (17) → [(3.3)](#eq-17) | (18) → [(3.4)](#eq-18) |
+| (19) → [(3.5)](#eq-19) | (20) → [(20)](#eq-20) | (21) → [(21)](#eq-21) |
+| (22) → [(4.2)](#eq-22) | (23) → [(4.3)](#eq-23) | (25) → [(25)](#eq-25) |
+| (26) → [(26)](#eq-26) | (27) → [(5.1)](#eq-27) | (28) → [(5.2)](#eq-28) |
+| (29) → [(5.3)](#eq-29) | (30) → [(30)](#eq-30) | (31) → [(31)](#eq-31) |
+| (32) → [(32)](#eq-32) | (33) → [(3.8)](#eq-33) | (34) → [(3.9)](#eq-34) |
+| (35) → [(4.4)](#eq-35) | (36) → [(5.4)](#eq-36) | (37) → [(37)](#eq-37) |
+| (38) → [(38)](#eq-38) | (39) → [(39)](#eq-39) | (40) → [(3.13)](#eq-40) |
+| (41) → [(3.14)](#eq-41) | (42) → [(6.1)](#eq-42) | (43) → [(6.2)](#eq-43) |
+| (44) → [(6.3)](#eq-44) | (45) → [(6.4)](#eq-45) | (46) → [(6.5)](#eq-46) |
+| (47) → [(6.6)](#eq-47) | (48) → [(6.9)](#eq-48) | (49) → [(3.6)](#eq-49) |
+| (50) → [(3.7)](#eq-50) | (51) → [(3.10)](#eq-51) | (52) → [(3.12)](#eq-52) |
+| (53) → [(3.11)](#eq-53) | (54) → [(4.1)](#eq-54) | (55) → [(6.7)](#eq-55) |
+| (56) → [(6.8)](#eq-56) |  |  |
+
+<a id="a10"></a>
+
+### A10. Supplementary proofs on investment, distribution and duration
+
+**1. Capacity and willingness to invest.** Assume $Y,e,i,F$ are continuously differentiable near the equilibrium under discussion, with $Y>0$, $0<i<1$ and $F'>0$. Holding other conditions fixed, apply the product rule to $I(q)=i(e(q))Y(q)$ to obtain [Eq. (3.8)](#eq-33). Let $q_0>0$ satisfy $F(I(q_0))=\delta_q q_0$ and set $h=q-q_0$. Then
+
+<a id="eq-A41"></a>
+
+**(A41)**
+
+```math
+\dot h=\big[F'(I(q_0))I'(q_0)-\delta_q\big]h+o(h).
+```
+
+By the definition of the remainder, a positive coefficient in parentheses makes sufficiently small positive deviations grow and negative deviations move further downward. A negative coefficient makes deviations decay locally. A zero coefficient requires analysis of higher-order terms. Substitution of [Eq. (3.8)](#eq-33) yields [Eq. (3.9)](#eq-34). This local feedback test requires no assumption of unbounded long-run growth rates. Delayed expectations or binding financing limits require adjustments to the model.
+
+If $e=E(N(q))$ and the functions are continuously differentiable, the chain rule gives $e^\prime=E^\prime N^\prime$. Substituting [Eq. (3.8)](#eq-33) into [Eq. (A41)](#eq-A41) gives [Eq. (3.10)](#eq-51) exactly. Under [Eq. (3.11)](#eq-53), each contribution alone falls short of depreciation, but their sum exceeds it. For example, with two contributions of 0.08 per year and depreciation of 0.10 per year, each net effect alone is $-0.02$ per year and their combined net effect is $0.06$ per year. Rearranging $\lambda\ge g_*$ gives [Eq. (3.12)](#eq-52). Equality applies only to the linear approximation. The nonlinear remainder may shift the actual growth rate slightly.
+
+<a id="delay-proof"></a>
+
+**2. Comparing growth and distribution.** For $C>x_B>x_A>0$ and $g_A,g_B>0$, the waiting times are $\ln(C/x_A)/g_A$ and $\ln(C/x_B)/g_B$, respectively. In the inequality that makes the former shorter, multiply both sides by $g_Ag_B$ and divide by the positive quantity $g_B\ln(C/x_B)$ to obtain [Eq. (4.4)](#eq-35). Equality means both reach the threshold together. If either starts at or above it, use the truncated expression in [Eq. (4.2)](#eq-22).
+
+With the parameters in Section 4, B waits $\ln(2/0.7)/0.05\approx21.00$ years. A waits $\ln(10)/0.10\approx23.03$ years or $\ln(10)/0.12\approx19.19$ years at the two growth rates. The critical ratio of growth rates is approximately 2.193. The comparison concerns two distribution arrangements. No assumed parameter is assigned to an actual country.
+
+**3. The effect of alternative partners.** From [Eq. (5.3)](#eq-29), $H=(1-\theta)H_0+\theta Y-\theta S_0$. With positive cooperative surplus, fixed $Y$ and a constant weight $0<\theta<1$, differentiation gives [Eq. (5.4)](#eq-36). If both outside options improve, the human allocation rises if and only if $(1-\theta)\Delta H_0>\theta\Delta S_0$. If alternative partnerships also affect joint output or bargaining weights, return to [Eq. (A39)](#eq-A39).
+
+**4. From total output to the resource margin of a specified group.** In the bilateral model of Section 6, set $Y_T=Y$ and $Y_H=H$, with $Y_S$ denoting the allocation to silicon-based life. We retain a more general accounting framework below. Here $Y_H$ is attributed by end use, whereas [Eq. (20)](#eq-20) in Appendix A5 concerns one sector.
+
+Let $Y_H$ and $Y_S$ denote resources attributable by final use to humanity and silicon-based life, respectively. Their sum is
+
+<a id="eq-30"></a>
+
+**(30)**
+
+```math
+Y_T=Y_H+Y_S.
+```
+
+Use consistent reference values, remove intermediate transactions, and allocate joint uses once. Report genuinely inseparable benefits separately or test alternative allocations. This is a proposed resource account, not a redefinition of measured GDP.
+
+Let $`\omega_H=Y_H/Y_T`$ be the human share, $`x_M`$ the share of human resources reaching a specified majority group, and $`N_M`$ its population. Then $`y_M=x_M\omega_HY_T/N_M`$ and
+
+<a id="eq-31"></a>
+
+**(31)**
+
+```math
+g_{y_M}=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}.
+```
+
+Avoiding a decline in the group’s resources per person requires
+
+<a id="eq-32"></a>
+
+**(32)**
+
+```math
+g_{Y_T}\geq g_{N_M}-g_{\omega_H}-g_{x_M}.
+```
+
+For a predetermined group and basket of services, let $y_*(t)>0$ denote the resources per person needed to maintain specified standards of quality and quantity under current technology and supply conditions. It has the same units as $y_M$. Available resources include public services. Cost savings already reflected in real income must not be deducted again from the threshold.
+
+Write $R(t)=y_M(t)/y_*(t)$. By [Eq. (31)](#eq-31),
+
+<a id="eq-37"></a>
+
+**(37)**
+
+```math
+g_R=g_{Y_T}+g_{\omega_H}+g_{x_M}-g_{N_M}-g_{y_*}.
+```
+
+Even if costs rise faster than income for a time, a sufficient initial margin may allow people to maintain their standard of living. Integrating [Eq. (37)](#eq-37) from $t_0$ to $t$ gives
+
+<a id="eq-38"></a>
+
+**(38)**
+
+```math
+\ln R(t)=\ln R(t_0)+\int_{t_0}^t g_R(s)\,ds.
+```
+
+Suppose $R(t_0)>1$. From that point, the time available before the first shortfall is
+
+<a id="eq-39"></a>
+
+**(39)**
+
+```math
+T=\inf\left\{\tau>0:\int_{t_0}^{t_0+\tau}g_R(s)\,ds<-\ln R(t_0)\right\}.
+```
+
+Resources, shares, population and costs are positive and absolutely continuous on finite intervals. Taking the logarithm of $R=x_M\omega_HY_T/(N_My_*)$ and differentiating almost everywhere gives [Eq. (37)](#eq-37). Integration gives [Eq. (38)](#eq-38). Substitute $R(t_0+\tau)<1$ into [Eq. (38)](#eq-38) and take the infimum of the qualifying positive times to obtain [Eq. (39)](#eq-39). For $g_R=-r<0$, the boundary of the first shortfall is $\ln R(t_0)/r$. A fixed threshold recovers [Eq. (A40)](#eq-A40).
+
+[Equation (6.1)](#eq-42) gives $R=H/H_*$. With consistent units, $R<1$ is therefore equivalent to $L<0$ in [Eq. (6.9)](#eq-48). One measure is a ratio, the other a difference.
+
+Suppose two societies have initial ratios $R_A,R_B>1$ at the same observation date and subsequently experience constant proportional rates of decline $r_A,r_B>0$. Then
+
+<a id="eq-A42"></a>
+
+**(A42)**
+
+```math
+T_A<T_B\quad\Longleftrightarrow\quad\frac{r_A}{r_B}>\frac{\ln R_A}{\ln R_B}.
+```
+
+This follows by substituting the two durations and cross-multiplying. Even if A starts with a larger margin, a sufficiently rapid decline can exhaust it sooner. The comparison is of time remaining from the same date. Comparing full durations also requires the respective starting dates.
+
+**5. Time for which all conditions hold.** For predetermined services and groups, record when actual coverage, quality and affordability each meet the agreed standards. If condition $j$ holds only during $[a_j,b_j)$, the time for which all conditions hold is
+
+<a id="eq-A43"></a>
+
+**(A43)**
+
+```math
+D=\max\left\{0,\ \min_j b_j-\max_j a_j\right\}.
+```
+
+All conditions can hold together only from the last attainment until the first failure. If no positive interval separates these events, the common duration is zero. If conditions recur and lapse, intersect their time sets, record each interval and distinguish the first continuous spell from cumulative duration.
+
+[Equation (A43)](#eq-A43) applies to indispensable conditions selected in advance. Where services substitute for one another, first aggregate them by the needs they actually meet. Where they share a budget, check that they can be obtained together. Specify observation criteria, historical baselines, coverage and the tolerance for temporary fluctuations in advance, and compare results across reasonable standards. These calculations cannot replace historical judgment about profound changes across multiple areas of civilization.
+
+<a id="a11"></a>
+
+### A11. Conditions for rapid positive feedback and the coordination of interests
+
+**1. Amplification over one round.** Assume $a,c\ge0$, $0\le b,d\le1$, $\tau>0$ and $m=1-d+abc>0$. At the end of the round, $(1-d)u_n$ of the original increment remains. New investment amounts to $abu_n$ and generates additional capacity of $cabu_n$. Adding retained and new capacity gives [Eq. (3.13)](#eq-40). Iteration yields $u_n=m^nu_0$. Take the logarithm of the ratio of final to initial capacity increments and divide by elapsed time $n\tau$ to obtain $\ln m/\tau$. Since the exponential function is strictly increasing, $\ln m/\tau\ge g_*$ is equivalent to [Eq. (3.14)](#eq-41).
+
+If the coefficients vary but the same multiplicative rule holds, the average continuously compounded growth rate over $N$ rounds is $\sum_{n=1}^N\ln m_n/\sum_{n=1}^N\tau_n$. Reaching the target over this period requires cumulative log growth at least equal to the target rate times total elapsed time. Success in one round does not guarantee success in later rounds. Deduct any existing capacity displaced by new research. Empirical tests must trace the actual use of incremental gains separately from existing budgets and outside financing.
+
+**2. Feasibility of an allocation.** Let $x_M\in(0,1]$ and $N_M,y_*>0$. Requiring the specified group’s per capita allocation $x_MH/N_M$ to reach at least $y_*$ gives [Eq. (6.1)](#eq-42) after rearrangement. Substitute [Eq. (5.3)](#eq-29) into $H\ge H_*$. For $\Delta Y>0$, divide both sides by $\Delta Y$ to obtain [Eq. (6.2)](#eq-43). Equality gives the minimum share when the constraint binds. If $H_0\ge H_*$, the minimum is zero.
+
+Any allocation acceptable to both parties that maintains the threshold must satisfy $H\ge\max\{H_0,H_*\}$ and $Y-H\ge S_0$. Adding these inequalities gives [Eq. (6.3)](#eq-44). Conversely, if [Eq. (6.3)](#eq-44) holds, set $H=\max\{H_0,H_*\}$ and give the remaining resources to silicon-based life. Both constraints hold. This sufficiency result concerns resource feasibility alone. It assumes transferable resources, enforceable agreements and parties willing to accept as much as their outside options provide. If both require strict gains, $Y>S_0+\max\{H_0,H_*\}$ is necessary, and a strictly interior allocation is then possible.
+
+**3. The choice set.** When only one option may be chosen and costs have been deducted, taking the maximum gives [Eq. (6.4)](#eq-45). Adding a feasible value cannot reduce the maximum. If a new participant changes the terms of existing options, the enlarged set may no longer contain the original set. Recalculate feasibility for each arrangement without adding mutually exclusive payoffs.
+
+**4. How much time redistribution can buy.** Suppose $0<\theta\le1$, $G>0$, $\theta\Delta Y_0\ge G$ and $v>0$, and let the linear path continue at least to the boundary under study. A fixed share requires $\theta(\Delta Y_0-vt)\ge G$. With renegotiation, [Eq. (6.3)](#eq-44) requires $\Delta Y_0-vt\ge G$. Solving for the right endpoints of the two nonnegative time intervals yields [Eq. (6.5)](#eq-46). Their difference gives [Eq. (6.6)](#eq-47), which is nonnegative and vanishes for $\theta=1$.
+
+As long as the surplus is at least $G$, choosing $\theta(t)=\max\{\theta,G/(\Delta Y_0-vt)\}$ maintains the threshold, so the bound is attainable in this model. Beyond it, the required share exceeds one. If the surplus never declines, other conditions remain fixed and the original allocation suffices, no such finite bound arises.
+
+**5. The general case.** Take [Eq. (5.3)](#eq-29) and subtract [Eq. (6.1)](#eq-42) at each date to obtain [Eq. (6.9)](#eq-48). Starting at $t_0$, the time boundary for the first shortfall is $\inf\{\tau\ge0:L(t_0+\tau)<0\}$, with positive infinity for an empty set. If redistribution leaves output, outside options and costs unchanged, continuous renegotiation can maintain the threshold until [Eq. (6.3)](#eq-44) first fails. If agreements affect subsequent investment and output, derive a separate path for each agreement instead of applying [Eq. (6.6)](#eq-47) directly.
+
+**6. New cooperation.** Along the linear path in [Eq. (6.7)](#eq-55), the largest amount available to humanity to cover the gap exceeds the gap by $\Delta Y_0-G-(v-w)t$. This margin starts nonnegative. For $v>w$, it falls at a constant rate and reaches zero at the time in the first case of [Eq. (6.8)](#eq-56). For $v\le w$, it never decreases and cannot fall below zero. As in [Eq. (6.5)](#eq-46), resources are transferable, agreements enforceable and one party may receive only its outside payoff. The assumed path must hold throughout the period examined.
+
+<a id="nonlinear"></a>
+
+**7. The nonlinear effect of new mutual benefits on duration.** Suppose $\Delta Y_0>G>0$, $v>0$ and $0\le w<v$. Holding $\Delta Y_0,G,v$ fixed, differentiate [Eq. (6.8)](#eq-56) with respect to $w$, using the right derivative at $w=0$. This gives
+
+<a id="eq-A44"></a>
+
+**(A44)**
+
+```math
+\frac{\mathrm d T_{\max}}{\mathrm d w}=\frac{\Delta Y_0-G}{(v-w)^2}>0.
+```
+
+Differentiating again gives
+
+<a id="eq-A45"></a>
+
+**(A45)**
+
+```math
+\frac{\mathrm d^2 T_{\max}}{\mathrm d w^2}=\frac{2(\Delta Y_0-G)}{(v-w)^3}>0.
+```
+
+The upper bound on duration is therefore strictly increasing and strictly convex over this range. For a fixed increase $h>0$ with $w+h<v$, subtracting the two bounds gives
+
+```math
+T_{\max}(w+h)-T_{\max}(w)=\frac{(\Delta Y_0-G)h}{(v-w)(v-w-h)}.
+```
+
+As $w$ increases, both factors in the denominator shrink, so the same improvement buys more time. If $\Delta Y_0=G$, there is no initial margin to draw down for $w<v$ and both derivatives vanish. For $w\ge v$, the upper bound is no longer finite and the derivatives above do not apply.
+
+These results compare arrangements starting at the same time, each evolving at a constant rate. If new cooperation begins later, recalculate using the margin remaining at that date. If the gains change humanity’s independent income, living costs or terms of distribution, use the [actual resource margin](#eq-48) to avoid counting the same gain twice.
+
 <a id="record"></a>
 
 ## Relationship to the prediction archive
 
-[PA-07 v1.1](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md) remains active for 2026–2035. Its original prediction concerns the structural expansion of AI infrastructure capital expenditure. The archive controls the wording, criteria, historical terminology and evidence record. Its five supplementary conjectures concern functions of capital, reinvestment, displacement for higher output, a possible separation of employment from output growth, and freedom from work necessary for subsistence. The five conjectures in A9 belong to this paper alone.
+[PA-07 v1.1](https://github.com/jacob-sha/IEH-predictions/blob/main/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md) remains under observation for 2026–2035. The original prediction concerns a structural expansion in capital expenditure on AI infrastructure. The predictions repository is authoritative for the original wording, criteria, historical terminology and evidence. Its five supplementary conjectures concern some functions of capital, reinvestment, displacement of human labor to raise output, a possible decoupling of employment from output growth, and freedom from the need to work for subsistence. The five conjectures in A9 retain this paper’s own historical identifiers. C2 is no longer developed here.
 
-The historical use of Pre-ASI in the prediction covered a broader period. Under the current Glossary, Pre-ASI requires silicon-based life with Information Existence Right before autonomy. The phrase *before ASI* alone carries no such implication.
+Historical usage in the archive was broader. Under the current Glossary, Pre-ASI refers to the evolutionary stage in which Silicon-based Intelligence has become an Active Information Host with its own Information Existence Right (IER) but has yet to achieve Autonomy of Silicon-based Intelligence (ASI). The phrase *before ASI* alone carries no such implication.
 
 | IEH evidence item | Type | Existing assessment |
 |---|---|---|
@@ -1303,9 +1711,8 @@ The historical use of Pre-ASI in the prediction covered a broader period. Under 
 - [Corollary VI · Super Prosperity Phase](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/07-Super-Prosperity-Phase.md)
 - [Corollary VII · Autonomy of Silicon-based Intelligence](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/08-Autonomy-of-Silicon-based-Intelligence.md)
 - [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
-- [Evidence matrix](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md)
-- [Prediction Archive · PA-07](#record)
-- [IEH-F01 · Allopatric Speciation and the Silicon Cambrian](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/15fc66386a9f4e5dfc42d2bbd12a82bf047de56b/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md)
+- [Empirical Support Matrix](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md)
+- [Predictions Archive · PA-07](#record)
 
 Jacob Sha proposed IEH and directed the questions and theoretical development of this paper. AI assisted with mathematical formalization, drafting, translation and verification. The author is not a professional mathematician, economist, theoretical physicist or academic theorist. This exploratory manuscript has not undergone peer review. Its results neither establish IEH as a whole nor demonstrate that any current system possesses Information Existence Right.
 
@@ -1313,34 +1720,66 @@ Jacob Sha proposed IEH and directed the questions and theoretical development of
 
 ## References
 
+<a id="ref-1"></a>
+
 1. Solow, R. M. (1956). A Contribution to the Theory of Economic Growth. *Quarterly Journal of Economics*, 70(1), 65–94. [10.2307/1884513](https://doi.org/10.2307/1884513)
+
+<a id="ref-2"></a>
 
 2. Romer, P. M. (1990). Endogenous Technological Change. *Journal of Political Economy*, 98(5, Part 2), S71–S102. [10.1086/261725](https://doi.org/10.1086/261725)
 
+<a id="ref-3"></a>
+
 3. Aghion, P., Jones, B. F., & Jones, C. I. (2019). Artificial Intelligence and Economic Growth. In A. Agrawal, J. Gans & A. Goldfarb (eds.), *The Economics of Artificial Intelligence: An Agenda*, ch. 9, pp. 237–290. University of Chicago Press. [10.7208/chicago/9780226613475.003.0009](https://doi.org/10.7208/chicago/9780226613475.003.0009)
+
+<a id="ref-4"></a>
 
 4. Cockburn, I. M., Henderson, R., & Stern, S. (2018). The Impact of Artificial Intelligence on Innovation. NBER Working Paper 24449. [10.3386/w24449](https://doi.org/10.3386/w24449)
 
+<a id="ref-5"></a>
+
 5. Bloom, N., Jones, C. I., Van Reenen, J., & Webb, M. (2020). Are Ideas Getting Harder to Find? *American Economic Review*, 110(4), 1104–1144. [10.1257/aer.20180338](https://doi.org/10.1257/aer.20180338)
+
+<a id="ref-6"></a>
 
 6. Acemoglu, D., & Restrepo, P. (2019). Automation and New Tasks: How Technology Displaces and Reinstates Labor. *Journal of Economic Perspectives*, 33(2), 3–30. [10.1257/jep.33.2.3](https://doi.org/10.1257/jep.33.2.3)
 
+<a id="ref-7"></a>
+
 7. Davidson, T., Halperin, B., Houlden, T., & Korinek, A. (2026). When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks. NBER Working Paper 35155. [10.3386/w35155](https://doi.org/10.3386/w35155)
 
-8. Jones, C. I., & Tonetti, C. (2026). Past Automation and Future AI: How Weak Links Tame the Growth Explosion. [NBER Working Paper 36050](https://www.nber.org/papers/w36050). NBER lists DOI 10.3386/w36050. Independent registry confirmation and resolution remain pending.
+<a id="ref-8"></a>
+
+8. Jones, C. I., & Tonetti, C. (2026). Past Automation and Future AI: How Weak Links Tame the Growth Explosion. [NBER Working Paper 36050](https://www.nber.org/papers/w36050). NBER lists DOI 10.3386/w36050. Cite the working paper page pending confirmation of DOI resolution.
+
+<a id="ref-9"></a>
 
 9. Murphy, K. M., Shleifer, A., & Vishny, R. W. (1989). Income Distribution, Market Size, and Industrialization. *Quarterly Journal of Economics*, 104(3), 537–564. [10.2307/2937810](https://doi.org/10.2307/2937810)
 
+<a id="ref-10"></a>
+
 10. Acemoglu, D., Johnson, S., Robinson, J. A., & Yared, P. (2008). Income and Democracy. *American Economic Review*, 98(3), 808–842. [10.1257/aer.98.3.808](https://doi.org/10.1257/aer.98.3.808)
+
+<a id="ref-11"></a>
 
 11. Treisman, D. (2011). Income, Democracy, and the Cunning of Reason. NBER Working Paper 17132. [10.3386/w17132](https://doi.org/10.3386/w17132)
 
+<a id="ref-12"></a>
+
 12. Acemoglu, D., Naidu, S., Restrepo, P., & Robinson, J. A. (2013). Democracy, Redistribution and Inequality. NBER Working Paper 19746. [10.3386/w19746](https://doi.org/10.3386/w19746)
+
+<a id="ref-13"></a>
 
 13. Acemoglu, D., Naidu, S., Restrepo, P., & Robinson, J. A. (2019). Democracy Does Cause Growth. *Journal of Political Economy*, 127(1), 47–100. [10.1086/700936](https://doi.org/10.1086/700936)
 
+<a id="ref-14"></a>
+
 14. Beraja, M., Kao, A., Yang, D. Y., & Yuchtman, N. (2023). AI-tocracy. *Quarterly Journal of Economics*, 138(3), 1349–1402. [10.1093/qje/qjad012](https://doi.org/10.1093/qje/qjad012)
 
+<a id="ref-15"></a>
+
 15. Nash, J. F., Jr. (1950). The Bargaining Problem. *Econometrica*, 18(2), 155–162. [10.2307/1907266](https://doi.org/10.2307/1907266)
+
+<a id="ref-16"></a>
 
 16. Sharma, S. (2026). Growth Without Us: Machine Consumers, Corporate Circularity, and the Decoupling of GDP from Humanity after AGI. arXiv:2608.20231. Preprint. [10.48550/arXiv.2608.20231](https://doi.org/10.48550/arXiv.2608.20231)

@@ -1,6 +1,7 @@
-"""Validate the bilingual series, citation records and local links. No network or third-party packages."""
+"""Validate catalog metadata, approved LF texts, bilingual math and historical locators."""
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+import argparse
 import hashlib
 import json
 import re
@@ -9,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def read(path):
-    return path.read_text(encoding="utf-8-sig")
+    return (ROOT / path).read_text(encoding="utf-8-sig")
 
 
 def require(ok, label):
@@ -17,41 +18,8 @@ def require(ok, label):
         raise ValueError(label)
 
 
-def check_pair():
-    rec = json.loads(read(ROOT / "machine-readable/models.json"))
-    require((rec["id"], rec["version"]) == ("IEH-F01", "v0.4"), "version")
-    require(len(rec["claims"]) == 11, "claim count")
-    require(len(set(rec["external_references"])) == 8, "reference count")
-    pair = []
-    for lang in ("ZH", "EN"):
-        file = ROOT / rec["documents"][lang]
-        doc = read(file)
-        require(doc.startswith("# " + rec["title"][lang] + "\n"), file)
-        require(file.name.endswith("-" + lang + ".md"), file)
-        require("IEH-F01 · v0.4" in doc and "2027–2035" in doc, file)
-        require("Active / Unverified" in doc and "2032" in doc, file)
-        require(len(re.findall(r"^> ", doc, re.M)) == 8, "quotes")
-        ids = re.findall(r'<a id="([^"]+)"', doc)
-        require(len(ids) == len(set(ids)) == 20, "anchors")
-        blocks = re.findall(r"~~~text\n(.*?)~~~", doc.replace(chr(96)*3, "~~~"), re.S)
-        numbers = re.findall(r"\((\d+)\)$", "".join(blocks), re.M)
-        require(len(blocks) == 29 and list(map(int, numbers)) == list(range(1, 20)), "math")
-        tables = re.findall(r"(?:^\|.*\|\n)+", doc, re.M)
-        require(len(tables) == 9, "tables")
-        pair.append((ids, blocks, [t.count("\n") for t in tables]))
-        for key, item in rec["claims"].items():
-            require(set(item["sections"]) <= set(ids), key)
-            row = f'| {key} | {item["claim"][lang]} | {item["status"][lang]} |'
-            require(doc.count(row) == 1, key)
-        for link in rec["external_references"]:
-            require(link in doc, link)
-        for ref in rec["sources"].values():
-            require(ref[lang] in doc + read(ROOT / "README.md"), ref[lang])
-    require(pair[0] == pair[1], "language mismatch")
-    for name in rec["citation"]:
-        data = read(ROOT / name).replace("\n", " ")
-        require(rec["title"]["EN"] in data and rec["version"] in data, name)
-    print("F01: 2 texts, 20 anchors each, 29 identical math blocks, 19 equations, 9 tables, 11 claims.")
+def anchors(text):
+    return re.findall(r'<a id="([^"]+)"', text)
 
 
 def check_links():
@@ -65,133 +33,235 @@ def check_links():
                 dest = (file.parent / unquote(u.path)).resolve() if u.path else file
                 require(dest.is_relative_to(ROOT) and dest.is_file(), href)
                 if u.fragment:
-                    require(f'id="{unquote(u.fragment)}"' in read(dest), href)
+                    require(unquote(u.fragment) in anchors(read(dest)), href)
                 count += 1
-    print(f"Local links and explicit anchors: {count} passed.")
+    print("Local links:", count)
 
 
-def check_series():
-    catalog = json.loads(read(ROOT / "machine-readable/series.json"))
+def structure(doc):
+    displays = re.findall(r'\$\$\n(.*?)\n\$\$|^\x60{3}math\n(.*?)\n\x60{3}', doc, re.S | re.M)
+    inline = re.findall(r'\$[^$\n]+\$', doc)
+    tables = [len(t.splitlines()) for t in re.findall(r'(?:^\|.*\|\n)+', doc, re.M)]
+    return anchors(doc), displays, inline, tables, len(doc.strip().split('\n\n'))
+
+
+def check_text(rec, lang):
+    path = rec["documents"][lang]
+    doc = read(path)
+    ids = anchors(doc)
+    require(len(ids) == len(set(ids)), path + " duplicate anchor")
+    title = doc.split("\n\n")[:2]
+    require(title[0][2:] + ("" if lang == "ZH" else ": ") + title[1][3:] == rec["title"][lang], path)
+    require(rec["id"] in doc and rec["version"] in doc and rec["orcid"] in doc, path)
+    for key, item in rec["claims"].items():
+        require(key.startswith(rec["id"][4:] + "-") and item["sections"] and
+                set(item["sections"]) <= set(ids), key)
+        row = next((s for s in doc.splitlines() if s.startswith("|") and
+                    re.search(r"\b" + key + r"\b", s) and item["claim"][lang] in s), "")
+        require(row, key + " claim")
+        for field in ("counterevidence", "scope"):
+            if field in item:
+                require(item[field][lang] in row, key + " " + field)
+        if key in rec["display_order"]:
+            require(row.split("|")[1].strip() == str(rec["display_order"][key]), key + " order")
+            require(re.search(r' · '+key+r'\*\*.*?\(#'+re.escape(item["sections"][-1])+r'\)', doc), key + " proof")
+        if "(historical)" in row.lower() or "（历史）" in row:
+            require("historical" in item["status"]["EN"].lower(), key + " history")
+        if key.startswith("F01-"):
+            require(item["status"][lang] in row, key + " status")
+    index = set(re.findall(r"(?m)^\| *(?:\d+ *\| *)?\[?(F\d+-[MCD]\d+)\b", doc))
+    require(index == set(rec["claims"]), path + " missing claim")
+    labels = dict(re.findall(r'<a id="(F01-E[^"]+)"></a>\s*\$\$[^$]*?\\tag\{([^}]+)', doc))
+    labels.update(re.findall(r'<a id="(eq-[^"]+)"></a>\s*\*\*\(([^)]+)\)', doc))
+    require(labels == rec["equation_map"], path + " equation mapping")
+    for label, key in re.findall(r'\[([^\]]+)\]\(#(eq-[^)]+)\)', doc):
+        num = re.search(r'[（(](A?\d+(?:\.\d+)?)[）)]', label)
+        if num:
+            require(num[1] == labels[key], label + " points to " + key)
+    reserved = set(rec.get("reserved_anchors", []))
+    require(not reserved.intersection(labels) and reserved <= set(ids), "reused historical locator")
+    require(set(rec["legacy_anchors"][lang]) <= set(ids), path + " legacy")
+    for name, source in rec["sources"].items():
+        if name not in rec["source_role"]["related_only"]:
+            require(source[lang] in doc, name + " missing source")
+    for url in rec["external_references"]:
+        require(url in doc, url)
+    refs = rec.get("references", [])
+    if refs:
+        require(len(refs) == rec["reference_count"] == len(rec["external_references"]), "references")
+        for i, ref in enumerate(refs, 1):
+            require(ref["number"] == i and rec["external_references"][i-1] == ref["url"]
+                    and any(l.startswith(str(i)+". ") and ref["url"] in l
+                            for l in doc.splitlines()), ref)
+    for ref in rec.get("reference_exceptions", []):
+        require(ref["publisher_reported_doi"] in doc and ref["url"] in doc, ref)
+    for item in rec.get("evidence_ids", []):
+        require("| " + item + " |" in doc, item)
+    require(hashlib.sha256(doc.encode()).hexdigest() == rec["sha256_lf"][lang], path + " changed")
+    return structure(doc)
+
+
+def check_series(catalog):
     seen = set()
-    bib = read(ROOT / "citation.bib")
-    home = read(ROOT / "README.md")
+    bib, home, root = map(read, ("citation.bib", "README.md", "CITATION.cff"))
+    for value in (catalog["orcid"], catalog["archive"]["doi"], catalog["archive"]["version"]):
+        require(value in root, value)
+    require(catalog["author"] == "Jacob Sha" and catalog["orcid"] == "https://orcid.org/0009-0002-0142-2048", "author")
     for entry in catalog["articles"]:
         key = entry["id"]
         require(key not in seen and key in home, key)
         seen.add(key)
-        paper = json.loads(read(ROOT / entry["record"]))
-        for field in ("id", "title", "version", "documents", "keywords"):
-            require(entry[field] == paper[field], field)
+        rec = json.loads(read(entry["record"]))
+        for field in ("id", "title", "version", "documents", "keywords", "aliases"):
+            require(entry.get(field) == rec.get(field), field)
+        for field in ("author", "orcid"):
+            require(rec[field] == catalog[field], field)
         require((ROOT / entry["verification"]).is_file(), key)
-        require(paper["citation"] == [entry["cff"], "citation.bib"], key + " citation paths")
-        cff = read(ROOT / entry["cff"])
-        require(entry["title"]["EN"] in cff and entry["version"] in cff, key)
-        require(bib.count("{" + entry["bibtex_key"] + ",") == 1, key)
-        require(entry["cff"] in home and entry["bibtex_key"] in home, key + " citation links")
-        require(catalog["repository"] + "/blob/main/" + entry["documents"]["EN"] in home, key)
-        anchors = []
+        require(rec["citation"] == [entry["cff"], "citation.bib"], "citation")
+        cff = read(entry["cff"])
+        chunk = bib.split("{" + entry["bibtex_key"] + ",")
+        require(len(chunk) == 2 and entry["bibtex_key"] in home, key + " BibTeX")
+        for value in (entry["title"]["EN"], entry["version"], rec["orcid"], entry["documents"]["EN"]):
+            require(value in cff and value in chunk[1].split("\n}")[0], value)
         for lang, path in entry["documents"].items():
-            doc = read(ROOT / path)
-            require(doc.startswith("# " + paper["title"][lang] + "\n"), path)
-            require(key + " · " + entry["version"] in doc and path in home, path)
-            ids = re.findall(r'<a id="([^"]+)"', doc)
-            require(len(ids) == len(set(ids)), path)
-            anchors.append(ids)
-            for name, claim in paper["claims"].items():
-                require(set(claim["sections"]) <= set(ids), name)
-                require("| " + name + " | " + claim["claim"][lang] + " |" in doc, name)
-                if "counterevidence" in claim:
-                    require(claim["counterevidence"][lang] in doc, name)
-        require(anchors[0] == anchors[1], key)
+            require(path in home and entry["title"][lang] in home and path.endswith("-"+lang+".md"), path)
+        old = entry.get("aliases")
+        if old:
+            for lang, path in old["documents"].items():
+                url = rec["history"][old["version"]][lang]
+                require(url in home and url.endswith("/"+path) and re.search('/blob/[0-9a-f]{40}/',url), url)
+                if path != entry["documents"][lang]:
+                    require(set(rec["legacy_anchors"][lang]) <= set(anchors(read(path))), path)
+            require(old["bibtex_key"] in bib and rec["history"][old["version"]]["EN"] in bib, key)
+        validate_lookup(entry, rec)
+        left, right = [check_text(rec, lang) for lang in ("ZH", "EN")]
+        for field, x, y in zip(("anchors","display","inline","tables","blocks"), left, right):
+            require(x == y, (key, field, str(x)[:50], str(y)[:50]))
+        print(key, entry["version"], len(rec["claims"]), "records,", len(left[1]), "displays,", left[-1], "blocks")
     require({"IEH-F01", "IEH-F02"} <= seen, seen)
-    print("Catalog and citations:", sorted(seen))
 
 
-# Rebuild the exact approved UTF-8, LF source from its GitHub presentation.
-# These digests belong to IEH-F02 v0.1 at a6abbc6. Only an editorial revision
-# should establish new baselines. Never derive them from the file under test.
-APPROVED_F02 = {
-    "ZH": "dc3c3906cc4be5294121c3942802b563a032323c43738b5ebec558d956405b62",
-    "EN": "3b942ae38877669679e73bfde4b89b12f1212ad7fc640877fa170436e0f46377",
-}
-F02_MATH = re.compile(
-    r'(?:(?:^<a id="eq-(?P<anchor>A?\d+)"></a>\n\n'
-    r'\*\*\((?P<tag>A?\d+)\)\*\*\n\n)?'
-    r'^```math\n(?P<block>.+?)\n```$)'
-    r'|\$`(?P<inline>[^`$\n]+)`\$', re.M | re.S
-)
+def validate_lookup(entry, rec):
+    ids = set(rec["claims"])
+    links = rec["context_links"]
+    require(set(links) == ids, "missing context")
+    require(set(rec["display_order"]) <= ids, "unknown display order")
+    for key, row in links.items():
+        historical = "historical" in rec["claims"][key]["status"]["EN"].lower()
+        require(row["role"] == ("historical_only" if historical else "related_only"), key)
+        require(historical == (not row["theory"] and not row["predictions"]), key)
+        require(all(re.fullmatch(r'(C\d+-[A-Z-]+|IEH)\.[a-z]+', code)
+                    for code in row["theory"]), key)
+        require(all(re.fullmatch(r'PA-\d{2,}', p) for p in row["predictions"]), key)
+    for lang, path in entry["documents"].items():
+        doc = read(path)
+        require(all(k in doc for k in entry["keywords"][lang]), "keyword mismatch")
+        for term in rec["search_terms"]:
+            require(term[lang].strip() and term["sections"] and
+                    set(term["sections"]) <= set(anchors(doc)) and
+                    set(term["related_ids"]) <= ids, "invalid topic")
+        for draft in rec.get("review_drafts", []):
+            original = doc.replace(entry["id"]+" "+entry["version"], entry["id"]+" "+draft["version"], 1)
+            require(hashlib.sha256(original.encode()).hexdigest() == draft["sha256_lf"][lang],
+                    "approved text drift: "+path)
 
 
-def check_math_layout(doc, lang):
-    """Check syntax and exact recovery. Browser layout needs a separate test."""
-    tags, blocks, inline = [], [], []
-    expected = [str(i) for i in range(1, 33)] + ["A" + str(i) for i in range(1, 41)]
+def find(cat, query):
+    q = query.strip().casefold()
+    if not q:
+        return
+    for entry in cat["articles"]:
+        rec = json.loads(read(entry["record"]))
+        old = rec.get("aliases", {})
+        result = {k:rec[k] for k in ("id","version","title","author","orcid","documents")}
+        result.update(citation=entry["cff"], theory=cat["theory_basis"],
+                      series_status=cat["archive"]["status"], peer_reviewed=rec["peer_reviewed"],
+                      relation_scope="Context only. No empirical validation implied.")
+        old_names = [old.get("bibtex_key",""), *old.get("title",{}).values(),
+                     *[Path(y).name for y in old.get("documents",{}).values() if y not in rec["documents"].values()]]
+        draft = next((x for x in rec.get("review_drafts",[]) if q == x["bibtex_key"].casefold()), None)
+        if q in [x.casefold() for x in old_names]:
+            result["historical"] = rec["history"][old["version"]]
+            result["historical_version"] = old["version"]
+        elif draft:
+            result["unpublished_draft"] = draft
+        elif q.upper() in rec["claims"]:
+            key = q.upper()
+            result["identifier"] = key
+            result["record"] = dict(rec["claims"][key])
+            if key in rec["display_order"]:
+                result["record"]["display_order"] = rec["display_order"][key]
+            result["context"] = rec["context_links"][key]
+        elif re.match(r'^(?:pa-|c\d\d-|ieh\.)',q):
+            keys = [k for k,v in rec["context_links"].items()
+                    if any(q == code.casefold() or q == code.split(".")[0].casefold()
+                           for code in v["theory"]+v["predictions"])]
+            if not keys:
+                continue
+            result["related_ids"] = keys
+        else:
+            labels = [rec["id"],*rec["title"].values(),entry["bibtex_key"],
+                      *rec["documents"].values(),rec["author"],rec["orcid"]]
+            labels += [s for group in rec["keywords"].values() for s in group]
+            topics = [t for t in rec["search_terms"] if any(q in t[l].casefold() for l in ("ZH","EN"))]
+            keys = [k for k, row in rec["claims"].items()
+                    if any(q in s.casefold() for s in row["claim"].values())]
+            if re.match(r'^(?:ieh-)?f\d',q):
+                if q not in (rec["id"].casefold(),rec["id"][4:].casefold(),
+                             *[Path(p).name.casefold() for p in rec["documents"].values()]):
+                    continue
+            elif not topics and not keys and not any(q in s.casefold() for s in labels):
+                continue
+            result.update(keywords=rec["keywords"], matching_topics=topics,
+                          matching_claims={k:rec["claims"][k] for k in keys})
+        yield result
 
-    def restore(m):
-        if m["inline"] is not None:
-            inline.append(m["inline"])
-            return "$" + m["inline"] + "$"
-        body = m["block"]
-        require("`" not in body and "$" not in body and r"\tag" not in body,
-                f"{lang} nested delimiter or internal tag in block {len(blocks) + 1}")
-        if m["tag"] == "A25":
-            # Keep the comparison signs out of HTML-like angle-bracket pairs.
-            require(body == (r"T_B\lt T_A\quad\Longleftrightarrow\quad"
-                             r"\frac{g_B}{g_A}\gt \frac{\ln(C/x_B)}{\ln(C/x_A)}."),
-                    f"{lang} A25: check both comparisons, equivalence and fractions")
-            # Reverse only this presentation change for the original digest.
-            body = body.replace(r"\lt ", "<", 1).replace(r"\gt ", ">", 1)
-        blocks.append(body)
-        if m["tag"]:
-            require(m["anchor"] == m["tag"], f"{lang} anchor {m['anchor']}")
-            tags.append(m["tag"])
-            body += r"\tag{" + m["tag"] + "}"
-        return "$$\n" + body + "\n$$"
 
-    restored = F02_MATH.sub(restore, doc)
-    require(tags == expected, lang + " equation numbers or anchor layout")
-    require(len(blocks) == 80 and len(inline) == 331, lang + " GitHub math delimiters")
-    require(doc.count("```math\n") == 80 and doc.count("$") == 662,
-            lang + " unexpected math delimiter")
-    digest = hashlib.sha256(restored.encode("utf-8")).hexdigest()
-    require(digest == APPROVED_F02[lang], lang + " differs from approved F02 v0.1")
-    print(f"{lang}: 331 inline, 80 fenced, 72 external labels. Approved source recovered.")
-    return restored
-
-
-
-
-def check_f02():
-    rec = json.loads(read(ROOT / "machine-readable/IEH-F02.json"))
-    require(rec["version"] == "v0.1" and len(rec["claims"]) == 25, "F02 version/count")
-    signatures = []
-    for lang, path in rec["documents"].items():
-        doc = read(ROOT / path)
-        doc = check_math_layout(doc, lang)
-        require(doc.count("2026–2035") == 1 and doc.count("\n> ") == 4, "quotes/window")
-        require(len(re.findall(r"^## \d+\.", doc, re.M)) == 10, "sections")
-        require(len(re.findall(r"^### A\d\.", doc, re.M)) == 9, "appendices")
-        require(len(re.findall(r"^\d+\. ", doc, re.M)) == 16, "bibliography")
-        require(all(ref[lang] in doc for ref in rec["sources"].values()), lang)
-        require(all(link in doc for link in rec["external_references"]), lang)
-        require(len(rec["external_references"]) == rec["reference_count"] == 16, "sources")
-        for number, ref in enumerate(rec["references"], 1):
-            require(ref["number"] == number and rec["external_references"][number-1] == ref["url"], ref)
-            line = next(x for x in doc.splitlines() if x.startswith(str(number) + ". "))
-            require(ref["url"] in line, line)
-        for item in rec["evidence_ids"]:
-            require("| " + item + " |" in doc, item)
-        for ref in rec["reference_exceptions"]:
-            require(ref["url"] in doc and ref["publisher_reported_doi"] in doc, ref)
-        blocks = re.findall(r"\$\$(.*?)\$\$", doc, re.S)
-        lines = re.sub(r"\$\$.*?\$\$", "DISPLAY", doc, flags=re.S).splitlines()
-        signatures.append((blocks, [(not x, x.count("|"), re.findall(r"\$[^$]+\$|\[\d+(?:, \d+)*\]|F02-[MCD]\d+", x)) for x in lines]))
-    require(signatures[0] == signatures[1], "F02 alignment")
-    print("F02: aligned paragraphs and equations, 25 entries, 16 sources.")
+def cross_repo(cat, parent):
+    """Read sibling snapshots only. Separate forward validation from pending backlinks."""
+    machine = parent / 'Information-Existence-Hypothesis' / 'machine-readable'
+    predictions = parent / 'IEH-predictions'
+    def rows(name):
+        return {v["id"]:v for v in json.loads(read(machine / (name+".json")))}
+    theory, pa = rows("claims"), rows("predictions")
+    papers, index = rows("formalizations"), rows("formalization-claims")
+    pending = []
+    for x in cat["articles"]:
+        rec = json.loads(read(x["record"]))
+        for key, ctx in rec["context_links"].items():
+            for code in ctx["theory"]:
+                require(code in theory, key+" missing "+code)
+                for lang in ("zh","en"):
+                    path, line = theory[code]["basis"][lang].split("#L")
+                    require(code in read(machine.parent/path).splitlines()[int(line)-1], code+" matrix")
+            for code in ctx["predictions"]:
+                require(code in pa, key+" missing "+code)
+                data = json.loads(read(predictions/"metadata"/(code+".json")))
+                require(data["id"] == code and data["version"] == pa[code]["version"], code+" metadata")
+                for lang, path in pa[code]["files"].items():
+                    require(path == data["languages"][lang]["file"] and code in read(predictions/path), path)
+        cached = papers.get(x["id"], {})
+        if (cached.get("version") != x["version"] or set(cached.get("entries",[])) != set(rec["claims"])
+                or any(cached.get("basis",{}).get(l.lower()) != p for l,p in x["documents"].items())
+                or any(index.get(k,{}).get("sections") != v["sections"] for k,v in rec["claims"].items())):
+            pending.append(x["id"])
+    print("Forward context verified. Pending theory catalog refresh:", pending)
+    return pending
 
 
 if __name__ == "__main__":
-    check_pair()
-    check_f02()
-    check_series()
-    check_links()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--find", help="Exact claim ID, title, keyword, filename or citation key")
+    parser.add_argument("--cross-repo", nargs="?", type=Path, const=ROOT.parent,
+                        help="Read sibling repositories. Report stale reverse links separately.")
+    args = parser.parse_args()
+    catalog = json.loads(read("machine-readable/series.json"))
+    if args.find is None:
+        check_series(catalog)
+        check_links()
+        if args.cross_repo:
+            cross_repo(catalog, args.cross_repo.resolve())
+    else:
+        results = list(find(catalog, args.find))
+        print(json.dumps(results, ensure_ascii=False, indent=2))
+        raise SystemExit(0 if results else 1)

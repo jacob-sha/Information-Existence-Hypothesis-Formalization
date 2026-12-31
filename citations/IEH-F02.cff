@@ -1,23 +1,27 @@
 cff-version: 1.2.0
 message: Please cite this paper by version and section.
-title: 'Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase'
+title: 'Silicon-based Intelligence and Economic Growth: A Mathematical Analysis of How the Super Prosperity Phase Could Arise, Under What Conditions, and for How Long'
 authors: &id001
 - family-names: Sha
   given-names: Jacob
   orcid: "https://orcid.org/0009-0002-0142-2048"
-version: v0.1
+version: v1.0
 url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md
 keywords:
+- Information Existence Hypothesis (IEH)
 - Silicon-based Intelligence
-- Super Prosperity Phase
-- Information Existence Right
-- Autonomy of Silicon-based Intelligence
-- Economic growth
-- Political institutions
+- economic growth
+- capital accumulation
+- technological progress
+- Super Prosperity Phase (SPP)
+- institutions governing wealth distribution
+- coordination of interests
+- Information Existence Right (IER)
+- Autonomy of Silicon-based Intelligence (ASI)
 preferred-citation:
   type: unpublished
-  title: 'Silicon-based Intelligence and Economic Growth: A Mathematical Derivation of the Super Prosperity Phase'
+  title: 'Silicon-based Intelligence and Economic Growth: A Mathematical Analysis of How the Super Prosperity Phase Could Arise, Under What Conditions, and for How Long'
   authors: *id001
-  version: v0.1
+  version: v1.0
   url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md
-  notes: IEH-F02. 硅基智慧与经济增长——超级繁荣期的数学推导. AI-assisted exploratory manuscript, not peer reviewed.
+  notes: IEH-F02. 硅基智慧与经济增长——超级繁荣期形成机制、实现条件及持续时间的数学推演. AI-assisted exploratory manuscript, not peer reviewed.

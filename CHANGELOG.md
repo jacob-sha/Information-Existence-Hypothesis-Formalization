@@ -1,5 +1,17 @@
 # 版本记录 · Version history
 
+## IEH-F01 / IEH-F02 v1.0 · 待发布 / Unpublished
+
+两篇研究稿分别由 v0.5、v0.2 定为 v1.0，系列仍为 v1.0。保留审定稿校验值和历史引用。扩展双语检索及跨仓关联，不改变正文、判据或证据等级。
+
+Both papers now carry v1.0. The series retains v1.0. Approved draft digests and earlier citations remain available. New search terms and contextual links do not change research results.
+
+## v1.0 出版前修订 · Prepublication revisions
+
+- IEH-F01 v0.5 更新题名及路径，保留旧入口和 v0.4 引用。正文顺序与稳定命题编号分别登记。New title and paths, with legacy navigation and independent display numbering.
+- IEH-F02 v0.2 保留 M1–M14，补充反馈、分配和持续时间的推导。C2 转入历史索引。The A9 concordance preserves earlier equation locators. C2 is historical.
+- 系列仍为 v1.0，以下为准备阶段原记录。The earlier preparation record follows. No new release or DOI.
+
 ## 系列 / Series v1.0 · 2026-12-31
 
 首份双语合集收录 F01 v0.4 与 F02 v0.1，保留 F01 v0.3 供回溯。合集编号不改变单篇版本。

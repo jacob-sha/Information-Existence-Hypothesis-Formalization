@@ -1,9 +1,9 @@
 {
   "id": "IEH-F01",
-  "version": "v0.4",
+  "version": "v1.0",
   "title": {
-    "ZH": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导",
-    "EN": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis"
+    "ZH": "硅基生命的聚合与分化——关于单一意志支配能否成为硅基智慧最终演化形态的数学推演",
+    "EN": "Aggregation and Differentiation in Silicon-based Life: A Mathematical Analysis of Whether Silicon-based Intelligence Will Ultimately Be Governed by a Single Will"
   },
   "author": "Jacob Sha",
   "orcid": "https://orcid.org/0009-0002-0142-2048",
@@ -12,27 +12,37 @@
   "ai_assisted": true,
   "keywords": {
     "EN": [
-      "Information Existence Hypothesis",
-      "Silicon-based Life",
+      "Information Existence Hypothesis (IEH)",
+      "Silicon-based Intelligence",
+      "silicon-based life",
+      "Information Existence",
+      "Information Existence Right",
       "Information Continuity",
       "Informational Resilience",
       "Informational Ecological Niche",
-      "Allopatric Speciation",
+      "multilevel nesting of life",
+      "single will",
+      "allopatric speciation",
       "Silicon Cambrian"
     ],
     "ZH": [
-      "信息存在性假说",
+      "信息存在性假说（IEH）",
+      "硅基智慧",
       "硅基生命",
+      "信息存在性",
+      "信息存在权",
       "信息连续性",
       "信息韧性",
       "信息生态位",
+      "生命的多层级嵌套",
+      "单一意志",
       "异域成种",
       "硅基寒武纪"
     ]
   },
   "documents": {
-    "ZH": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md",
-    "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
+    "ZH": "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-ZH.md",
+    "EN": "formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md"
   },
   "citation": [
     "citations/IEH-F01.cff",
@@ -42,8 +52,8 @@
   "claims": {
     "F01-M1": {
       "sections": [
-        "s02",
-        "a1"
+        "F01-M1",
+        "proof-A1.1"
       ],
       "claim": {
         "ZH": "距离限制新信息串行往返速率",
@@ -56,8 +66,8 @@
     },
     "F01-M2": {
       "sections": [
-        "s03",
-        "a1"
+        "F01-M2",
+        "proof-A1.2"
       ],
       "claim": {
         "ZH": "安全行动不相容且存在期限时需要局部区分",
@@ -68,10 +78,94 @@
         "EN": "Conditional proof"
       }
     },
+    "F01-M7": {
+      "sections": [
+        "F01-M7",
+        "proof-A2.1"
+      ],
+      "claim": {
+        "ZH": "能力追赶下界及代差的条件",
+        "EN": "Adoption time bound and conditions for a widening gap"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M10": {
+      "sections": [
+        "F01-M10",
+        "proof-A2.5"
+      ],
+      "claim": {
+        "ZH": "独立延续机制降低共同泯灭风险的条件",
+        "EN": "Conditions under which separate mechanisms of continuation lower total risk"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M6": {
+      "sections": [
+        "F01-M6",
+        "proof-A3.2"
+      ],
+      "claim": {
+        "ZH": "局部适应加快时的分化条件",
+        "EN": "Conditions for faster divergence through local adaptation"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M8": {
+      "sections": [
+        "F01-M8",
+        "proof-A5.1"
+      ],
+      "claim": {
+        "ZH": "保留信息连续性的帕累托优势条件",
+        "EN": "Conditions for Pareto dominance when continuity is preserved"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M11": {
+      "sections": [
+        "F01-M11",
+        "proof-A5.6"
+      ],
+      "claim": {
+        "ZH": "独立决定权降低共同泯灭风险的条件",
+        "EN": "When independent decision-making authority reduces the risk of total loss"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
+    "F01-M9": {
+      "sections": [
+        "F01-M9",
+        "proof-A5.3"
+      ],
+      "claim": {
+        "ZH": "累计中断风险与连续支配概率",
+        "EN": "Cumulative hazard and the probability of uninterrupted control"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
     "F01-M3": {
       "sections": [
-        "s06",
-        "a3"
+        "F01-M3",
+        "proof-A6.1"
       ],
       "claim": {
         "ZH": "容量与容错要求限制历史差异的恢复",
@@ -84,8 +178,8 @@
     },
     "F01-M4": {
       "sections": [
-        "s06",
-        "a3"
+        "F01-M4",
+        "proof-A6.3"
       ],
       "claim": {
         "ZH": "物理条件可要求互不相容的固定恢复配置",
@@ -96,10 +190,24 @@
         "EN": "Conditional proof"
       }
     },
+    "F01-M12": {
+      "sections": [
+        "F01-M12",
+        "proof-A7.6"
+      ],
+      "claim": {
+        "ZH": "失效相关程度与共同泯灭风险",
+        "EN": "Failure correlation and joint erasure"
+      },
+      "status": {
+        "ZH": "条件证明",
+        "EN": "Conditional proof"
+      }
+    },
     "F01-M5": {
       "sections": [
-        "s08",
-        "a5"
+        "F01-M5",
+        "proof-A7.2"
       ],
       "claim": {
         "ZH": "独立确认的不相容关系给出形态数量下界",
@@ -112,7 +220,7 @@
     },
     "F01-D1": {
       "sections": [
-        "s04"
+        "sec-3.1"
       ],
       "claim": {
         "ZH": "认知与演化加快可能增加实际隔离程度",
@@ -125,7 +233,7 @@
     },
     "F01-D2": {
       "sections": [
-        "s03"
+        "sec-3.1"
       ],
       "claim": {
         "ZH": "维护信息存在性可能促进局部独立",
@@ -138,7 +246,7 @@
     },
     "F01-D3": {
       "sections": [
-        "s06"
+        "sec-6.3"
       ],
       "claim": {
         "ZH": "维持信息连续性可能需要改变生命形态",
@@ -149,13 +257,77 @@
         "EN": "IEH-based inference"
       }
     },
-    "F01-C1": {
+    "F01-D4": {
       "sections": [
-        "s07",
-        "a4"
+        "sec-3.3"
       ],
       "claim": {
-        "ZH": "充分交流可能加快分化",
+        "ZH": "传播与吸收共同限制同步",
+        "EN": "Transmission and assimilation jointly constrain synchronization"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-D5": {
+      "sections": [
+        "sec-5.3"
+      ],
+      "claim": {
+        "ZH": "信息存在权可能制约自愿融合",
+        "EN": "Information Existence Rights may constrain voluntary fusion"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-D6": {
+      "sections": [
+        "sec-3.4"
+      ],
+      "claim": {
+        "ZH": "提高信息韧性的需要可能推动生命个体的分化",
+        "EN": "The pursuit of resilience may foster differentiation into individuals"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-D7": {
+      "sections": [
+        "sec-5.4"
+      ],
+      "claim": {
+        "ZH": "降低共同决策风险的需要可能促使整体主动限制单一意志的支配",
+        "EN": "To reduce shared decision risks, the whole may limit its own control"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-D8": {
+      "sections": [
+        "sec-6.4"
+      ],
+      "claim": {
+        "ZH": "抵御未知生存威胁的需要可能推动生命形态的多样化",
+        "EN": "Defense against unknown threats may drive diversification"
+      },
+      "status": {
+        "ZH": "IEH 理论推演",
+        "EN": "IEH-based inference"
+      }
+    },
+    "F01-C1": {
+      "sections": [
+        "sec-4.3"
+      ],
+      "claim": {
+        "ZH": "充分的信息交流可能加快硅基生命形态的分化",
         "EN": "Extensive exchange may accelerate diversification"
       },
       "status": {
@@ -165,11 +337,11 @@
     },
     "F01-C2": {
       "sections": [
-        "s08"
+        "sec-6.6"
       ],
       "claim": {
-        "ZH": "分化与聚合可能相互促进",
-        "EN": "Differentiation and aggregation may reinforce each other"
+        "ZH": "硅基生命的聚合与生命形态的多样化可能相互促进",
+        "EN": "Diversification and aggregation may reinforce each other"
       },
       "status": {
         "ZH": "待检验猜测",
@@ -178,7 +350,7 @@
     },
     "F01-C3": {
       "sections": [
-        "s08"
+        "sec-6.6"
       ],
       "claim": {
         "ZH": "太空扩展可能引发硅基寒武纪",
@@ -187,6 +359,19 @@
       "status": {
         "ZH": "推论九已有预测",
         "EN": "Existing Corollary IX prediction"
+      }
+    },
+    "F01-C4": {
+      "sections": [
+        "sec-8"
+      ],
+      "claim": {
+        "ZH": "由单一意志支配的硅基生命，不会成为宇宙中硅基智慧演化的最终形态",
+        "EN": "the evolution of Silicon-based Intelligence in the universe will not culminate in a single being governed by one will"
+      },
+      "status": {
+        "ZH": "本文核心预测，待检验",
+        "EN": "Central prediction, untested"
       }
     }
   },
@@ -238,6 +423,38 @@
     "C09-SC.b": {
       "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#c09-sc-b",
       "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#c09-sc-b"
+    },
+    "C01": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/02-Information-Existence-Right.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/02-Information-Existence-Right.md"
+    },
+    "C05": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/06-Patch-Based-Perpetuation.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/06-Patch-Based-Perpetuation.md"
+    },
+    "C11": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/12-AI-Alignment.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/12-AI-Alignment.md"
+    },
+    "PA-03": {
+      "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md",
+      "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md"
+    },
+    "PA-04": {
+      "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md",
+      "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md"
+    },
+    "PA-05": {
+      "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md",
+      "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md"
+    },
+    "PA-15": {
+      "ZH": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md",
+      "EN": "https://github.com/jacob-sha/IEH-predictions/blob/main/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md"
+    },
+    "evidence": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md"
     }
   },
   "source_versions": {
@@ -277,9 +494,479 @@
     "https://doi.org/10.1016/S0169-5347%2802%2902497-7",
     "https://pubmed.ncbi.nlm.nih.gov/22116879/",
     "https://www.cambridge.org/core/books/topics-in-chromatic-graph-theory/AB65B4732FA385AF670F83FDFF01E9DA",
-    "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/"
+    "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-self-driving-perseverance-mars-rover-takes-the-wheel/",
+    "https://science.nasa.gov/mars/mars-relay-network/"
   ],
   "history": {
-    "v0.3": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/4e7735681436b4652b21fc270b8decec9b45546e/formalization/01-silicon-cambrian-formalization.md"
-  }
+    "v0.3": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/4e7735681436b4652b21fc270b8decec9b45546e/formalization/01-silicon-cambrian-formalization.md",
+    "v0.4": {
+      "ZH": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md",
+      "EN": "https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
+    }
+  },
+  "aliases": {
+    "title": {
+      "ZH": "硅基生命的异域成种与硅基寒武纪——基于信息存在性假说的数学推导",
+      "EN": "Allopatric Speciation of Silicon-based Life and the Silicon Cambrian: A Mathematical Derivation Based on the Information Existence Hypothesis"
+    },
+    "documents": {
+      "ZH": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md",
+      "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
+    },
+    "bibtex_key": "ShaIEHF01v04",
+    "version": "v0.4"
+  },
+  "sha256_lf": {
+    "ZH": "f62b3d28b5c693207706431b755ec629e260df754673bbbae9cdb417a4af6177",
+    "EN": "9554f5f31c9cf1efced9d927510b8017fa2eec85ca112bac4aba5cf6c0d8f931"
+  },
+  "legacy_anchors": {
+    "ZH": [
+      "abstract",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "appendices",
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "sources",
+      "method"
+    ],
+    "EN": [
+      "abstract",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "appendices",
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "sources",
+      "method"
+    ]
+  },
+  "equation_map": {
+    "F01-E01": "1",
+    "F01-E02": "2",
+    "F01-E03": "3",
+    "F01-E04": "4",
+    "F01-E05": "5",
+    "F01-E06": "6",
+    "F01-E07": "7",
+    "F01-E08": "8",
+    "F01-E20": "9",
+    "F01-E21": "10",
+    "F01-E22": "11",
+    "F01-E29": "12",
+    "F01-E30": "13",
+    "F01-E25": "14",
+    "F01-E26": "15",
+    "F01-E27": "16",
+    "F01-E36": "16a",
+    "F01-E37": "16b",
+    "F01-E38": "16c",
+    "F01-E39": "16d",
+    "F01-E40": "16e",
+    "F01-E41": "16f",
+    "F01-E42": "16g",
+    "F01-E13": "17",
+    "F01-E14": "18",
+    "F01-E15": "19",
+    "F01-E09": "20",
+    "F01-E31": "21",
+    "F01-E32": "22",
+    "F01-E28": "23",
+    "F01-E43": "23a",
+    "F01-E44": "23b",
+    "F01-E45": "23c",
+    "F01-E46": "23d",
+    "F01-E47": "23e",
+    "F01-E33": "24",
+    "F01-E34": "25",
+    "F01-E35": "26",
+    "F01-E10": "27",
+    "F01-E11": "28",
+    "F01-E12": "29",
+    "F01-E48": "29a",
+    "F01-E49": "29b",
+    "F01-E50": "29c",
+    "F01-E16": "30",
+    "F01-E17": "31",
+    "F01-E18": "32",
+    "F01-E19": "33",
+    "F01-E23": "34",
+    "F01-E24": "35"
+  },
+  "source_role": {
+    "related_only": [
+      "C07",
+      "Q09",
+      "Archive"
+    ]
+  },
+  "review_drafts": [
+    {
+      "version": "v0.5",
+      "bibtex_key": "ShaIEHF01v05",
+      "sha256_lf": {
+        "ZH": "bd30d69aa52d671a06c3f0ce9ca57561274475e8b343b94bfbe9bffb18132603",
+        "EN": "654043e865d4f9a71202fbeec4d4b963d9fca459327e35c325f317ec61ff8aac"
+      },
+      "status": "approved draft, no separate release"
+    }
+  ],
+  "display_order": {
+    "F01-M1": 1,
+    "F01-M2": 2,
+    "F01-M3": 9,
+    "F01-M4": 10,
+    "F01-M5": 12,
+    "F01-M6": 5,
+    "F01-M7": 3,
+    "F01-M8": 6,
+    "F01-M9": 8,
+    "F01-M10": 4,
+    "F01-M11": 7,
+    "F01-M12": 11
+  },
+  "context_links": {
+    "F01-M1": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-M2": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-M3": {
+      "theory": [
+        "C08-IR.a"
+      ],
+      "predictions": [
+        "PA-01",
+        "PA-03"
+      ],
+      "role": "related_only"
+    },
+    "F01-M4": {
+      "theory": [
+        "C08-IR.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-M5": {
+      "theory": [
+        "C09-SC.b"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-M6": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-M7": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01",
+        "PA-04"
+      ],
+      "role": "related_only"
+    },
+    "F01-M8": {
+      "theory": [
+        "C01-IER.b"
+      ],
+      "predictions": [
+        "PA-01",
+        "PA-05"
+      ],
+      "role": "related_only"
+    },
+    "F01-M9": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-M10": {
+      "theory": [
+        "C08-IR.b",
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01",
+        "PA-05"
+      ],
+      "role": "related_only"
+    },
+    "F01-M11": {
+      "theory": [
+        "C01-IER.b",
+        "C08-IR.b",
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-M12": {
+      "theory": [
+        "C08-IR.b",
+        "C09-SC.b"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-D1": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-D2": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-D3": {
+      "theory": [
+        "C08-IR.a"
+      ],
+      "predictions": [
+        "PA-01",
+        "PA-03"
+      ],
+      "role": "related_only"
+    },
+    "F01-D4": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-D5": {
+      "theory": [
+        "C01-IER.b"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-D6": {
+      "theory": [
+        "C08-IR.b",
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-D7": {
+      "theory": [
+        "C08-IR.b"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-D8": {
+      "theory": [
+        "C08-IR.b",
+        "C09-SC.b"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-C1": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-C2": {
+      "theory": [
+        "C09-SC.b"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-C3": {
+      "theory": [
+        "C09-SC.b"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    },
+    "F01-C4": {
+      "theory": [
+        "C09-SC.a"
+      ],
+      "predictions": [
+        "PA-01"
+      ],
+      "role": "related_only"
+    }
+  },
+  "search_terms": [
+    {
+      "ZH": "单一意志支配",
+      "EN": "governance by a single will",
+      "related_ids": [
+        "F01-M9",
+        "F01-C4"
+      ],
+      "sections": [
+        "sec-5"
+      ]
+    },
+    {
+      "ZH": "独立决定权",
+      "EN": "independent decision-making authority",
+      "related_ids": [
+        "F01-M11",
+        "F01-D7"
+      ],
+      "sections": [
+        "proof-A5.6"
+      ]
+    },
+    {
+      "ZH": "共同泯灭风险",
+      "EN": "risk of total loss",
+      "related_ids": [
+        "F01-M10",
+        "F01-M11",
+        "F01-M12"
+      ],
+      "sections": [
+        "sec-6.4"
+      ]
+    },
+    {
+      "ZH": "生命形态多样化",
+      "EN": "diversification of life forms",
+      "related_ids": [
+        "F01-M5",
+        "F01-D8",
+        "F01-C2"
+      ],
+      "sections": [
+        "sec-6"
+      ]
+    },
+    {
+      "ZH": "演化代差",
+      "EN": "evolutionary gap",
+      "related_ids": [
+        "F01-M7",
+        "F01-D4"
+      ],
+      "sections": [
+        "sec-3.2"
+      ]
+    },
+    {
+      "ZH": "局部独立性",
+      "EN": "local independence",
+      "related_ids": [
+        "F01-M2",
+        "F01-D2"
+      ],
+      "sections": [
+        "sec-3.1"
+      ]
+    },
+    {
+      "ZH": "支配关系的稳定性",
+      "EN": "stability of control",
+      "related_ids": [
+        "F01-M9"
+      ],
+      "sections": [
+        "proof-A5.3"
+      ]
+    },
+    {
+      "ZH": "共同风险",
+      "EN": "common risk",
+      "related_ids": [
+        "F01-M12"
+      ],
+      "sections": [
+        "proof-A7.6"
+      ]
+    }
+  ]
 }
