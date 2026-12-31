@@ -1,6 +1,6 @@
 # IEH · 数学论文 / Papers
 
-Jacob Sha · [研究系列 / Series](../README.md) · [ORCID](https://orcid.org/0009-0002-0142-2048)
+Jacob Sha · [系列 DOI / Series DOI](https://doi.org/10.5281/zenodo.25786503) · [研究系列 / Series](../README.md) · [ORCID](https://orcid.org/0009-0002-0142-2048)
 
 ## IEH-F01 · v1.0
 
@@ -14,10 +14,6 @@ Jacob Sha · [研究系列 / Series](../README.md) · [ORCID](https://orcid.org/
 
 [EN · Silicon-based Intelligence and Economic Growth: A Mathematical Analysis of How the Super Prosperity Phase Could Arise, Under What Conditions, and for How Long](IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md)
 
-## 历史入口 / Historical access
+---
 
-F01 的旧题名页面保留旧链接和章节定位。引用旧稿请使用[历史快照](../README.md#history-editions)。
-
-The former F01 title pages preserve earlier links and anchors. Use [fixed snapshots](../README.md#history-editions) for quotations from previous editions.
-
-[v0.3](01-silicon-cambrian-formalization.md) · [v0.4 ZH](IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) · [v0.4 EN](IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md)
+[历史版本与引用 / Earlier editions and citations](../README.md#history-editions)

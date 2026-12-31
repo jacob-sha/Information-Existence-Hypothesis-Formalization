@@ -36,7 +36,7 @@ The first bilingual collection includes F01 v0.4 and F02 v0.1. F01 v0.3 remains 
 
 ## IEH-F01 v0.4
 
-[中文](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) · [English](formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md)
+[中文](history/IEH-F01/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) · [English](history/IEH-F01/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md)
 
 由架构共存问题扩展到个体延续、恢复配置、异域成种与硅基寒武纪。正文十节，附录 A1–A6。F01-M、D、C 分列条件证明、理论推演、模型猜测及已有预测。新增双语检索、引用和可复算示例。版本号标识稿件，无正式出版日期。
 
@@ -44,7 +44,7 @@ The new manuscript examines continuity, recovery, divergence and population-leve
 
 ## v0.3
 
-[历史稿 / Historical note](formalization/01-silicon-cambrian-formalization.md) · [Original file](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/4e7735681436b4652b21fc270b8decec9b45546e/formalization/01-silicon-cambrian-formalization.md)
+[历史稿 / Historical note](history/IEH-F01/01-silicon-cambrian-formalization.md) · [Original file](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/4e7735681436b4652b21fc270b8decec9b45546e/formalization/01-silicon-cambrian-formalization.md)
 
 保留旧路径、§8 条件命题、§9 六项局部预测与 §11 失效条件。新增页首版本导航。一个宿主可采用多种架构，不同宿主也可共享一种架构。架构多样性不足以证明生命形态分化或太空扩展使之加速。
 

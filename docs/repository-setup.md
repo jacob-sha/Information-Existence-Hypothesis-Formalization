@@ -54,15 +54,15 @@ Link to the [methodological notice](../README.md#methodological-disclaimer). 保
 ## 增加论文 / Add a paper
 
 1. 分配下一个未使用的 IEH-Fnn 编号，双语文件共用文件名主体和显式锚点。Assign a stable ID, language suffixes -ZH and -EN, a paper version and matching anchors.
-2. 参照 F02 写入分篇 JSON、CFF、BibTeX、复算程序和 README 导航。Add the record to [series.json](../machine-readable/series.json). Keep models.json as the legacy F01 record. Preserve earlier paths and citation keys.
+2. 参照 F02 写入分篇 JSON、CFF、BibTeX、复算程序和 README 导航。Add the record to [series.json](../machine-readable/series.json). Keep models.json as the legacy F01 record. Keep historical paths as lookup aliases and retain citation keys.
 3. 记录来源、条件结论、推演与猜测。Document the source mapping and separate assumptions, results and conjectures. Add paper-specific numerical checks and a changelog entry.
 4. 在根目录执行 python -B scripts/check_repository.py，然后执行目录所列的各篇复算脚本。Run the checker and every catalog verification script. Validate the root and article CFFs against CFF 1.2.0. For immutable citations, pin a verified public revision when available.
 
 ## 兼容与检索 · Compatibility and lookup
 
-F01 的旧路径保留双语导航及原锚点。F02 旧版已移出的八个公式定位到 A9 历史说明，不代表本稿再次使用该公式。引用旧公式须选 README 中的 v0.1 固定文本。旧标题和 BibTeX 键可直接检索。同一路径沿用时，文件名默认指向当前稿。
+[F01 历史目录](../history/IEH-F01/README.md)保留 v0.3 稿及 v0.4 双语章节对照。旧文件名可检索，旧 main 地址不再适用。F02 旧版已移出的八个公式定位到 A9 历史说明，不代表本稿再次使用该公式。引用旧公式须选 README 中的 v0.1 固定文本。旧标题和 BibTeX 键可直接检索。同一路径沿用时，文件名默认指向当前稿。
 
-The old F01 paths lead to both editions. Retired F02 locators land on the A9 historical note. Quote the pinned v0.1 edition for those equations. Look up an old citation key or full title with --find. An unchanged filename denotes the current version.
+The [F01 archive](../history/IEH-F01/README.md) holds the v0.3 text and v0.4 section guides. Search by former filenames. Old main URLs no longer apply. Retired F02 locators land on the A9 historical note. Quote the pinned v0.1 edition for those equations. Look up an old citation key or full title with --find. An unchanged filename denotes the current version.
 
 采用 UTF-8、LF 计算审定稿摘要。登记条件命题、推演与猜测时，sections 保存有效锚点，display_order 单列正文顺序，equation_map 区分稳定定位与显示编号。source_role.related_only 列出只作导航的来源。保留原版本固定链接、引用键和文件名。
 

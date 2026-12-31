@@ -24,17 +24,19 @@ def anchors(text):
 
 def check_links():
     count = 0
-    for folder in (ROOT, ROOT / "docs", ROOT / "formalization"):
-        for file in folder.glob("*.md"):
-            for href in re.findall(r"\]\(([^)]+)\)", read(file)):
-                u = urlsplit(href)
-                if u.scheme:
-                    continue
-                dest = (file.parent / unquote(u.path)).resolve() if u.path else file
-                require(dest.is_relative_to(ROOT) and dest.is_file(), href)
-                if u.fragment:
-                    require(unquote(u.fragment) in anchors(read(dest)), href)
-                count += 1
+    files = list(ROOT.glob("*.md"))
+    for folder in ("docs", "formalization", "history"):
+        files.extend((ROOT / folder).rglob("*.md"))
+    for file in files:
+        for href in re.findall(r"\]\(([^)]+)\)", read(file)):
+            u = urlsplit(href)
+            if u.scheme:
+                continue
+            dest = (file.parent / unquote(u.path)).resolve() if u.path else file
+            require(dest.is_relative_to(ROOT) and dest.is_file(), href)
+            if u.fragment:
+                require(unquote(u.fragment) in anchors(read(dest)), href)
+            count += 1
     print("Local links:", count)
 
 
@@ -131,7 +133,18 @@ def check_series(catalog):
                 url = rec["history"][old["version"]][lang]
                 require(url in home and url.endswith("/"+path) and re.search('/blob/[0-9a-f]{40}/',url), url)
                 if path != entry["documents"][lang]:
-                    require(set(rec["legacy_anchors"][lang]) <= set(anchors(read(path))), path)
+                    guide = Path("history") / key / Path(path).name
+                    text = read(guide)
+                    for anchor in rec["legacy_anchors"][lang]:
+                        require(anchors(text).count(anchor) == 1 and
+                                f"({url}#{anchor})" in text, f"{guide}#{anchor}")
+            for version, item in old.get("earlier", {}).items():
+                url = rec["history"][version]
+                path = item["document"]
+                archive = Path("history") / key / Path(path).name
+                require(re.search(r"/blob/[0-9a-f]{40}/", url) and url.endswith("/"+path)
+                        and url in read(archive.parent / "README.md")
+                        and "# "+item["title"] in read(archive).splitlines(), path)
             require(old["bibtex_key"] in bib and rec["history"][old["version"]]["EN"] in bib, key)
         validate_lookup(entry, rec)
         left, right = [check_text(rec, lang) for lang in ("ZH", "EN")]
@@ -177,12 +190,19 @@ def find(cat, query):
         result.update(citation=entry["cff"], theory=cat["theory_basis"],
                       series_status=cat["archive"]["status"], peer_reviewed=rec["peer_reviewed"],
                       relation_scope="Context only. No empirical validation implied.")
-        old_names = [old.get("bibtex_key",""), *old.get("title",{}).values(),
-                     *[Path(y).name for y in old.get("documents",{}).values() if y not in rec["documents"].values()]]
+        names = [old.get("bibtex_key", ""), *old.get("title", {}).values()]
+        for path in old.get("documents", {}).values():
+            if path not in rec["documents"].values():
+                names.extend((path, Path(path).name))
+        versions = {name.casefold(): old["version"] for name in names if name}
+        for version, item in old.get("earlier", {}).items():
+            path = item["document"]
+            for name in (item["title"], path, Path(path).name):
+                versions[name.casefold()] = version
         draft = next((x for x in rec.get("review_drafts",[]) if q == x["bibtex_key"].casefold()), None)
-        if q in [x.casefold() for x in old_names]:
-            result["historical"] = rec["history"][old["version"]]
-            result["historical_version"] = old["version"]
+        if q in versions:
+            result["historical_version"] = versions[q]
+            result["historical"] = rec["history"][versions[q]]
         elif draft:
             result["unpublished_draft"] = draft
         elif q.upper() in rec["claims"]:
@@ -219,6 +239,13 @@ def find(cat, query):
 
 def check_directory(cat):
     directory = read("formalization/README.md")
+    expected = {"formalization/README.md"}
+    for paper in cat["articles"]:
+        require(set(paper["documents"]) == {"ZH", "EN"}, paper["id"])
+        expected.update(paper["documents"].values())
+    actual = {file.relative_to(ROOT).as_posix() for file in (ROOT / "formalization").iterdir()}
+    require(actual == expected and len(expected) == 1 + 2 * len(cat["articles"]),
+            f"Current papers only: {actual ^ expected}")
     for paper in cat["articles"]:
         require(directory.count("## "+paper["id"]+" · "+paper["version"]+"\n") == 1,
                 "Directory version "+paper["id"])

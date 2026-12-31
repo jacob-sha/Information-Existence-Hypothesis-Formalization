@@ -98,6 +98,8 @@ Cite the paper and version you used. The letters distinguish two undated works b
 
 <a id="history-editions"></a>
 
+[F01 版本与章节对照 / Edition guide](history/IEH-F01/README.md)
+
 历史固定文本 / Historical snapshots　IEH-F01 v0.4 [中文](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) · IEH-F02 v0.1 [中文](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md)
 
 Sha, J. (n.d.-a). *Aggregation and Differentiation in Silicon-based Life: A Mathematical Analysis of Whether Silicon-based Intelligence Will Ultimately Be Governed by a Single Will* (IEH-F01, v1.0) [Unpublished manuscript]. GitHub. <https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md>
@@ -132,4 +134,4 @@ Jacob Sha 提出问题、指导并审阅 AI 辅助的研究稿。作者并非职
 
 Jacob Sha directs and reviews these AI-assisted drafts. He is not a professional mathematician, economist, theoretical physicist or academic theorist. The papers have not been peer reviewed. Conditional proofs and synthetic examples neither prove IEH as a whole nor verify its predictions.
 
-[历史稿 / v0.3](formalization/01-silicon-cambrian-formalization.md) · [变更 / Changes](CHANGELOG.md) · [关联与维护 / Repository guide](docs/repository-setup.md)
+[F01 历史版本 / Earlier editions](history/IEH-F01/README.md) · [变更 / Changes](CHANGELOG.md) · [关联与维护 / Repository guide](docs/repository-setup.md)

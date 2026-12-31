@@ -514,7 +514,13 @@
       "EN": "formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md"
     },
     "bibtex_key": "ShaIEHF01v04",
-    "version": "v0.4"
+    "version": "v0.4",
+    "earlier": {
+      "v0.3": {
+        "title": "AI-Assisted Mathematical Formalization of the Silicon Cambrian Hypothesis",
+        "document": "formalization/01-silicon-cambrian-formalization.md"
+      }
+    }
   },
   "sha256_lf": {
     "ZH": "f62b3d28b5c693207706431b755ec629e260df754673bbbae9cdb417a4af6177",

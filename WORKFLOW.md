@@ -51,6 +51,12 @@ Map each question to a section, proposition and conclusion. Lead with the findin
 
 Record baselines, pre-existing edits, approved files and digests, permissions, completed tests, open issues and the next authorized step. Respect prior approvals without treating a handoff as permission.
 
+## 论文目录与历史引用 · Papers and prior editions
+
+[论文目录](formalization/README.md)只放目录页及每篇论文的现行中英文正文。新增论文沿用稳定编号规则，按[维护指南](docs/repository-setup.md)登记两种语言及复算脚本。改名时将历史材料放入 `history/IEH-Fnn/`，在分篇记录和系列目录中同步保留旧题名、原路径及引用键。用 `aliases.earlier` 登记更早的单语稿。引用旧文使用完整提交快照，迁移前检查旧 main 地址及外部依赖，逐项复验旧章节、双语检索和反向链接。
+
+Keep only the directory README and each current ZH/EN pair in `formalization/`. Register each new paper and its verification script in the catalog. Archive former materials under `history/IEH-Fnn/`. Preserve original paths, titles and citation keys in both records, including earlier single-language drafts under `aliases.earlier`. Cite fixed commits. Check dependencies on old main URLs before moving files and retest section anchors, bilingual lookup and backlinks.
+
 ## 验收 · Acceptance
 
 - 逐段对照两种语言。按正文顺序和稳定编号分别检索，验证新旧名称、旧链接、引用键、公式号和反证条件。在临时副本中模拟失效锚点、错误归属、篡改公式和历史记录遗漏。Verify bilingual parity, stable IDs, aliases, proofs and negative cases in a disposable copy.
