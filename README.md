@@ -3,7 +3,7 @@
 
 **Information Existence Hypothesis — Mathematical Formalization Series v1.0 · 2026-12-31 · DOI 10.5281/zenodo.25786503** · 预留，未发布 / Reserved, unpublished · [引用与授权 / Rights](RIGHTS.md)
 
-**[Jacob Sha](https://orcid.org/0009-0002-0142-2048)** · 中文 / English · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [研究与审校 / Workflow](WORKFLOW.md) · [维护 / Guide](docs/repository-setup.md)
+**[Jacob Sha](https://orcid.org/0009-0002-0142-2048)** · 中文 / English · [论文目录 / Papers](formalization/README.md) · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [研究与审校 / Workflow](WORKFLOW.md) · [维护 / Guide](docs/repository-setup.md)
 
 从 IEH 的理论问题出发，给出可复核的数学模型、条件证明与可检验的猜测。各篇独立编号、独立修订。定义和证据评级以主仓为准，预测判据与历史以预测仓为准。
 
@@ -95,6 +95,8 @@ IEH distinguishes the continuity of an individual from the persistence of its fo
 引用单篇论文时，请选择对应版本并注明所用语言与节号。以下示例按两篇同时列入参考文献编排。单独引用一篇时使用 n.d.。
 
 Cite the paper and version you used. The letters distinguish two undated works by the same author in one reference list. Use n.d. for a single work.
+
+<a id="history-editions"></a>
 
 历史固定文本 / Historical snapshots　IEH-F01 v0.4 [中文](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md) · IEH-F02 v0.1 [中文](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md) / [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md)
 

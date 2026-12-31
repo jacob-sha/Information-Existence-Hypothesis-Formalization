@@ -65,3 +65,13 @@ python -B scripts/verify_f02.py
 ~~~
 
 [三仓同步与检索 / Cross-repository checks](docs/repository-setup.md#sync) · 每次更新和季度复核均运行 python -B scripts/check_repository.py --cross-repo。记录待同步项，不自动改写其他仓库。Log pending reverse links before handoff.
+
+## 提交说明 / Commit messages
+
+摘要说明读者可见的变化。正文记录原因、跨仓固定提交、核验结果和待办。保留既有提交历史。
+
+Use a reader-facing summary. Record rationale, pinned revisions, checks and pending work in the description. Preserve earlier commits.
+
+新增论文沿用稳定编号，文件名采用 IEH-FNN-ZH.md 和 IEH-FNN-EN.md。既有路径不随题名变更。依照 series.json 同步论文目录、引用及双语检索词，区分正文顺序与稳定编号。逐项核验现行及历史链接，再交接主仓刷新。
+
+Use IEH-FNN-ZH.md and IEH-FNN-EN.md for new papers. Keep existing paths stable. Reconcile the reading directory, citations and bilingual terms with series.json. Separate display order from stable IDs. Check current and historical links before handing off the index refresh.

@@ -217,6 +217,16 @@ def find(cat, query):
         yield result
 
 
+def check_directory(cat):
+    directory = read("formalization/README.md")
+    for paper in cat["articles"]:
+        require(directory.count("## "+paper["id"]+" · "+paper["version"]+"\n") == 1,
+                "Directory version "+paper["id"])
+        for lang, path in paper["documents"].items():
+            link = "["+lang+" · "+paper["title"][lang]+"]("+Path(path).name+")"
+            require(directory.count(link) == 1, "Directory title/path "+path)
+
+
 def cross_repo(cat, parent):
     """Read sibling snapshots only. Separate forward validation from pending backlinks."""
     machine = parent / 'Information-Existence-Hypothesis' / 'machine-readable'
@@ -241,7 +251,9 @@ def cross_repo(cat, parent):
                 for lang, path in pa[code]["files"].items():
                     require(path == data["languages"][lang]["file"] and code in read(predictions/path), path)
         cached = papers.get(x["id"], {})
-        if (cached.get("version") != x["version"] or set(cached.get("entries",[])) != set(rec["claims"])
+        if (any(cached.get(field) != rec[field] for field in
+                ("search_terms", "context_links", "display_order", "history", "aliases"))
+                or cached.get("version") != x["version"] or set(cached.get("entries",[])) != set(rec["claims"])
                 or any(cached.get("basis",{}).get(l.lower()) != p for l,p in x["documents"].items())
                 or any(index.get(k,{}).get("sections") != v["sections"] for k,v in rec["claims"].items())):
             pending.append(x["id"])
@@ -258,6 +270,7 @@ if __name__ == "__main__":
     catalog = json.loads(read("machine-readable/series.json"))
     if args.find is None:
         check_series(catalog)
+        check_directory(catalog)
         check_links()
         if args.cross_repo:
             cross_repo(catalog, args.cross_repo.resolve())
