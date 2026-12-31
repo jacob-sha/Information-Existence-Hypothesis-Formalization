@@ -19,9 +19,10 @@ keywords:
 - Information Existence Right (IER)
 - Autonomy of Silicon-based Intelligence (ASI)
 preferred-citation:
-  type: unpublished
+  type: generic
+  year: 2026
   title: 'Silicon-based Intelligence and Economic Growth: A Mathematical Analysis of How the Super Prosperity Phase Could Arise, Under What Conditions, and for How Long'
   authors: *id001
   version: v1.0
   url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md
-  notes: IEH-F02. 硅基智慧与经济增长——超级繁荣期形成机制、实现条件及持续时间的数学推演. AI-assisted exploratory manuscript, not peer reviewed.
+  notes: IEH-F02. 硅基智慧与经济增长——超级繁荣期形成机制、实现条件及持续时间的数学推演. Part of the IEH Mathematical Formalization Series v1.0 (Zenodo series DOI 10.5281/zenodo.25786503). AI-assisted exploratory manuscript, not peer reviewed.

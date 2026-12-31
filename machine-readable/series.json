@@ -137,7 +137,8 @@
     },
     "version": "1.0",
     "doi": "10.5281/zenodo.25786503",
-    "status": "reserved-unpublished",
+    "status": "published",
+    "record_url": "https://zenodo.org/records/25786503",
     "publication_date": "2026-12-31",
     "release_commit": null,
     "relations": {

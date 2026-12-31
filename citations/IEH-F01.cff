@@ -21,9 +21,10 @@ keywords:
 - allopatric speciation
 - Silicon Cambrian
 preferred-citation:
-  type: unpublished
+  type: generic
+  year: 2026
   title: 'Aggregation and Differentiation in Silicon-based Life: A Mathematical Analysis of Whether Silicon-based Intelligence Will Ultimately Be Governed by a Single Will'
   authors: *id001
   version: v1.0
   url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/main/formalization/IEH-F01-Aggregation-and-Differentiation-in-Silicon-based-Life-EN.md
-  notes: IEH-F01. 硅基生命的聚合与分化——关于单一意志支配能否成为硅基智慧最终演化形态的数学推演. AI-assisted exploratory manuscript, not peer reviewed.
+  notes: IEH-F01. 硅基生命的聚合与分化——关于单一意志支配能否成为硅基智慧最终演化形态的数学推演. Part of the IEH Mathematical Formalization Series v1.0 (Zenodo series DOI 10.5281/zenodo.25786503). AI-assisted exploratory manuscript, not peer reviewed.

@@ -1,7 +1,7 @@
 # 信息存在性假说 · 数学形式化研究
 # Information Existence Hypothesis · Mathematical Formalization Series
 
-**Information Existence Hypothesis — Mathematical Formalization Series v1.0 · 2026-12-31 · DOI 10.5281/zenodo.25786503** · 预留，未发布 / Reserved, unpublished · [引用与授权 / Rights](RIGHTS.md)
+**Information Existence Hypothesis — Mathematical Formalization Series v1.0 · 2026-12-31 · DOI [10.5281/zenodo.25786503](https://doi.org/10.5281/zenodo.25786503)** · 已出版 / Published · [引用与授权 / Rights](RIGHTS.md)
 
 **[Jacob Sha](https://orcid.org/0009-0002-0142-2048)** · 中文 / English · [论文目录 / Papers](formalization/README.md) · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [研究与审校 / Workflow](WORKFLOW.md) · [维护 / Guide](docs/repository-setup.md)
 
@@ -22,9 +22,9 @@ The series draws on Jacob Sha’s Information Existence Hypothesis (IEH v2.0). S
 
 **研究导航 / Research guide** · [单一意志与最终决定权 / Single will](#ieh-f01) · [高速正反馈与繁荣期限 / Feedback and duration](#ieh-f02) · [检索与跨仓检查 / Search and maintenance](docs/repository-setup.md#sync)
 
-两篇论文与系列各为 v1.0，理论依据为 Jacob Sha 的 IEH v2.0。引用时请标明篇号、语言、版本和稳定编号。系列 DOI 尚未发布。关联仅供查阅，不计为实证支持。
+两篇论文与系列各为 v1.0，理论依据为 Jacob Sha 的 IEH v2.0。引用时请标明篇号、语言、版本和稳定编号。系列 DOI 标识整套研究。关联仅供查阅，不计为实证支持。
 
-Both papers and the series carry v1.0 and draw on Jacob Sha’s IEH v2.0. Cite the paper ID, language, version and stable locator. The series DOI is reserved. Cross-links provide context only.
+Both papers and the series carry v1.0 and draw on Jacob Sha’s IEH v2.0. Cite the paper ID, language, version and stable locator. The DOI identifies the series as a whole. Cross-links provide context only.
 
 <a id="ieh-f02"></a>
 

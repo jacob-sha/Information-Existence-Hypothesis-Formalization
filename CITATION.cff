@@ -34,11 +34,13 @@ preferred-citation:
   year: 2026
   version: "1.0"
   doi: "10.5281/zenodo.25786503"
-  type: unpublished
+  type: report
   title: Information Existence Hypothesis — Mathematical Formalization Series
   authors:
     - family-names: Sha
       given-names: Jacob
       orcid: "https://orcid.org/0009-0002-0142-2048"
-  url: https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization
+  url: https://zenodo.org/records/25786503
+  institution:
+    name: Zenodo
   notes: Bilingual series of AI-assisted research manuscripts. For individual papers use the corresponding citation in the README.
