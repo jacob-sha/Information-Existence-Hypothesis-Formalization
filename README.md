@@ -5,6 +5,10 @@
 
 **[Jacob Sha](https://orcid.org/0009-0002-0142-2048)** · 中文 / English · [论文目录 / Papers](formalization/README.md) · [系列索引 / Catalog](machine-readable/series.json) · [BibTeX](citation.bib) · [研究与审校 / Workflow](WORKFLOW.md) · [维护 / Guide](docs/repository-setup.md)
 
+本系列 v1.0 收录两篇双语论文。F01 的早期题名指向同一项研究。 [Jacob Sha 原著 · IEH v2.0 与历史版本](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/ANNOUNCEMENT.md)
+
+Series v1.0 contains two bilingual papers. Earlier F01 titles refer to the same study. [Jacob Sha’s IEH v2.0 and earlier editions](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/ANNOUNCEMENT.md)
+
 从 IEH 的理论问题出发，给出可复核的数学模型、条件证明与可检验的猜测。各篇独立编号、独立修订。定义和证据评级以主仓为准，预测判据与历史以预测仓为准。
 
 Each bilingual paper develops a question from IEH through explicit assumptions, mathematical results and tests. Versions belong to individual papers. Follow the source links for definitions, evidence assessments and prediction history.
